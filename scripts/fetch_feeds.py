@@ -3,7 +3,7 @@
 import html
 import json
 import re
-import sys
+import subprocess, sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -189,6 +189,7 @@ def main():
 
     if old.get("splash") == splash and old.get("items") == items:
         print("No change; feed.json left alone")
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_wire.py")])
         return 0
 
     out_path.write_text(json.dumps({
@@ -197,6 +198,7 @@ def main():
         "items": items,
     }, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote feed.json: splash + {len(items)} items")
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "build_wire.py")])
     return 0
 
 

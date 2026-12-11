@@ -1,0 +1,39 @@
+{
+  "built": "2026-12-11T15:50:00+00:00",
+  "status": "Wire updated 2026-12-11T15:50:00+00:00 · 33 events from 35 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 33,
+  "sources": {
+    "Maine Public": 7,
+    "The Maine Monitor": 4,
+    "Bangor Daily News": 5,
+    "The Maine Wire": 3,
+    "Sun Journal": 5,
+    "Central Maine": 5,
+    "Portland Press Herald": 4
+  },
+  "sections": {
+    "Energy": 2,
+    "Towns": 5,
+    "Budget & Taxes": 2,
+    "Land & Sea": 4,
+    "Health": 1,
+    "Courts & Crime": 3,
+    "Maine": 15,
+    "Legislature": 1
+  },
+  "editorials": [
+    {
+      "title": "Augusta Grew the Budget. Augusta Can Shrink It. | Maine First Opinion",
+      "url": "editorials/augusta-grew-the-budget.html"
+    },
+    {
+      "title": "The Light Bill Is a Tax Bill | Maine First Opinion",
+      "url": "editorials/the-light-bill-is-a-tax-bill.html"
+    },
+    {
+      "title": "Towns Are Not Branch Offices | Maine First Opinion",
+      "url": "editorials/towns-are-not-branch-offices.html"
+    }
+  ],
+  "manifest": "manifest.json"
+}

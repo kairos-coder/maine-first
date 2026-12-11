@@ -83,6 +83,18 @@
     tickerTrack.style.setProperty("--ticker-duration", Math.max(45, Math.round(chars / 7)) + "s");
   }
 
+  function alsoLine(item) {
+    if (!item.also_covered_by || !item.also_covered_by.length) return null;
+    var span = document.createElement("span"); span.className = "src also";
+    span.appendChild(document.createTextNode("Also covered by "));
+    item.also_covered_by.forEach(function (a, i) {
+      if (i) span.appendChild(document.createTextNode(", "));
+      var href = safeUrl(a.url);
+      if (href) { var link = document.createElement("a"); link.href = href; link.rel = "noopener noreferrer"; link.target = "_blank"; link.textContent = a.source || "source"; span.appendChild(link); }
+      else { var pend = document.createElement("span"); pend.className = "pending"; pend.textContent = (a.source || "source") + " (pending)"; span.appendChild(pend); }
+    });
+    return span;
+  }
   function render(data) {
     renderTicker(data);
     splashEl.textContent = "";
@@ -96,6 +108,7 @@
         splashEl.appendChild(sa);
         var sl = sourceLine(data.splash);
         splashEl.appendChild(sl);
+        var sa2 = alsoLine(data.splash); if (sa2) splashEl.appendChild(sa2);
       }
     }
 
@@ -109,11 +122,14 @@
       li.appendChild(tag); li.appendChild(document.createElement("br"));
       li.appendChild(a);
       li.appendChild(sourceLine(item));
+      var al = alsoLine(item); if (al) li.appendChild(al);
       cols[Math.min(Math.floor(i / per), 2)].appendChild(li);
     });
 
     if (!data.splash && !items.length) {
       stamp.textContent = "No stories yet. The first refresh runs within half an hour.";
+    } else if (data.status) {
+      stamp.textContent = data.status;
     } else if (data.updated) {
       stamp.textContent = "Updated " + new Date(data.updated).toLocaleString([], {
         weekday: "short", hour: "numeric", minute: "2-digit"
@@ -124,12 +140,21 @@
   }
 
   function load() {
-    fetch("feed.json", { cache: "no-cache" })
-      .then(function (r) {
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
+    Promise.all([
+      fetch("feed.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }),
+      fetch("wire/manifest.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+    ]).then(function (both) {
+        var data = both[0], man = both[1];
+        if (man && man.events) {
+          var byUrl = {};
+          man.events.forEach(function (e) { if (e.url) byUrl[e.url] = e; });
+          [data.splash].concat(data.items || []).forEach(function (it) {
+            if (it && byUrl[it.url]) it.also_covered_by = byUrl[it.url].also_covered_by;
+          });
+          data.status = man.status;
+        }
+        render(data);
       })
-      .then(render)
       .catch(function () {
         stamp.textContent = "Couldn't load feed.json. Reload to try again.";
       });

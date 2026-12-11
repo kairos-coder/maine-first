@@ -1,0 +1,321 @@
+{
+  "built": "2026-12-11T15:50:00+00:00",
+  "status": "Wire updated 2026-12-11T15:50:00+00:00 · 33 events from 35 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 33,
+  "total_items": 35,
+  "pending": 0,
+  "curation": "Curated by hand and by rule · sources listed in config.json",
+  "events": [
+    {
+      "dedupe_key": "44fa11b0ae82",
+      "title": "Maine DEP pitches 'streamlined' permitting for schools, housing, solar",
+      "source": "Maine Public",
+      "section": "Energy",
+      "published": "2026-12-10T21:13:55+00:00",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-10/maine-dep-pitches-streamlined-permitting-for-schools-housing-solar",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "59342bda0451",
+      "title": "Ludlow Select Board to meet after controversial recall vote held outside locked town hall",
+      "source": "Maine Public",
+      "section": "Towns",
+      "published": "2026-12-08T23:17:03+00:00",
+      "url": "https://www.mainepublic.org/maine/2026-12-08/ludlow-select-board-to-meet-after-controversial-recall-vote-held-outside-locked-town-hall",
+      "also_covered_by": [
+        {
+          "source": "Maine Public",
+          "title": "Ludlow officials tight-lipped as residents seek recall of entire select board",
+          "url": "https://www.mainepublic.org/maine/2026-12-10/ludlow-officials-tight-lipped-as-residents-seek-recall-of-entire-select-board",
+          "published": "2026-12-10T22:19:48+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "271658d88184",
+      "title": "Investment firm doesn’t want to pay Maine $28M in taxes",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-11T14:27:36+00:00",
+      "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9972eb538112",
+      "title": "South Portland won’t pay ransom to cybercriminals after last month’s attack",
+      "source": "Bangor Daily News",
+      "section": "Land & Sea",
+      "published": "2026-12-11T15:46:13+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/portland/portland-government/south-portland-maine-cyberattack-ransomware/",
+      "also_covered_by": [
+        {
+          "source": "Portland Press Herald",
+          "title": "South Portland says cyberattack sought ransom payment",
+          "url": "https://www.pressherald.com/2026/12/11/south-portland-says-cyberattack-sought-ransom-payment/",
+          "published": "2026-12-11T14:06:00+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "f7ec090238ec",
+      "title": "When you look closely at the quilt in MDI Hospital’s lobby, there’s a story behind every star",
+      "source": "Bangor Daily News",
+      "section": "Health",
+      "published": "2026-12-11T15:08:24+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/hancock/hancock-health/bar-harbor-maine-mdi-hospital-holiday-stars-project-quilt/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c2e7230f4cee",
+      "title": "Deadline Day: Mills Administration Orders Maine Agencies to Identify $925.9 Million in Budget Cuts as Financial Challenges Mount",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-11T13:51:07+00:00",
+      "url": "https://www.themainewire.com/2026/12/deadline-day-mills-administration-orders-maine-agencies-to-identify-925-9-million-in-budget-cuts-as-financial-challenges-mount/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "18d556ad6892",
+      "title": "Police close Route 3 in Searsmont",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-11T14:23:18+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/midcoast/midcoast-police-courts/searsmont-maine-route-3-closed-standoff/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "65acc241b629",
+      "title": "Portland planning board narrowly votes against recommending Hearts of Pine rezoning changes",
+      "source": "Maine Public",
+      "section": "Land & Sea",
+      "published": "2026-12-09T12:10:36+00:00",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-09/portland-planning-board-narrowly-votes-against-recommending-hearts-of-pine-rezoning-changes",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "65da76f73490",
+      "title": "Homelessness in Maine",
+      "source": "Maine Public",
+      "section": "Maine",
+      "published": "2026-12-09T12:00:00+00:00",
+      "url": "https://www.mainepublic.org/show/maine-calling/2026-12-09/homelessness-in-maine",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fc431793b44a",
+      "title": "Grant to expand environmental monitoring of Rockland Harbor",
+      "source": "Bangor Daily News",
+      "section": "Land & Sea",
+      "published": "2026-12-11T14:11:30+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/midcoast/midcoast-environment/rockland-maine-harbor-environmental-monitoring-grant/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "49c760da6fe8",
+      "title": "Carnival agrees to $10M settlement for polluting coastal waters, including in Maine",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-11T13:52:50+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/state/state-police-courts/maine-carnival-settlement-clean-water-act-violations/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d9f6d5e6a6f4",
+      "title": "Carnival cruises to pay federal fine over wastewater violations in Maine and other states",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-11T15:42:28+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/carnival-cruises-to-pay-federal-fine-over-wastewater-violations-in-maine-and-other-states/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "621aef0a5a9b",
+      "title": "Maine Supreme Court blocks automatic release of defendants left waiting for an attorney",
+      "source": "Maine Public",
+      "section": "Courts & Crime",
+      "published": "2026-12-08T23:24:57+00:00",
+      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-08/maine-supreme-court-blocks-automatic-release-of-defendants-left-waiting-for-an-attorney",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6963a0afd2af",
+      "title": "Pregnant teen asks Maine Supreme Judicial Court to release her from juvenile detention facility",
+      "source": "Maine Public",
+      "section": "Courts & Crime",
+      "published": "2026-12-08T22:16:55+00:00",
+      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-08/pregnant-teen-asks-maine-supreme-judicial-court-to-release-her-from-juvenile-detention-facility",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "54d4867fc066",
+      "title": "Hampden councilors to consider passing moratorium that hampers Casella's PFAS removal plans",
+      "source": "Maine Public",
+      "section": "Towns",
+      "published": "2026-12-08T21:43:23+00:00",
+      "url": "https://www.mainepublic.org/environment-and-outdoors/2026-12-08/hampden-councilors-pass-moratorium-that-hampers-casellas-pfas-treatment-plans",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "26f492dc1d44",
+      "title": "Monmouth residents question water costs, housing market as Route 202 plan heads to committee",
+      "source": "The Maine Monitor",
+      "section": "Land & Sea",
+      "published": "2026-12-11T15:43:39+00:00",
+      "url": "https://themainemonitor.org/monmouth-residents-question-water-costs-housing-market/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2776e5531f4c",
+      "title": "Oakland Town Council approves preconstruction contract for historic Memorial Hall",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-11T15:31:10+00:00",
+      "url": "https://themainemonitor.org/oakland-approves-preconstruction-contract-memorial-hall/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a8921400f379",
+      "title": "Brewery construction, holiday celebrations, basketball among Lewiston area week in photos",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-11T12:49:09+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/brewery-construction-holiday-celebrations-basketball-among-lewiston-area-week-in-photos/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6875591de884",
+      "title": "Pregnant 15-Year-Old Remains Behind Bars at Long Creek as Maine Faces Renewed Questions Over Care for Children With Disabilities.",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-11T15:47:17+00:00",
+      "url": "https://www.themainewire.com/2026/12/pregnant-15-year-old-remains-behind-bars-at-long-creek-as-maine-faces-renewed-questions-over-care-for-children-with-disabilities/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "215122367fad",
+      "title": "Biden’s First Choice For Presidential Center Tells Him To Shove It Where The Sun Don’t Shine",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-11T15:37:53+00:00",
+      "url": "https://www.themainewire.com/2026/12/bidens-first-choice-for-presidential-center-tells-him-to-shove-it-where-the-sun-dont-shine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5929021cd3fe",
+      "title": "Bridge mystery solved",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-11T10:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/bridge-mystery-solved/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f5faab6c6448",
+      "title": "Madrid native keeps local history alive in barn-turned museum",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-11T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/madrid-native-keeps-local-history-alive-in-barn-turned-museum/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e32b6275efc6",
+      "title": "Introducing Free Story Friday, a weekly chance to read our work without hitting the paywall",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-11T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/introducing-free-story-friday-a-weekly-chance-to-read-our-work-without-hitting-the-paywall/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7e64e14c9ef8",
+      "title": "Grateful for Brunswick Public Works crew | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-11T09:42:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/grateful-for-brunswick-public-works-crew-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cee6879fd5b3",
+      "title": "Pass the Alzheimer’s Screening and Prevention Act | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-11T09:30:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/pass-the-alzheimers-screening-and-prevention-act-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "39586f1dd61a",
+      "title": "Don’t bet against Maine’s immigrant support army | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-11T09:16:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/dont-bet-against-maines-immigrant-support-army-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9a5efe33009d",
+      "title": "Roux Institute nod to B&M is a shining example | Column",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-11T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/11/roux-institute-nod-to-bm-is-a-shining-example-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e66d12b5f831",
+      "title": "Vassalboro names former Maine transportation commissioner as town manager",
+      "source": "Central Maine",
+      "section": "Towns",
+      "published": "2026-12-11T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/vassalboro-names-former-maine-transportation-commissioner-as-town-manager/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "dfe5b3cab8d5",
+      "title": "Death Notice: Denis Adrien Morneau",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-11T06:01:01+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/obituarydenis-adrien-morneau/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "980af0ecf158",
+      "title": "A CMP transmission line project is getting pushback in Greater Portland. Here’s what you need to know.",
+      "source": "Portland Press Herald",
+      "section": "Energy",
+      "published": "2026-12-10T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/10/a-cmp-transmission-line-project-is-getting-pushback-in-greater-portland-heres-what-you-need-to-know/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "25f94fbf6bc4",
+      "title": "Portland Water District customers’ bills to rise 10% in 2027",
+      "source": "Portland Press Herald",
+      "section": "Legislature",
+      "published": "2026-12-10T22:53:26+00:00",
+      "url": "https://www.pressherald.com/2026/12/10/portland-water-district-customers-bills-to-rise-10-in-2027/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9df7ccb3dd1f",
+      "title": "Honoring beloved traditions and creating new ones at Chocolate Church | Column",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-10T21:40:57+00:00",
+      "url": "https://www.pressherald.com/2026/12/10/honoring-beloved-traditions-and-creating-new-ones-at-chocolate-church-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b52b9c4f68cd",
+      "title": "Lubec School Board considers mounting maintenance issues",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-09T19:57:38+00:00",
+      "url": "https://themainemonitor.org/lubec-considers-mounting-school-maintenance-issues/",
+      "also_covered_by": []
+    }
+  ]
+}
