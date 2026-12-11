@@ -1,0 +1,1740 @@
+{
+ "legislature_shown": "132nd",
+ "note_133": "133rd assignments not yet made per official Senate notice",
+ "source": "https://legislature.maine.gov/house/Committees/CommitteeMembersJoint",
+ "committees": [
+  {
+   "name": "Agriculture, Conservation and Forestry",
+   "members": [
+    {
+     "name": "William D. Pluecker",
+     "role": null,
+     "party": "I",
+     "town": "Warren",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1383",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Allison Hepler",
+     "role": null,
+     "party": "D",
+     "town": "Woolwich",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1353",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "James F. Dill",
+     "role": null,
+     "party": "D",
+     "town": "Old Town",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/253",
+     "politician_page": "politicians/house-james-dill.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Stephan M. Bunker",
+     "role": null,
+     "party": "D",
+     "town": "Farmington",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3124",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Sharon C. Frost",
+     "role": "Ranking Member",
+     "party": "U",
+     "town": "Belgrade",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3117",
+     "politician_page": "politicians/house-sharon-frost.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Timothy C. Guerrette",
+     "role": null,
+     "party": "R",
+     "town": "Caribou",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1456",
+     "politician_page": "politicians/house-timothy-guerrette.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Caldwell Jackson",
+     "role": null,
+     "party": "R",
+     "town": "Oxford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1485",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Dean A. Cray",
+     "role": null,
+     "party": "R",
+     "town": "Palmyra",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/249",
+     "politician_page": "politicians/house-dean-cray.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Mark C. Cooper",
+     "role": null,
+     "party": "R",
+     "town": "Windham",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3132",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Nancy J. Theriault",
+     "role": null,
+     "party": "R",
+     "town": "Millinocket",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3142",
+     "politician_page": "politicians/house-nancy-theriault.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Appropriations and Financial Affairs",
+   "members": [
+    {
+     "name": "Drew Gattine",
+     "role": null,
+     "party": "D",
+     "town": "Westbrook",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/68",
+     "politician_page": "politicians/house-drew-gattine.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Ann Higgins Matlack",
+     "role": null,
+     "party": "D",
+     "town": "St. George",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1364",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Michael F. Brennan",
+     "role": null,
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1350",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Holly B. Stover",
+     "role": null,
+     "party": "D",
+     "town": "Boothbay",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1363",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Deqa Dhalac",
+     "role": null,
+     "party": "D",
+     "town": "South Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1476",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Ambureen Rana",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Bangor",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1464",
+     "politician_page": "politicians/house-ambureen-rana.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Jack Ducharme",
+     "role": null,
+     "party": "R",
+     "town": "Madison",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1434",
+     "politician_page": "politicians/house-jack-ducharme.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Kenneth Wade Fredette",
+     "role": null,
+     "party": "R",
+     "town": "Newport",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/65",
+     "politician_page": "politicians/house-kenneth-fredette.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Amy Bradstreet Arata",
+     "role": null,
+     "party": "R",
+     "town": "New Gloucester",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1356",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Mark John Blier",
+     "role": null,
+     "party": "R",
+     "town": "Buxton",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1344",
+     "politician_page": null,
+     "still_serving_133": false
+    }
+   ]
+  },
+  {
+   "name": "Criminal Justice and Public Safety",
+   "members": [
+    {
+     "name": "Tavis Rock Hasenfus",
+     "role": null,
+     "party": "D",
+     "town": "Readfield",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1427",
+     "politician_page": "politicians/house-tavis-hasenfus.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Grayson B. Lookner",
+     "role": null,
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1416",
+     "politician_page": "politicians/house-grayson-lookner.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Nina Azella Milliken",
+     "role": null,
+     "party": "D",
+     "town": "Blue Hill",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1462",
+     "politician_page": "politicians/house-nina-milliken.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Michel A. Lajoie",
+     "role": null,
+     "party": "D",
+     "town": "Lewiston",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/212",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Mana H. Abdi",
+     "role": null,
+     "party": "D",
+     "town": "Lewiston",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1492",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Stephan M. Bunker",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Farmington",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3124",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Robert W. Nutting",
+     "role": null,
+     "party": "R",
+     "town": "Oakland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/218",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Chad R. Perkins",
+     "role": null,
+     "party": "R",
+     "town": "Dover-Foxcroft",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1467",
+     "politician_page": "politicians/senate-chad-r-perkins.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Donald J. Ardell",
+     "role": null,
+     "party": "R",
+     "town": "Monticello",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1457",
+     "politician_page": "politicians/house-donald-ardell.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Mathew David McIntyre",
+     "role": null,
+     "party": "R",
+     "town": "Lowell",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3111",
+     "politician_page": "politicians/house-mathew-mcintyre.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Education and Cultural Affairs",
+   "members": [
+    {
+     "name": "Kelly Noonan Murphy",
+     "role": null,
+     "party": "D",
+     "town": "Scarborough",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1477",
+     "politician_page": "politicians/house-kelly-murphy.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Janice S. Dodge",
+     "role": null,
+     "party": "D",
+     "town": "Belfast",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1366",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Michael F. Brennan",
+     "role": null,
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1350",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "W. Edward Crockett",
+     "role": null,
+     "party": "U",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1351",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Holly T. Sargent",
+     "role": null,
+     "party": "D",
+     "town": "York",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1471",
+     "politician_page": "politicians/house-holly-sargent.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Christina R.C. Mitchell",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Cumberland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3135",
+     "politician_page": "politicians/house-christina-mitchell.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Sheila A. Lyman",
+     "role": null,
+     "party": "R",
+     "town": "Livermore Falls",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1424",
+     "politician_page": "politicians/house-sheila-lyman.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Barbara A. Bagshaw",
+     "role": null,
+     "party": "R",
+     "town": "Windham",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1473",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Kimberly M. Haggan",
+     "role": null,
+     "party": "R",
+     "town": "Hampden",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3113",
+     "politician_page": "politicians/house-kimberly-haggan.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Nathan M. Carlow",
+     "role": null,
+     "party": "R",
+     "town": "Buxton",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1411",
+     "politician_page": null,
+     "still_serving_133": false
+    }
+   ]
+  },
+  {
+   "name": "Energy, Utilities and Technology",
+   "members": [
+    {
+     "name": "Melanie F. Sachs",
+     "role": null,
+     "party": "D",
+     "town": "Freeport",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1420",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Christopher J. Kessler",
+     "role": null,
+     "party": "D",
+     "town": "South Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1384",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Valli D. Geiger",
+     "role": null,
+     "party": "D",
+     "town": "Rockland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1430",
+     "politician_page": "politicians/house-valli-geiger.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Sophia B. Warren",
+     "role": null,
+     "party": "D",
+     "town": "Scarborough",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1413",
+     "politician_page": "politicians/senate-sophia-b-warren.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Walter Gerard Runte Jr.",
+     "role": null,
+     "party": "D",
+     "town": "York",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1470",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Kilton M. Webb",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Durham",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3131",
+     "politician_page": "politicians/house-kilton-webb.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Steven D. Foster",
+     "role": null,
+     "party": "R",
+     "town": "Dexter",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1370",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Nathan J. Wadsworth",
+     "role": null,
+     "party": "R",
+     "town": "Hiram",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/46",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Reagan L. Paul",
+     "role": null,
+     "party": "R",
+     "town": "Winterport",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1496",
+     "politician_page": "politicians/house-reagan-paul.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Mathew David McIntyre",
+     "role": null,
+     "party": "R",
+     "town": "Lowell",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3111",
+     "politician_page": "politicians/house-mathew-mcintyre.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Environment and Natural Resources",
+   "members": [
+    {
+     "name": "Victoria W. Doudera",
+     "role": null,
+     "party": "D",
+     "town": "Camden",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1365",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Arthur L. Bell",
+     "role": null,
+     "party": "D",
+     "town": "Yarmouth",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1419",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Morgan J. Rielly",
+     "role": null,
+     "party": "D",
+     "town": "Westbrook",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1414",
+     "politician_page": "politicians/house-morgan-rielly.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Laurie Osher",
+     "role": null,
+     "party": "D",
+     "town": "Orono",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1436",
+     "politician_page": "politicians/house-laurie-osher.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Daniel J. Ankeles",
+     "role": null,
+     "party": "D",
+     "town": "Brunswick",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1495",
+     "politician_page": "politicians/house-daniel-ankeles.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "William R. Bridgeo",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Augusta",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1504",
+     "politician_page": "politicians/house-william-bridgeo.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Richard H. Campbell",
+     "role": null,
+     "party": "R",
+     "town": "Orrington",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/21",
+     "politician_page": "politicians/house-richard-campbell.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Michael Soboleski",
+     "role": null,
+     "party": "R",
+     "town": "Phillips",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1482",
+     "politician_page": "politicians/house-michael-soboleski.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "David C. Woodsome",
+     "role": null,
+     "party": "R",
+     "town": "Waterboro",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1480",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Tammy L. Schmersal-Burgess",
+     "role": null,
+     "party": "R",
+     "town": "Mexico",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1483",
+     "politician_page": "politicians/house-tammy-schmersal-burgess.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Government Oversight Committee",
+   "members": [
+    {
+     "name": "Anne-Marie Mastraccio",
+     "role": null,
+     "party": "D",
+     "town": "Sanford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/111",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Holly B. Stover",
+     "role": null,
+     "party": "D",
+     "town": "Boothbay",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1363",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Adam R. Lee",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Auburn",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1491",
+     "politician_page": "politicians/house-adam-lee.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Chad R. Perkins",
+     "role": null,
+     "party": "R",
+     "town": "Dover-Foxcroft",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1467",
+     "politician_page": "politicians/senate-chad-r-perkins.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Michael H. Lemelin",
+     "role": null,
+     "party": "R",
+     "town": "Chelsea",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1428",
+     "politician_page": "politicians/house-michael-lemelin.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "John M. Eder",
+     "role": null,
+     "party": "R",
+     "town": "Waterboro",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/490",
+     "politician_page": "politicians/house-john-eder.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Health and Human Services",
+   "members": [
+    {
+     "name": "Michele Meyer",
+     "role": null,
+     "party": "D",
+     "town": "Eliot",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1337",
+     "politician_page": "politicians/senate-michele-meyer.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Samuel Lewis Zager",
+     "role": null,
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1418",
+     "politician_page": "politicians/house-samuel-zager.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Daniel Joseph Shagoury",
+     "role": null,
+     "party": "D",
+     "town": "Hallowell",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1503",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Anne P. Graham",
+     "role": null,
+     "party": "D",
+     "town": "North Yarmouth",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/259",
+     "politician_page": "politicians/house-anne-graham.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Flavia M. DeBrito",
+     "role": null,
+     "party": "D",
+     "town": "Waterville",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3121",
+     "politician_page": "politicians/house-flavia-debrito.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Julia A.G. McCabe",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Lewiston",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3130",
+     "politician_page": "politicians/house-julia-mccabe.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Michael H. Lemelin",
+     "role": null,
+     "party": "R",
+     "town": "Chelsea",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1428",
+     "politician_page": "politicians/house-michael-lemelin.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Lucien J.B. Daigle",
+     "role": null,
+     "party": "R",
+     "town": "Fort Kent",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3106",
+     "politician_page": "politicians/senate-lucien-daigle.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Abigail W. Griffin",
+     "role": null,
+     "party": "R",
+     "town": "Levant",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1369",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Ann Fredericks",
+     "role": null,
+     "party": "R",
+     "town": "Sanford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1468",
+     "politician_page": null,
+     "still_serving_133": false
+    }
+   ]
+  },
+  {
+   "name": "Health Coverage, Insurance and Financial Services",
+   "members": [
+    {
+     "name": "Kristi Michele Mathieson",
+     "role": null,
+     "party": "D",
+     "town": "Kittery",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1406",
+     "politician_page": "politicians/house-kristi-mathieson.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Poppy Arford",
+     "role": null,
+     "party": "D",
+     "town": "Brunswick",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1421",
+     "politician_page": "politicians/house-poppy-arford.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Anne-Marie Mastraccio",
+     "role": null,
+     "party": "D",
+     "town": "Sanford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/111",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Michelle Nicole Boyer",
+     "role": null,
+     "party": "D",
+     "town": "Cape Elizabeth",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3138",
+     "politician_page": "politicians/house-michelle-boyer.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Sally Jeane Cluchey",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Bowdoinham",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1501",
+     "politician_page": "politicians/house-sally-cluchey.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Robert A. Foley",
+     "role": null,
+     "party": "R",
+     "town": "Wells",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/64",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Joshua K. Morris",
+     "role": null,
+     "party": "R",
+     "town": "Turner",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1359",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Rolf A. Olsen Jr.",
+     "role": null,
+     "party": "R",
+     "town": "Raymond",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3128",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Paul R. Flynn",
+     "role": null,
+     "party": "R",
+     "town": "Albion",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3120",
+     "politician_page": "politicians/house-paul-flynn.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Marygrace Caroline Cimino",
+     "role": null,
+     "party": "R",
+     "town": "Bridgton",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3127",
+     "politician_page": null,
+     "still_serving_133": false
+    }
+   ]
+  },
+  {
+   "name": "Housing and Economic Development",
+   "members": [
+    {
+     "name": "Traci Gere",
+     "role": null,
+     "party": "D",
+     "town": "Kennebunkport",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1408",
+     "politician_page": "politicians/house-traci-gere.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Grayson B. Lookner",
+     "role": null,
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1416",
+     "politician_page": "politicians/house-grayson-lookner.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Cheryl A. Golek",
+     "role": null,
+     "party": "D",
+     "town": "Harpswell",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1494",
+     "politician_page": "politicians/house-cheryl-golek.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Marc G. Malon II",
+     "role": null,
+     "party": "D",
+     "town": "Biddeford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1478",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Cassie Julia",
+     "role": null,
+     "party": "D",
+     "town": "Waterville",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3122",
+     "politician_page": "politicians/house-cassie-julia.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Yusuf M. Yusuf",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3137",
+     "politician_page": "politicians/house-yusuf-yusuf.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Amanda N. Collamore",
+     "role": null,
+     "party": "R",
+     "town": "Pittsfield",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1432",
+     "politician_page": "politicians/house-amanda-collamore.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Arthur Kevin Mingo",
+     "role": null,
+     "party": "R",
+     "town": "Calais",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3107",
+     "politician_page": "politicians/house-arthur-mingo.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Mark Walker",
+     "role": null,
+     "party": "R",
+     "town": "Naples",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1487",
+     "politician_page": "politicians/house-mark-walker.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "John M. Eder",
+     "role": null,
+     "party": "R",
+     "town": "Waterboro",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/490",
+     "politician_page": "politicians/house-john-eder.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Inland Fisheries and Wildlife",
+   "members": [
+    {
+     "name": "Tiffany Roberts",
+     "role": null,
+     "party": "D",
+     "town": "South Berwick",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1385",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "James F. Dill",
+     "role": null,
+     "party": "D",
+     "town": "Old Town",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/253",
+     "politician_page": "politicians/house-james-dill.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Sally Jeane Cluchey",
+     "role": null,
+     "party": "D",
+     "town": "Bowdoinham",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1501",
+     "politician_page": "politicians/house-sally-cluchey.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "William R. Bridgeo",
+     "role": null,
+     "party": "D",
+     "town": "Augusta",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1504",
+     "politician_page": "politicians/house-william-bridgeo.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Parnell William Terry",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Gorham",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3133",
+     "politician_page": "politicians/house-parnell-terry.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Richard G. Mason",
+     "role": null,
+     "party": "R",
+     "town": "Lisbon",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/158",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Stephen J. Wood",
+     "role": null,
+     "party": "R",
+     "town": "Greene",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/40",
+     "politician_page": "politicians/house-stephen-wood.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Michael J. Lance",
+     "role": null,
+     "party": "R",
+     "town": "Paris",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3125",
+     "politician_page": "politicians/house-michael-lance.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "James E. Thorne",
+     "role": null,
+     "party": "R",
+     "town": "Carmel",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1431",
+     "politician_page": "politicians/house-james-thorne.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "David C. Woodsome",
+     "role": null,
+     "party": "R",
+     "town": "Waterboro",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1480",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Brian Reynolds",
+     "role": null,
+     "party": "T",
+     "town": "the Houlton Band of Maliseet Indians",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3140",
+     "politician_page": "politicians/house-brian-reynolds.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Joint Select Committee on Joint Rules",
+   "members": [
+    {
+     "name": "Matt Moonen",
+     "role": null,
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/118",
+     "politician_page": "politicians/house-matt-moonen.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Holly T. Sargent",
+     "role": null,
+     "party": "D",
+     "town": "York",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1471",
+     "politician_page": "politicians/house-holly-sargent.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Ryan D. Fecteau",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Biddeford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/63",
+     "politician_page": "politicians/house-ryan-fecteau.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Billy Bob Faulkingham",
+     "role": null,
+     "party": "R",
+     "town": "Winter Harbor",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1379",
+     "politician_page": "politicians/senate-billy-bob-faulkingham.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Katrina J. Smith",
+     "role": null,
+     "party": "R",
+     "town": "Palermo",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1505",
+     "politician_page": "politicians/house-katrina-smith.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Judiciary",
+   "members": [
+    {
+     "name": "Amy D. Kuhn",
+     "role": null,
+     "party": "D",
+     "town": "Falmouth",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1474",
+     "politician_page": "politicians/house-amy-kuhn.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Adam R. Lee",
+     "role": null,
+     "party": "D",
+     "town": "Auburn",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1491",
+     "politician_page": "politicians/house-adam-lee.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "David A. Sinclair",
+     "role": null,
+     "party": "D",
+     "town": "Bath",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1508",
+     "politician_page": "politicians/house-david-sinclair.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Eleanor Y. Sato",
+     "role": null,
+     "party": "D",
+     "town": "Gorham",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3134",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Dylan R. Pugh",
+     "role": null,
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3136",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Dani L. O'Halloran",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Brewer",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3112",
+     "politician_page": "politicians/house-dani-o-halloran.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Jennifer L. Poirier",
+     "role": null,
+     "party": "R",
+     "town": "Skowhegan",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1433",
+     "politician_page": "politicians/house-jennifer-poirier.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Rachel A. Henderson",
+     "role": null,
+     "party": "R",
+     "town": "Rumford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1484",
+     "politician_page": "politicians/house-rachel-henderson.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Elizabeth M. Caruso",
+     "role": null,
+     "party": "R",
+     "town": "Caratunk",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3123",
+     "politician_page": "politicians/senate-elizabeth-m-caruso.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Mark Michael Babin",
+     "role": null,
+     "party": "R",
+     "town": "Fort Fairfield",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1455",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Aaron M. Dana",
+     "role": null,
+     "party": "T",
+     "town": "Princeton",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1507",
+     "politician_page": null,
+     "still_serving_133": false
+    }
+   ]
+  },
+  {
+   "name": "Labor",
+   "members": [
+    {
+     "name": "Amy J. Roeder",
+     "role": null,
+     "party": "D",
+     "town": "Bangor",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1437",
+     "politician_page": "politicians/senate-amy-j-roeder.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Valli D. Geiger",
+     "role": null,
+     "party": "D",
+     "town": "Rockland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1430",
+     "politician_page": "politicians/house-valli-geiger.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Matthew D. Beck",
+     "role": null,
+     "party": "D",
+     "town": "South Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1509",
+     "politician_page": "politicians/house-matthew-beck.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Charles A. Skold",
+     "role": null,
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1475",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Rafael Leo Macias",
+     "role": null,
+     "party": "D",
+     "town": "Topsham",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3116",
+     "politician_page": "politicians/house-rafael-macias.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Marshall F. Archer",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Saco",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3139",
+     "politician_page": "politicians/house-marshall-archer.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Gary A. Drinkwater",
+     "role": null,
+     "party": "R",
+     "town": "Milford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1376",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Laurel D. Libby",
+     "role": null,
+     "party": "R",
+     "town": "Auburn",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1423",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Alicia Collins",
+     "role": null,
+     "party": "R",
+     "town": "Sidney",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3119",
+     "politician_page": "politicians/house-alicia-collins.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Michael Soboleski",
+     "role": null,
+     "party": "R",
+     "town": "Phillips",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1482",
+     "politician_page": "politicians/house-michael-soboleski.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Marine Resources",
+   "members": [
+    {
+     "name": "Allison Hepler",
+     "role": null,
+     "party": "D",
+     "town": "Woolwich",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1353",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Morgan J. Rielly",
+     "role": null,
+     "party": "D",
+     "town": "Westbrook",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1414",
+     "politician_page": "politicians/house-morgan-rielly.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Cheryl A. Golek",
+     "role": null,
+     "party": "D",
+     "town": "Harpswell",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1494",
+     "politician_page": "politicians/house-cheryl-golek.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Holly Rae Eaton",
+     "role": null,
+     "party": "D",
+     "town": "Deer Isle",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1461",
+     "politician_page": "politicians/house-holly-eaton.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Wayne K. Farrin",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Jefferson",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3115",
+     "politician_page": "politicians/house-wayne-farrin.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "James E. Thorne",
+     "role": null,
+     "party": "R",
+     "town": "Carmel",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1431",
+     "politician_page": "politicians/house-james-thorne.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Tiffany Strout",
+     "role": null,
+     "party": "R",
+     "town": "Harrington",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1459",
+     "politician_page": "politicians/house-tiffany-strout.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Irene A. Gifford",
+     "role": null,
+     "party": "R",
+     "town": "Lincoln",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1465",
+     "politician_page": "politicians/house-irene-gifford.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Abden S. Simmons",
+     "role": null,
+     "party": "R",
+     "town": "Waldoboro",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/144",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Peter Conley Wood",
+     "role": null,
+     "party": "R",
+     "town": "Norway",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3126",
+     "politician_page": null,
+     "still_serving_133": false
+    }
+   ]
+  },
+  {
+   "name": "State and Local Government",
+   "members": [
+    {
+     "name": "Suzanne M. Salisbury",
+     "role": null,
+     "party": "D",
+     "town": "Westbrook",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1415",
+     "politician_page": "politicians/house-suzanne-salisbury.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Lori K. Gramlich",
+     "role": null,
+     "party": "D",
+     "town": "Old Orchard Beach",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1342",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Lynn Holland Copeland",
+     "role": null,
+     "party": "D",
+     "town": "Saco",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1410",
+     "politician_page": "politicians/house-lynn-copeland.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "David M. Rollins",
+     "role": null,
+     "party": "D",
+     "town": "Augusta",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3118",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Wayne K. Farrin",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Jefferson",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3115",
+     "politician_page": "politicians/house-wayne-farrin.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Randall Adam Greenwood",
+     "role": null,
+     "party": "R",
+     "town": "Wales",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/208",
+     "politician_page": "politicians/house-randall-greenwood.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Jeffrey Sean Adams",
+     "role": null,
+     "party": "R",
+     "town": "Lebanon",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1469",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Kimberly J. Pomerleau",
+     "role": null,
+     "party": "R",
+     "town": "Standish",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1488",
+     "politician_page": "politicians/senate-kimberly-pomerleau.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Joseph F. Underwood",
+     "role": null,
+     "party": "R",
+     "town": "Presque Isle",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1444",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "William R. Tuell",
+     "role": null,
+     "party": "R",
+     "town": "East Machias",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/49",
+     "politician_page": "politicians/house-william-tuell.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Taxation",
+   "members": [
+    {
+     "name": "Daniel Sayre",
+     "role": null,
+     "party": "D",
+     "town": "Kennebunk",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1479",
+     "politician_page": "politicians/senate-daniel-r-sayre.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Ann Higgins Matlack",
+     "role": null,
+     "party": "D",
+     "town": "St. George",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1364",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "W. Edward Crockett",
+     "role": null,
+     "party": "U",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1351",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Gary Friedmann",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Bar Harbor",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3109",
+     "politician_page": "politicians/house-gary-friedmann.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Shelley Rudnicki",
+     "role": null,
+     "party": "R",
+     "town": "Fairfield",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1371",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Tracy L. Quint",
+     "role": null,
+     "party": "R",
+     "town": "Hodgdon",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1443",
+     "politician_page": "politicians/house-tracy-quint.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Russell P. White",
+     "role": null,
+     "party": "R",
+     "town": "Ellsworth",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3108",
+     "politician_page": "politicians/house-russell-white.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Thomas A. Lavigne",
+     "role": null,
+     "party": "R",
+     "town": "Berwick",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1472",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Gregory Lewis Swallow",
+     "role": null,
+     "party": "R",
+     "town": "Houlton",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1381",
+     "politician_page": null,
+     "still_serving_133": false
+    }
+   ]
+  },
+  {
+   "name": "Transportation",
+   "members": [
+    {
+     "name": "Michael F. Brennan",
+     "role": null,
+     "party": "D",
+     "town": "Portland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1350",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Karen L. Montell",
+     "role": null,
+     "party": "D",
+     "town": "Gardiner",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1502",
+     "politician_page": "politicians/house-karen-montell.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Daniel J. Ankeles",
+     "role": null,
+     "party": "D",
+     "town": "Brunswick",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1495",
+     "politician_page": "politicians/house-daniel-ankeles.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Holly Rae Eaton",
+     "role": null,
+     "party": "D",
+     "town": "Deer Isle",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1461",
+     "politician_page": "politicians/house-holly-eaton.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Michael Ray",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Lincolnville",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3114",
+     "politician_page": "politicians/house-michael-ray.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Wayne R. Parry",
+     "role": null,
+     "party": "R",
+     "town": "Arundel",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/124",
+     "politician_page": "politicians/house-wayne-parry.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Roger Clarence Albert",
+     "role": null,
+     "party": "R",
+     "town": "Madawaska",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1454",
+     "politician_page": "politicians/house-roger-albert.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Richard G. Mason",
+     "role": null,
+     "party": "R",
+     "town": "Lisbon",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/158",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "James Lee White",
+     "role": null,
+     "party": "R",
+     "town": "Guilford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1466",
+     "politician_page": "politicians/house-james-white.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Steven M. Bishop",
+     "role": null,
+     "party": "R",
+     "town": "Bucksport",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3110",
+     "politician_page": "politicians/house-steven-bishop.html",
+     "still_serving_133": true
+    }
+   ]
+  },
+  {
+   "name": "Veterans and Legal Affairs",
+   "members": [
+    {
+     "name": "Laura D. Supica",
+     "role": null,
+     "party": "D",
+     "town": "Bangor",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1438",
+     "politician_page": "politicians/house-laura-supica.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Sean Faircloth",
+     "role": null,
+     "party": "D",
+     "town": "Bangor",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/430",
+     "politician_page": "politicians/house-sean-faircloth.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Anne P. Graham",
+     "role": null,
+     "party": "D",
+     "town": "North Yarmouth",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/259",
+     "politician_page": "politicians/house-anne-graham.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Marc G. Malon II",
+     "role": null,
+     "party": "D",
+     "town": "Biddeford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1478",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Parnell William Terry",
+     "role": "Ranking Member",
+     "party": "D",
+     "town": "Gorham",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3133",
+     "politician_page": "politicians/house-parnell-terry.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "David W. Boyer Jr.",
+     "role": null,
+     "party": "R",
+     "town": "Poland",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1489",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Ann Fredericks",
+     "role": null,
+     "party": "R",
+     "town": "Sanford",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1468",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Quentin J. Chapman",
+     "role": null,
+     "party": "R",
+     "town": "Auburn",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3129",
+     "politician_page": null,
+     "still_serving_133": false
+    },
+    {
+     "name": "Benjamin C. Hymes",
+     "role": null,
+     "party": "R",
+     "town": "Waldo",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/1497",
+     "politician_page": "politicians/house-benjamin-hymes.html",
+     "still_serving_133": true
+    },
+    {
+     "name": "Sharon C. Frost",
+     "role": null,
+     "party": "U",
+     "town": "Belgrade",
+     "official_profile": "https://legislature.maine.gov/house/MemberProfiles/Details/3117",
+     "politician_page": "politicians/house-sharon-frost.html",
+     "still_serving_133": true
+    }
+   ]
+  }
+ ]
+}
