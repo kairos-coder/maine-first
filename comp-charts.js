@@ -17,27 +17,61 @@
     if(s.group){s.group.hide();s.group.attr({visibility:"hidden",opacity:0});}
     if(s.markerGroup){s.markerGroup.hide();}
     s.data.forEach(function(p){if(p.graphic){p.graphic.hide();p.graphic.attr({visibility:"hidden",opacity:0});if(p.graphic.element)p.graphic.element.style.display="none";}});
-    var rows=opts.rows, n=s.data.length;
-    var cx=chart.chartWidth/2, cy=chart.plotTop+chart.plotHeight;
-    var outer=Math.min(chart.plotWidth/2-16,chart.plotHeight-8)*opts.scale;
-    var inner=outer*0.42;
+    var mobile=chart.chartWidth<=640;
+    var rows=(mobile&&opts.rowsMobile)?opts.rowsMobile:opts.rows, n=s.data.length;
+    var cx=chart.plotLeft+chart.plotWidth/2, cy=chart.plotTop+chart.plotHeight;
+    // House (155 faces): tall elliptical hemicycle. A semicircle on a phone
+    // caps faces at ~14px; stretching the arc vertically buys real face size.
+    var ellipse=!!opts.ellipse;
+    var rx,ry,outer,inner;
+    if(ellipse){rx=chart.plotWidth/2-20;ry=chart.plotHeight-34;cy-=16;}
+    else{outer=Math.min(chart.plotWidth/2-16,chart.plotHeight-8)*opts.scale;inner=outer*0.42;}
     var radii=[],weights=[],wsum=0;
-    for(var i=0;i<rows;i++){var rr=rows===1?outer:inner+(outer-inner)*i/(rows-1);radii.push(rr);weights.push(rr);wsum+=rr;}
+    for(var i=0;i<rows;i++){
+      var innerF=(mobile&&opts.innerFMobile)?opts.innerFMobile:opts.innerF;
+      var rr=ellipse?(innerF+(1-innerF)*i/(rows-1)):(rows===1?outer:inner+(outer-inner)*i/(rows-1));
+      radii.push(rr);weights.push(rr);wsum+=rr;}
     var perRow=weights.map(function(w){return Math.max(1,Math.round(n*w/wsum));});
     while(perRow.reduce(function(a,b){return a+b;},0)>n)perRow[perRow.indexOf(Math.max.apply(null,perRow))]--;
     while(perRow.reduce(function(a,b){return a+b;},0)<n)perRow[rows-1]++;
     var slots=[];
     radii.forEach(function(rr,row){
-      for(var j=0;j<perRow[row];j++){
-        var t=perRow[row]===1?0.5:j/(perRow[row]-1);
-        var ang=Math.PI*(1-t); // left -> right over the top
-        slots.push({x:cx+rr*Math.cos(ang),y:cy-rr*Math.sin(ang),ang:ang,row:row});
+      if(ellipse){
+        // Equal arc-length spacing: uniform angle crowds faces at the top
+        // of a tall ellipse (spacing there scales with rx, not ry).
+        var S=400,pts=[],cum=[0];
+        for(var k=0;k<=S;k++){var a=Math.PI*(1-k/S);
+          pts.push({x:cx+rx*rr*Math.cos(a),y:cy-ry*rr*Math.sin(a),ang:a});
+          if(k>0){var dx=pts[k].x-pts[k-1].x,dy=pts[k].y-pts[k-1].y;
+            cum.push(cum[k-1]+Math.sqrt(dx*dx+dy*dy));}}
+        var total=cum[S];
+        for(var j=0;j<perRow[row];j++){
+          var target=perRow[row]===1?total/2:total*j/(perRow[row]-1);
+          var lo=0,hi=S;while(lo<hi){var mid=(lo+hi)>>1;if(cum[mid]<target)lo=mid+1;else hi=mid;}
+          var p=pts[Math.max(lo,0)];
+          slots.push({x:p.x,y:p.y,ang:p.ang,row:row});
+        }
+      }else{
+        for(var j=0;j<perRow[row];j++){
+          var t=perRow[row]===1?0.5:j/(perRow[row]-1);
+          var ang=Math.PI*(1-t); // left -> right over the top
+          slots.push({x:cx+rr*Math.cos(ang),y:cy-rr*Math.sin(ang),ang:ang,row:row});
+        }
       }
     });
     slots.sort(function(a,b){return b.ang-a.ang||a.row-b.row;});
-    var rowGap=rows>1?(outer-inner)/(rows-1):outer*0.3;
-    var arcGap=Math.PI*inner/Math.max(perRow[0],1);
-    var r=Math.min(rowGap,arcGap)*0.52*opts.grow; cy-=r*0.95;
+    var r,yOff;
+    if(ellipse){
+      var minD=1e9;
+      for(var a=0;a<slots.length;a++)for(var b=a+1;b<slots.length;b++){
+        var dx=slots[a].x-slots[b].x,dy=slots[a].y-slots[b].y,d=dx*dx+dy*dy;
+        if(d<minD)minD=d;}
+      r=Math.sqrt(minD)*0.47;yOff=0;
+    }else{
+      var rowGap=rows>1?(outer-inner)/(rows-1):outer*0.3;
+      var arcGap=Math.PI*inner/Math.max(perRow[0],1);
+      r=Math.min(rowGap,arcGap)*0.52*opts.grow;yOff=r*0.95;
+    }
     var g=chart.renderer.g('seat-faces').attr({zIndex:6}).add();
     chart._faces=g;
     var tip=chart._tip;
@@ -45,7 +79,7 @@
       tip.style.cssText='position:absolute;pointer-events:none;background:#030712;color:#fff;border:2px solid #cb1414;padding:8px 10px;font:14px Archivo,sans-serif;display:none;z-index:9;max-width:240px';
       chart.container.style.position='relative';chart.container.appendChild(tip);}
     s.data.forEach(function(p,i){
-      var sl=slots[i]; if(!sl)return; sl={x:sl.x,y:sl.y-r*0.95};
+      var sl=slots[i]; if(!sl)return; sl={x:sl.x,y:sl.y-yOff};
       var face=chart.renderer.g('seat-face').add(g);
       face.element.style.cursor='pointer';
       if(p.photo){
@@ -114,11 +148,12 @@
   }
   function init(){
     fetch('data/roster.json').then(function(r){return r.json();}).then(function(d){
-      // Senate: bigger faces. House: zoomed out a bit so 155 faces breathe.
+      // Senate: semicircle, big faces. House: tall elliptical hemicycle,
+      // fewer rows on mobile so 155 faces stay readable (~25px on phone).
       draw('comp-senate','Senate — 35 seats',d.senate,'senate',
         {height:540,heightMobile:400,size:'178%',sizeMobile:'112%',ring:4,grow:1.25,padding:2,rows:4,scale:0.97});
       draw('comp-house','House — 151 seats + 4 Tribal',d.house,'house',
-        {height:660,heightMobile:500,size:'152%',sizeMobile:'92%',ring:2.5,grow:1.15,padding:1,rows:8,scale:0.88});
+        {height:700,heightMobile:720,size:'152%',sizeMobile:'92%',ring:2.5,grow:1,padding:1,rows:7,rowsMobile:5,ellipse:true,innerF:0.30,innerFMobile:0.36});
     }).catch(function(){/* fallback text in HTML stands */});
   }
   if(window.Highcharts&&Highcharts.seriesTypes&&Highcharts.seriesTypes.item){init();}
