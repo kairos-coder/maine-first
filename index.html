@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maine First</title>
   <meta name="description" content="Maine news, picked by hand and by rule. Every headline links to the original source.">
-  <link rel="stylesheet" href="style.css?v=ticker1">
+  <link rel="stylesheet" href="style.css?v=cards1">
+  <link rel="stylesheet" href="hero.css?v=bg1">
 </head>
 <body>
   <div class="ticker" id="ticker" aria-label="Latest Maine headlines">
@@ -26,6 +27,14 @@
       <section class="col"><ul id="col-3"></ul></section>
     </div>
     <noscript><p class="notice">This page needs JavaScript to show headlines.</p></noscript>
+
+    <section class="graphics" id="graphics">
+      <h2>Graphics &amp; Editorials</h2>
+      <p class="graphics-note">Share cards and editorial scaffolds from today's draft queue.
+      Nothing here posts itself &mdash; every card waits for Matthew's tap.</p>
+      <div class="card-grid" id="card-grid"></div>
+      <p class="graphics-note" id="editorial-link"></p>
+    </section>
   </main>
 
   <footer class="foot">
@@ -34,5 +43,28 @@
   </footer>
 
   <script src="app.js?v=ticker1"></script>
+  <script src="hero.js?v=bg1"></script>
+
+  <script>
+  fetch("cards/index.json", {cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{
+    if(!d) return;
+    var grid=document.getElementById("card-grid");
+    d.cards.forEach(c=>{
+      var fig=document.createElement("figure"); fig.className="share-card";
+      var img=document.createElement("img"); img.src=c.file; img.alt=c.headline; img.loading="lazy";
+      var cap=document.createElement("figcaption");
+      var a=document.createElement("a"); a.href=c.url; a.rel="noopener noreferrer"; a.target="_blank";
+      a.textContent=c.source+" \u00b7 "+c.date+" \u00b7 awaiting tap";
+      cap.appendChild(a); fig.appendChild(img); fig.appendChild(cap); grid.appendChild(fig);
+    });
+    if(d.editorial_queue){
+      var p=document.getElementById("editorial-link");
+      var a=document.createElement("a");
+      a.href="https://github.com/kairos-coder/maine-first/blob/main/"+d.editorial_queue;
+      a.textContent="Today's editorial queue ("+d.date+") \u2014 scaffolds, finished by hand";
+      p.appendChild(a);
+    }
+  }).catch(()=>{});
+  </script>
 </body>
 </html>

@@ -1,0 +1,10 @@
+/* Rotating NightCafe hero backgrounds (Maine picks from Gaia deck) */
+.masthead{position:relative;overflow:hidden;isolation:isolate;background:#101010}
+.hero-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;transform:scale(1.04)}
+.hero-bg.on{opacity:1}
+.masthead::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,10,.62),rgba(10,10,10,.78) 70%,rgba(10,10,10,.92))}
+.masthead .wordmark{color:#f5eee5;text-shadow:0 2px 18px rgba(0,0,0,.65)}
+.masthead .tagline{color:#f5eee5e6}
+.masthead .stamp{color:#d8d2c4}
+.hero-credit{position:absolute;right:.6rem;bottom:.45rem;font:500 .62rem/1 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#f5eee599}
+@media (prefers-reduced-motion:reduce){.hero-bg{transition:none}}
