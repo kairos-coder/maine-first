@@ -6,3 +6,10 @@
 .chamber{border:2px solid #101010;padding:1rem}.good-card{border-top:8px solid #cb1414}.bad-card{border-top:8px solid #2456c8}.num{font-size:3.5rem;font-weight:900;margin:0}
 .committees{columns:2;list-style:none;padding:0}.committee{padding:.35rem 0;border-bottom:1px solid #ddd}.dot{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:#cb1414;margin-right:.5rem}
 table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #ccc;padding:.5rem;text-align:left}.good-t{color:#cb1414;font-weight:700}.bad-t{color:#2456c8;font-weight:700}.note{color:#63615d}
+
+.roster-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.member{border-top:4px solid #888;padding:8px;background:#fff8}
+.member.good{border-color:#cb1414}.member.bad{border-color:#2456a6}
+.member img{width:100%;height:150px;object-fit:cover;object-position:top}
+.member h3{font-size:1rem;margin:.4rem 0}.member p{font-size:.85rem;margin:.2rem 0}
+.no-photo{height:150px;display:grid;place-items:center;background:#ddd}

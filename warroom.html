@@ -46,9 +46,12 @@
 <section><h2>Session Calendar</h2><p class="note">Live dates pull from the Legislature calendar; placeholders until the scraper wires in.</p>
 <ul class="cal"><li><span class="good-t">Session convenes</span> — see official calendar</li><li><span class="good-t">Committee hearings</span> — weekly, by committee</li><li><span class="bad-t">Cloture / filing deadlines</span> — watch</li><li><span class="good-t">Adjournment</span> — statutory</li></ul>
 <p><a href="https://legislature.maine.gov/calendar/">Official legislative calendar →</a></p></section>
+<section><h2>The Roster — Faces &amp; Districts</h2><p class="note">133rd Legislature, scraped from legislature.maine.gov. Red good, blue bad.</p>
+<p><input id="roster-q" type="search" placeholder="Search name, town, district"> <select id="roster-chamber"><option value="">Both chambers</option><option value="senate">Senate</option><option value="house">House</option></select> <span id="roster-count"></span></p>
+<div id="roster-grid" class="roster-grid"></div></section>
 <section><h2>Chamber Composition</h2><p>Certified November 2026 results. Red = Republican / good · Blue = Democrat / bad.</p>
-<div id="comp-senate"><p>Senate: <span style="color:#cb1414">■</span> 11 R · <span style="color:#2456a6">■</span> 24 D</p></div>
+<div id="comp-senate"><p>Senate: <span style="color:#cb1414">■</span> 11 R · <span style="color:#2456a6">■</span> 23 D · 1 vacant (District 29)</p></div>
 <div id="comp-house"><p>House: <span style="color:#cb1414">■</span> 61 R · <span style="color:#2456a6">■</span> 87 D · 3 Independent</p></div>
 <p><a href="politicians/index.html">Politician pages →</a></p></section>
 <script src="https://code.highcharts.com/highcharts.js"></script><script src="comp-charts.js?v=comp1"></script>
-</main><footer class="foot"><p>Maine First, Augusta last. Curated from Bucksport, Maine.</p></footer><script src="nav.js?v=nav1"></script></body></html>
+<script src="roster.js?v=roster1"></script></main><footer class="foot"><p>Maine First, Augusta last. Curated from Bucksport, Maine.</p></footer><script src="nav.js?v=nav1"></script></body></html>
