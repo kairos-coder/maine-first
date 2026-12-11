@@ -169,3 +169,29 @@ a:focus-visible { outline: 3px solid var(--alert); outline-offset: 2px; }
 
 .doors{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;background:#101010;color:#f5eee5;padding:.7rem 1rem;font-family:"Roboto Mono",monospace;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;border-bottom:4px solid #cb1414}
 .doors a{color:#f5eee5;text-decoration:none}.doors a:hover{color:#cb1414}.doors-estate{margin-left:auto;color:#a3a3a3}
+
+/* Front page: editorials beside wire, inverted palette */
+.front{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;max-width:82rem;margin:0 auto;align-items:start}
+.opinion-col{background:#101010;color:#f5eee5;border-top:6px solid #cb1414;padding:1rem 1.25rem 2rem;margin:0;max-width:none}
+.opinion-col h2{color:#f5eee5;text-align:left}
+.opinion-col .ed-kicker{text-align:left;color:#ff4d4d}
+.ed-card{background:#171717;border:1px solid #333;border-left:6px solid #cb1414;padding:1rem;margin:0 0 1rem}
+.ed-card h3{margin:.5rem 0;font:900 clamp(1.4rem,3vw,2rem)/1.12 var(--serif)}
+.ed-card h3 a{color:#f5eee5;text-decoration:none}
+.ed-card h3 a:hover{color:#ff4d4d;text-decoration:underline}
+.ed-card p{color:#d8d0c2;margin:.4rem 0}
+.ed-by{font:700 .72rem/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#a3a3a3!important}
+.tag{display:inline-block;font:900 .68rem/1 ui-monospace,monospace;letter-spacing:.18em;padding:.32rem .5rem;text-transform:uppercase}
+.tag-opinion{background:#cb1414;color:#fff}
+.tag-wire{background:#101010;color:#f5eee5;margin-bottom:.35rem}
+.wire-col{background:#fcfbf9;color:#0d0c0c;border-top:6px solid #101010;padding:1rem 1.25rem 2rem}
+.wire-kicker{font:700 .8rem/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#63615d;margin:1rem 0 0}
+.wire-col .wire-head{color:#0d0c0c;text-align:left;border:0;padding:0;margin:.2rem 0 .4rem;font:900 clamp(2rem,6vw,3.4rem)/1.1 var(--serif);letter-spacing:-.01em;text-transform:uppercase}
+.wire-col .splash{text-align:left;padding:1rem 0;border-top:3px solid #cb1414}
+.wire-col .splash a{color:#0d0c0c}
+.wire-col .wall{grid-template-columns:1fr;gap:0;padding:0;margin:0}
+.wire-col .col a{color:#0d0c0c}
+.wire-col .col a:visited{color:#63615d}
+.wire-col .src{color:#63615d}
+.opinion-col .card-grid{grid-template-columns:1fr}
+@media(max-width:52rem){.front{grid-template-columns:1fr}}

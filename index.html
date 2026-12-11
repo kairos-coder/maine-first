@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maine First</title>
   <meta name="description" content="Maine news, picked by hand and by rule. Every headline links to the original source.">
-  <link rel="stylesheet" href="style.css?v=ed1">
+  <link rel="stylesheet" href="style.css?v=front1">
   <link rel="stylesheet" href="hero.css?v=bg1">
 </head>
 <body>
@@ -23,20 +23,29 @@
     <a href="#graphics">Editorials</a><a href="#wire">The Wire</a><a href="warroom.html">Legislature War Room</a><a href="editorials/towns-are-not-branch-offices.html">Towns</a><a href="https://www.facebook.com/search/pages?q=Maine%20First" rel="noopener">FB Page</a><span class="doors-estate">Estate: <a href="https://kairos-coder.github.io/gaia/">Gaia</a> <a href="https://kairos-coder.github.io/divination/">Divination</a> <a href="https://kairos-coder.github.io/ealdforn/">Ealdforn</a></span>
   </nav>
   <main>
-    <section class="graphics" id="graphics">
-      <p class="ed-kicker">Drafted editorials &middot; published · Matthew edits later</p>
-      <h2>Editorials First</h2>
-      <p class="graphics-note">Our drafted editorials lead. Share cards and scaffolds from today's queue, finished by hand &mdash; nothing posts itself, every one waits for Matthew's tap. Headlines are the wire below, not the product.</p>
-      <div class="editorial-list"><p><a href="editorials/augusta-grew-the-budget.html">Augusta Grew the Budget. Augusta Can Shrink It.</a></p><p><a href="editorials/the-light-bill-is-a-tax-bill.html">The Light Bill Is a Tax Bill</a></p><p><a href="editorials/towns-are-not-branch-offices.html">Towns Are Not Branch Offices</a></p></div><div class="card-grid" id="card-grid"></div>
+   <div class="front">
+    <section class="graphics opinion-col" id="graphics" aria-label="Maine First editorials">
+      <p class="ed-kicker">Our editorials &middot; Maine First</p>
+      <h2>Editorials</h2>
+      <div class="editorial-list">
+        <article class="ed-card"><span class="tag tag-opinion">OPINION</span><h3><a href="editorials/augusta-grew-the-budget.html">Augusta Grew the Budget. Augusta Can Shrink It.</a></h3><p>Revenue is up and Augusta still faces a near-billion-dollar gap. That is a spending problem.</p><p class="ed-by">Maine First Editorial Board</p></article>
+        <article class="ed-card"><span class="tag tag-opinion">OPINION</span><h3><a href="editorials/the-light-bill-is-a-tax-bill.html">The Light Bill Is a Tax Bill</a></h3><p>CMP bills carry Augusta mandates in every line. Maine families pay the levy.</p><p class="ed-by">Maine First Editorial Board</p></article>
+        <article class="ed-card"><span class="tag tag-opinion">OPINION</span><h3><a href="editorials/towns-are-not-branch-offices.html">Towns Are Not Branch Offices</a></h3><p>Home rule means towns govern themselves. Augusta keeps sending the bill.</p><p class="ed-by">Maine First Editorial Board</p></article>
+      </div>
+      <div class="card-grid" id="card-grid"></div>
       <p class="graphics-note" id="editorial-link"></p>
     </section>
-    <h2 class="wire-head" id="wire">The Wire &mdash; headlines</h2>
-    <section class="splash" id="splash" aria-live="polite"></section>
-    <div class="wall" id="wall">
-      <section class="col"><ul id="col-1"></ul></section>
-      <section class="col"><ul id="col-2"></ul></section>
-      <section class="col"><ul id="col-3"></ul></section>
-    </div>
+    <section class="wire-col" id="wire" aria-label="Wire reports">
+      <p class="wire-kicker">Reports &middot; linked to source</p>
+      <h2 class="wire-head">The Wire</h2>
+      <section class="splash" id="splash" aria-live="polite"></section>
+      <div class="wall" id="wall">
+        <section class="col"><ul id="col-1"></ul></section>
+        <section class="col"><ul id="col-2"></ul></section>
+        <section class="col"><ul id="col-3"></ul></section>
+      </div>
+    </section>
+   </div>
     <noscript><p class="notice">This page needs JavaScript to show headlines.</p></noscript>
 
   </main>
@@ -46,7 +55,7 @@
     <p>For straight coverage of state and local government, see <a href="https://maine-politics.github.io/home/">Maine Politics</a>.</p>
   </footer>
 
-  <script src="app.js?v=ticker1"></script>
+  <script src="app.js?v=front1"></script>
   <script src="hero.js?v=bg1"></script>
 
   <script>

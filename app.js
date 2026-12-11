@@ -91,6 +91,8 @@
     if (data.splash) {
       var sa = anchor(data.splash);
       if (sa) {
+        var stag = document.createElement("span"); stag.className = "tag tag-wire"; stag.textContent = "WIRE";
+        splashEl.appendChild(stag); splashEl.appendChild(document.createElement("br"));
         splashEl.appendChild(sa);
         var sl = sourceLine(data.splash);
         splashEl.appendChild(sl);
@@ -103,6 +105,8 @@
       var a = anchor(item);
       if (!a) return;
       var li = document.createElement("li");
+      var tag = document.createElement("span"); tag.className = "tag tag-wire"; tag.textContent = "WIRE";
+      li.appendChild(tag); li.appendChild(document.createElement("br"));
       li.appendChild(a);
       li.appendChild(sourceLine(item));
       cols[Math.min(Math.floor(i / per), 2)].appendChild(li);
