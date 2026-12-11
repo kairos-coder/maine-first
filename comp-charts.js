@@ -2,6 +2,7 @@
 // Seat dots ARE the member photos, clipped round, party ring: red = Republican, blue = Democrat.
 // Hover: name/district preview. Click: politician page.
 (function(){
+  var st=document.createElement("style");st.textContent="#comp-senate .highcharts-series-group,#comp-house .highcharts-series-group,#comp-senate .highcharts-markers,#comp-house .highcharts-markers,#comp-senate .highcharts-point,#comp-house .highcharts-point{display:none!important}";document.head.appendChild(st);
   var COLORS={R:'#EF4444',D:'#3B82F6',I:'#747474',T:'#D4A017'};
   var NAMES={R:'Republican',D:'Democrat',I:'Independent',T:'Tribal'};
   function slug(m){return m.photo?m.photo.split('/').pop().replace(/\.jpg$/,''):m.name.toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');}
@@ -14,7 +15,7 @@
     var s=chart.series[0]; if(!s||!s.data.length)return;
     // Hide underlying item-series dots fully: series group + each point graphic.
     // (Opacity alone resurrects on hover/mouseOut state changes.)
-    if(s.group){s.group.hide();s.group.attr({visibility:"hidden",opacity:0});}
+    if(s.group){if(s.group.element)s.group.element.style.display="none";s.group.hide();s.group.attr({visibility:"hidden",opacity:0});}
     if(s.markerGroup){s.markerGroup.hide();}
     s.data.forEach(function(p){if(p.graphic){p.graphic.hide();p.graphic.attr({visibility:"hidden",opacity:0});if(p.graphic.element)p.graphic.element.style.display="none";}});
     var mobile=chart.chartWidth<=640;
@@ -66,7 +67,7 @@
       for(var a=0;a<slots.length;a++)for(var b=a+1;b<slots.length;b++){
         var dx=slots[a].x-slots[b].x,dy=slots[a].y-slots[b].y,d=dx*dx+dy*dy;
         if(d<minD)minD=d;}
-      r=Math.sqrt(minD)*0.47;yOff=0;
+      r=Math.sqrt(minD)*0.56;yOff=0; // face fills seat; rim only party color
     }else{
       var rowGap=rows>1?(outer-inner)/(rows-1):outer*0.3;
       var arcGap=Math.PI*inner/Math.max(perRow[0],1);
@@ -151,7 +152,7 @@
       // Senate: semicircle, big faces. House: tall elliptical hemicycle,
       // fewer rows on mobile so 155 faces stay readable (~25px on phone).
       draw('comp-senate','Senate — 35 seats',d.senate,'senate',
-        {height:540,heightMobile:400,size:'178%',sizeMobile:'112%',ring:4,grow:1.25,padding:2,rows:4,scale:0.97});
+        {height:540,heightMobile:400,size:'178%',sizeMobile:'112%',ring:4,grow:1.02,padding:2,rows:4,scale:0.90});
       draw('comp-house','House — 151 seats + 4 Tribal',d.house,'house',
         {height:700,heightMobile:720,size:'152%',sizeMobile:'92%',ring:2.5,grow:1,padding:1,rows:7,rowsMobile:5,ellipse:true,innerF:0.30,innerFMobile:0.36});
     }).catch(function(){/* fallback text in HTML stands */});
