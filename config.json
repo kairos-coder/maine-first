@@ -4,7 +4,7 @@
   "max_age_hours": 72,
   "half_life_hours": 12,
   "recency_weight": 3,
-  "max_per_source": 8,
+  "max_per_source": 5,
   "feeds": [
     {
       "name": "The Maine Wire",
@@ -15,32 +15,92 @@
     {
       "name": "Bangor Daily News",
       "url": "https://www.bangordailynews.com/feed/",
-      "weight": 1.5
+      "weight": 1.5,
+      "max_per_source": 5
     },
     {
       "name": "Sun Journal",
       "url": "https://www.sunjournal.com/news/feed/",
-      "weight": 1.2
+      "weight": 1.2,
+      "max_per_source": 5
     },
     {
       "name": "Portland Press Herald",
       "url": "https://www.pressherald.com/category/news/feed/",
-      "weight": 1.0
+      "weight": 1.0,
+      "max_per_source": 5
     },
     {
       "name": "Central Maine",
       "url": "https://www.centralmaine.com/feed/",
-      "weight": 1.0
+      "weight": 1.0,
+      "max_per_source": 5
     },
     {
       "name": "The Maine Monitor",
       "url": "https://themainemonitor.org/feed/",
-      "weight": 1.0
+      "weight": 1.0,
+      "max_per_source": 4
     },
     {
       "name": "Maine Public",
       "url": "https://www.mainepublic.org/maine.rss",
-      "weight": 1.0
+      "weight": 2.6,
+      "max_per_source": 12,
+      "cherry_pick": {
+        "require_match": true,
+        "bonus": 1.5
+      }
+    },
+    {
+      "name": "Maine Public",
+      "url": "https://www.mainepublic.org/politics.rss",
+      "weight": 2.6,
+      "max_per_source": 12,
+      "cherry_pick": {
+        "require_match": true,
+        "bonus": 1.5
+      }
+    },
+    {
+      "name": "Maine Public",
+      "url": "https://www.mainepublic.org/business-and-economy.rss",
+      "weight": 2.6,
+      "max_per_source": 12,
+      "cherry_pick": {
+        "require_match": true,
+        "bonus": 1.5
+      }
+    },
+    {
+      "name": "Maine Public",
+      "url": "https://www.mainepublic.org/courts-and-crime.rss",
+      "weight": 2.6,
+      "max_per_source": 12,
+      "cherry_pick": {
+        "require_match": true,
+        "bonus": 1.5
+      }
+    },
+    {
+      "name": "Maine Public",
+      "url": "https://www.mainepublic.org/environment-and-outdoors.rss",
+      "weight": 2.6,
+      "max_per_source": 12,
+      "cherry_pick": {
+        "require_match": true,
+        "bonus": 1.5
+      }
+    },
+    {
+      "name": "Maine Public",
+      "url": "https://www.mainepublic.org/health.rss",
+      "weight": 2.6,
+      "max_per_source": 12,
+      "cherry_pick": {
+        "require_match": true,
+        "bonus": 1.5
+      }
     }
   ],
   "boosts": {
@@ -71,5 +131,54 @@
     "photos:",
     "recipe"
   ],
-  "_rebalance": "2026-12-11: less Maine Wire (weight 3.0->0.6, cap 3), drafted editorials primary"
+  "_rebalance": "2026-12-11: less Maine Wire (0.6, cap 3), editorials primary; Maine Public upweighted 2.6 cap 12 across section feeds, cherry-picked to conservative-relevance topics; other outlets capped 4-5",
+  "cherry_pick_terms": [
+    "tax",
+    "taxes",
+    "property tax",
+    "budget",
+    "spending",
+    "Legislature",
+    "governor",
+    "Mills",
+    "Augusta",
+    "bill",
+    "vote",
+    "election",
+    "recall",
+    "CMP",
+    "energy",
+    "electric",
+    "utility",
+    "utilities",
+    "solar",
+    "wind",
+    "permitting",
+    "immigration",
+    "asylum",
+    "border",
+    "MaineCare",
+    "fraud",
+    "welfare",
+    "homeless",
+    "crime",
+    "court",
+    "police",
+    "sheriff",
+    "fentanyl",
+    "school board",
+    "schools",
+    "housing",
+    "mandate",
+    "lobster",
+    "fishing",
+    "gun",
+    "Second Amendment",
+    "ranked-choice",
+    "referendum",
+    "town council",
+    "select board",
+    "moratorium",
+    "insurance"
+  ]
 }

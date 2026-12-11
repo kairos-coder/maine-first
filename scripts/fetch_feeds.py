@@ -85,7 +85,8 @@ def fetch(feed):
         if not title or not link.startswith(("http://", "https://")):
             continue
         dt = parse_date(child_text(el, "pubDate", "published", "updated", "date"))
-        out.append({"title": title, "url": link, "source": feed["name"], "dt": dt})
+        desc = clean(child_text(el, "description", "summary"))[:600]
+        out.append({"title": title, "url": link, "source": feed["name"], "dt": dt, "desc": desc})
     return out
 
 
@@ -123,7 +124,9 @@ def main():
     for feed in cfg["feeds"]:
         try:
             got = fetch(feed)
-            print(f"ok   {feed['name']}: {len(got)} entries")
+            for g in got:
+                g["cherry_pick"] = feed.get("cherry_pick")
+            print(f"ok   {feed['name']} ({feed['url'].rsplit('/',1)[-1]}): {len(got)} entries")
             entries.extend(got)
         except Exception as e:  # one bad feed must not sink the run
             print(f"FAIL {feed['name']}: {e}", file=sys.stderr)
@@ -136,7 +139,15 @@ def main():
         age_h = max(age_h, 0.0)
         if age_h > cfg["max_age_hours"]:
             continue
-        score = weights[e["source"]]
+        hay = e["title"] + " " + e.get("desc", "")
+        cherry = e.get("cherry_pick")
+        cherry_bonus = 0.0
+        if cherry:
+            hits = sum(1 for t in cherry.get("terms", cfg.get("cherry_pick_terms", [])) if term_regex(t).search(hay))
+            if cherry.get("require_match") and not hits:
+                continue  # cherry-picked source: only on-topic stories make the wire
+            cherry_bonus = float(cherry.get("bonus", 0)) * min(hits, 3)
+        score = weights[e["source"]] + cherry_bonus
         score += cfg["recency_weight"] * 0.5 ** (age_h / cfg["half_life_hours"])
         score += sum(w for rx, w in boosts if rx.search(e["title"]))
         e["score"] = score

@@ -110,9 +110,9 @@ def main():
     drafts = []
     per_source = {}
     for it in items:
-        # Rebalance 2026-12-11: no outlet dominates the editorial queue;
-        # The Maine Wire capped hardest (2), others 3.
-        cap = 2 if it["source"] == "The Maine Wire" else 3
+        # Rebalance 2026-12-11: Maine Public cherry-picked and upweighted
+        # (cap 5 of 12); The Maine Wire capped hardest (2), others 2.
+        cap = 5 if it["source"] == "Maine Public" else 2
         if per_source.get(it["source"], 0) >= cap:
             continue
         if it["url"] in seen:
