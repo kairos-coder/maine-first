@@ -1,0 +1,38 @@
+name: Daily fetch
+
+on:
+  schedule:
+    # 12:00 UTC = 07:00 EST / 08:00 EDT
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch RSS, score headlines, build draft queue
+        env:
+          TRENDSMCP_API_KEY: ${{ secrets.TRENDSMCP_API_KEY }}
+        run: python scripts/daily_scrape.py
+      - name: Commit feed and drafts if changed
+        run: |
+          git config user.name "maine-first-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add feed.json drafts/
+          if ! git diff --cached --quiet; then
+            git commit -m "Daily fetch $(date -u +%F)"
+            git push
+          else
+            echo "No changes to commit."
+          fi
