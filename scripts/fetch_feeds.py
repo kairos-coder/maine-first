@@ -126,7 +126,7 @@ def main():
             got = fetch(feed)
             for g in got:
                 g["cherry_pick"] = feed.get("cherry_pick")
-            print(f"ok   {feed['name']} ({feed['url'].rsplit('/',1)[-1]}): {len(got)} entries")
+            print(f"ok   {feed['name']} ({feed['url'].rstrip('/').rsplit('/',1)[-1]}): {len(got)} entries")
             entries.extend(got)
         except Exception as e:  # one bad feed must not sink the run
             print(f"FAIL {feed['name']}: {e}", file=sys.stderr)
