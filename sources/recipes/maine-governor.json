@@ -1,0 +1,30 @@
+{
+  "name": "maine-governor",
+  "site": "www.maine.gov",
+  "url": "https://www.maine.gov/governor/mills/news",
+  "wait_for": "body",
+  "headless": true,
+  "max_items": 30,
+  "delay_s": [
+    1.8,
+    3.2
+  ],
+  "scroll": {
+    "rounds": 0
+  },
+  "extract": {
+    "item": "a[href*='/governor/mills/news/']",
+    "dedupe_key": "href",
+    "fields": {
+      "title": {
+        "selector": ".",
+        "take": "text"
+      },
+      "href": {
+        "selector": ".",
+        "take": "attr:href"
+      }
+    }
+  },
+  "_note": "maine.gov returned CloudFront 403 to station 2026-12-11; selectors unverified until headed/manual pass"
+}

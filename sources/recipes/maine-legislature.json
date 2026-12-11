@@ -1,0 +1,38 @@
+{
+  "name": "maine-legislature",
+  "site": "legislature.maine.gov",
+  "url": "https://legislature.maine.gov/",
+  "wait_for": "div.news-block",
+  "headless": true,
+  "max_items": 30,
+  "delay_s": [
+    1.8,
+    3.2
+  ],
+  "scroll": {
+    "rounds": 0
+  },
+  "extract": {
+    "item": "div.news-block",
+    "dedupe_key": "href",
+    "fields": {
+      "title": {
+        "selector": ".news-item a",
+        "take": "text"
+      },
+      "href": {
+        "selector": ".news-item a",
+        "take": "attr:href"
+      },
+      "date": {
+        "selector": "span.stardate",
+        "take": "text"
+      },
+      "office": {
+        "selector": "a.stardate",
+        "take": "text"
+      }
+    }
+  },
+  "_note": "Bills search: https://legislature.maine.gov/bills/ ; hearings: https://legislature.maine.gov/bills/phwkSched_ps.asp?snum= (forms, not lists)"
+}

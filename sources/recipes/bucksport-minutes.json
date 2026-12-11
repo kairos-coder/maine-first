@@ -1,0 +1,30 @@
+{
+  "name": "bucksport-minutes",
+  "site": "www.bucksportmaine.gov",
+  "url": "https://www.bucksportmaine.gov/government/town_council/agendas___minutes.php",
+  "wait_for": "body",
+  "headless": true,
+  "max_items": 30,
+  "delay_s": [
+    1.8,
+    3.2
+  ],
+  "scroll": {
+    "rounds": 0
+  },
+  "extract": {
+    "item": "a[href$='.pdf']",
+    "dedupe_key": "href",
+    "fields": {
+      "title": {
+        "selector": ".",
+        "take": "text"
+      },
+      "href": {
+        "selector": ".",
+        "take": "attr:href"
+      }
+    }
+  },
+  "_note": "Town Council agendas/minutes document center"
+}

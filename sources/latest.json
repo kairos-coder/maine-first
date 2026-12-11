@@ -1,0 +1,132 @@
+{
+  "generated_at": "2026-12-11T15:44:07.899962+00:00",
+  "sources": [
+    {
+      "recipe": "bucksport-minutes",
+      "status": "ok",
+      "count": 1,
+      "items": [
+        {
+          "title": "Municipal Fees",
+          "href": "https://www.bucksportmaine.gov/Document_Center/How%20Do%20I/View/Town%20of%20Bucksport%20Schedule%20of%20Fees.pdf",
+          "_source_url": "https://www.bucksportmaine.gov/government/town_council/agendas___minutes.php"
+        }
+      ],
+      "errors": [],
+      "urls": [
+        "https://www.bucksportmaine.gov/government/town_council/agendas___minutes.php"
+      ]
+    },
+    {
+      "recipe": "maine-dafs-budget",
+      "status": "empty_or_blocked",
+      "count": 0,
+      "items": [],
+      "errors": [],
+      "urls": [
+        "https://www.maine.gov/budget/"
+      ]
+    },
+    {
+      "recipe": "maine-governor",
+      "status": "empty_or_blocked",
+      "count": 0,
+      "items": [],
+      "errors": [],
+      "urls": [
+        "https://www.maine.gov/governor/mills/news"
+      ]
+    },
+    {
+      "recipe": "maine-legislature",
+      "status": "ok",
+      "count": 10,
+      "items": [
+        {
+          "title": "Revenue Forecasting Committee Meeting",
+          "href": "https://legislature.maine.gov/news/502/revenue-forecasting-committee-meeting",
+          "date": "11.24 |",
+          "office": "OFPR",
+          "_source_url": "https://legislature.maine.gov/"
+        },
+        {
+          "title": "House Committee On Ethics Notice 7-27-26",
+          "href": "https://legislature.maine.gov/news/501/house-committee-on-ethics-notice-7-27-26",
+          "date": "07.08 |",
+          "office": "HOUSE-SPEAKERS-OFFICE",
+          "_source_url": "https://legislature.maine.gov/"
+        },
+        {
+          "title": "General Fund Status",
+          "href": "https://legislature.maine.gov/news/499/general-fund-status",
+          "date": "04.08 |",
+          "office": "OFPR",
+          "_source_url": "https://legislature.maine.gov/"
+        },
+        {
+          "title": "Supplemental Budget, LD 2212 Amendment Text",
+          "href": "https://legislature.maine.gov/news/498/supplemental-budget-ld-2212-amendment-text",
+          "date": "04.07 |",
+          "office": "ROS",
+          "_source_url": "https://legislature.maine.gov/"
+        },
+        {
+          "title": "Governor's 2026 Supplemental General Fund Budget Docs",
+          "href": "https://legislature.maine.gov/news/496/governors-2026-supplemental-budget-docs",
+          "date": "02.04 |",
+          "office": "ROS",
+          "_source_url": "https://legislature.maine.gov/"
+        },
+        {
+          "title": "Governor's 2026 Supplemental Highway Fund Budget Docs",
+          "href": "https://legislature.maine.gov/news/497/governors-2026-supplemental-highway-fund-budget-docs",
+          "date": "02.04 |",
+          "office": "ROS",
+          "_source_url": "https://legislature.maine.gov/"
+        },
+        {
+          "title": "132 R2 Bill Screening Results",
+          "href": "https://legislature.maine.gov/news/495/132-r2-bill-screening-results",
+          "date": "10.23 |",
+          "office": "EXECDIR",
+          "_source_url": "https://legislature.maine.gov/"
+        },
+        {
+          "title": "Lists of Requests for 132nd Legislature 2nd Regular Session",
+          "href": "https://legislature.maine.gov/news/494/lists-of-requests-for-132nd-legislature-2nd-regular-session",
+          "date": "10.03 |",
+          "office": "ROS",
+          "_source_url": "https://legislature.maine.gov/"
+        },
+        {
+          "title": "Maine Legislature - Streaming Archive",
+          "href": "https://legislature.maine.gov/news/447/maine-legislatures-youtube-channel",
+          "date": "06.08 |",
+          "office": "GENERAL",
+          "_source_url": "https://legislature.maine.gov/"
+        },
+        {
+          "title": "2026 Interim Studies",
+          "href": "https://legislature.maine.gov/news/500/2026-interim-studies",
+          "date": "12.31 |",
+          "office": "OPLA",
+          "_source_url": "https://legislature.maine.gov/"
+        }
+      ],
+      "errors": [],
+      "urls": [
+        "https://legislature.maine.gov/"
+      ]
+    },
+    {
+      "recipe": "maine-puc",
+      "status": "empty_or_blocked",
+      "count": 0,
+      "items": [],
+      "errors": [],
+      "urls": [
+        "https://www.maine.gov/mpuc/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "maine-dafs-budget",
+  "site": "www.maine.gov",
+  "url": "https://www.maine.gov/budget/",
+  "wait_for": "body",
+  "headless": true,
+  "max_items": 30,
+  "delay_s": [
+    1.8,
+    3.2
+  ],
+  "scroll": {
+    "rounds": 0
+  },
+  "extract": {
+    "item": "a[href$='.pdf']",
+    "dedupe_key": "href",
+    "fields": {
+      "title": {
+        "selector": ".",
+        "take": "text"
+      },
+      "href": {
+        "selector": ".",
+        "take": "attr:href"
+      }
+    }
+  },
+  "_note": "DAFS Bureau of Budget documents. 403 from station 2026-12-11, unverified"
+}
