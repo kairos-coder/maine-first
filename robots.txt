@@ -1,0 +1,6 @@
+# Maine First — Maine first, Augusta last.
+User-agent: *
+Allow: /
+Disallow: /preview.html
+Disallow: /headers.html
+Sitemap: https://kairos-coder.github.io/maine-first/sitemap.xml
