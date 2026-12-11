@@ -41,7 +41,7 @@ def page(m):
     map_block=(f'<img class="district-map" src="{html.escape(mapimg)}" alt="District {district} map">'
                if mapimg else f'<p class="map-pending">District map pending scrape — <a href="{html.escape(maplink)}">official district map at legislature.maine.gov →</a></p>')
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{name} — Maine First Legislative War Room</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../warroom.css"><link rel="stylesheet" href="../nav.css?v=nav2"></head><body>
+<title>{name} — Maine First Legislative War Room</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../warroom.css"><link rel="stylesheet" href="../nav.css?v=nav4"></head><body>
 <div data-mf-nav data-root="../" data-active="politicians"></div><nav class="doors sub-doors"><a href="../index.html">Maine First</a><a href="../warroom.html">Legislative War Room</a><a href="index.html">All Politicians</a></nav>
 <header class="war-head" style="border-top:8px solid {color}"><p class="ed-kicker">{chamber} · District {district} · {party}</p><h1>{name.upper()}</h1><p>{town}</p></header>
 <main class="war"><section class="chambers">
@@ -59,6 +59,6 @@ def main():
     sel=rows if a.all else rows[(a.batch-1)*a.size:a.batch*a.size]
     for m in sel: (OUT/f"{slug(m['name'])}.html").write_text(page(m))
     links="\n".join(f'<li><a href="{slug(m["name"])}.html">{html.escape(m["name"])}</a> — {html.escape(str(m.get("chamber","")).title())} {html.escape(str(m.get("district","")))} {html.escape(m.get("party",""))}</li>' for m in rows)
-    (OUT/"index.html").write_text(f'<!doctype html><html><head><meta charset="utf-8"><title>Politicians — Maine First</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../warroom.css"><link rel="stylesheet" href="../nav.css?v=nav2"></head><body><div data-mf-nav data-root="../" data-active="politicians"></div><nav class="doors sub-doors"><a href="../warroom.html">Legislative War Room</a></nav><main class="war"><h1>Politicians ({len(rows)})</h1><ul>{links}</ul></main><script src="../nav.js?v=nav3" defer></script></body></html>')
+    (OUT/"index.html").write_text(f'<!doctype html><html><head><meta charset="utf-8"><title>Politicians — Maine First</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../warroom.css"><link rel="stylesheet" href="../nav.css?v=nav4"></head><body><div data-mf-nav data-root="../" data-active="politicians"></div><nav class="doors sub-doors"><a href="../warroom.html">Legislative War Room</a></nav><main class="war"><h1>Politicians ({len(rows)})</h1><ul>{links}</ul></main><script src="../nav.js?v=nav3" defer></script></body></html>')
     print(f"roster={len(rows)} generated={len(sel)} batch={a.batch}")
 if __name__=="__main__": main()

@@ -37,7 +37,7 @@ def placeholder(root, active):
 
 
 def ensure_assets(html, root):
-    css = f'<link rel="stylesheet" href="{root}nav.css?v=nav2">'
+    css = f'<link rel="stylesheet" href="{root}nav.css?v=nav4">'
     js = f'<script src="{root}nav.js?v=nav3" defer></script>'
     html = re.sub(r'<link rel="stylesheet" href="(?:\.\./)?nav\.css[^"]*">', "", html)
     html = re.sub(r'<script src="(?:\.\./)?nav\.js[^"]*"[^>]*></script>', "", html)

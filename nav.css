@@ -35,3 +35,24 @@
 }
 html{scroll-padding-top:110px}
 @media (prefers-reduced-motion:reduce){.mf-nav *{transition:none!important}}
+
+/* ---- Mobile fit: no horizontal slide (2026-12-11) ----
+   nav.css loads on every page, so the fit rules live here.
+   Causes found by 390px audit of all 670 pages: unbreakable source
+   URLs in editorials, oversized town-name H1s, table min-content. */
+html,body{overflow-x:clip}
+@media (max-width:720px){
+  html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+  body{-webkit-text-size-adjust:100%}
+  img,svg,video,canvas,iframe{max-width:100%}
+  img{height:auto}
+  p,li,h1,h2,h3,h4{overflow-wrap:break-word}
+  a{overflow-wrap:anywhere}
+  pre,code{white-space:pre-wrap;overflow-wrap:anywhere}
+  table{width:100%;max-width:100%;font-size:.8rem}
+  th,td{padding:.4rem .3rem;overflow-wrap:anywhere}
+  .war-head h1{font-size:clamp(1.8rem,9.5vw,2.6rem)}
+  .chambers,.bill-doors{grid-template-columns:1fr}
+  .roster-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mf-nav-inner{padding:0 .5rem}
+}

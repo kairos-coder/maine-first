@@ -8,7 +8,7 @@
     front.dataset.view=view;
     btns.forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.frontView===view));});
     try{localStorage.setItem("mf-front-view",view);}catch(e){}
-    if(scroll) document.querySelector(".front-switch").scrollIntoView({block:"start"});
+    if(scroll) front.scrollIntoView({block:"start"});
   }
   btns.forEach(function(b){b.addEventListener("click",function(){set(b.dataset.frontView,false);});});
   document.querySelectorAll("a[href$=\"#wire\"],a[href$=\"#graphics\"]").forEach(function(a){
