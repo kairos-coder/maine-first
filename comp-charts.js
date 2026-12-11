@@ -1,5 +1,5 @@
 // Maine First parliament — BFTH item-series style, every seat = one member.
-// Seat dots ARE the member photos, clipped round, party ring: red=good, blue=bad.
+// Seat dots ARE the member photos, clipped round, party ring: red = Republican, blue = Democrat.
 // Hover: name/district preview. Click: politician page.
 (function(){
   var COLORS={R:'#EF4444',D:'#3B82F6',I:'#747474',T:'#D4A017'};
