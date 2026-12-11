@@ -1,4 +1,4 @@
-// Maine First war room roster: data/roster.json (scrape_legislature.py)
+// Maine First legislative war room roster: data/roster.json (scrape_legislature.py)
 (async () => {
   const grid = document.getElementById('roster-grid');
   if (!grid) return;

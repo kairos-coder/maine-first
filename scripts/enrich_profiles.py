@@ -13,7 +13,7 @@ Writes data/profile-enrichment.json and rewrites the Committees/Record
 sections of every politicians/*.html between <!--enrich--> markers
 (idempotent). Cross-links: committee anchors + colleagues, sponsored LDs,
 overlapping chamber members, neighbouring districts, same-residence members,
-war room / local / index doors.
+legislative war room / local / index doors.
 
 Usage: enrich_profiles.py [--batch senate|house-a|house-b|all] [--no-fetch]
 Batches: senate = 35 Senate pages; house-a = House districts 1-75 (+tribal);
@@ -303,8 +303,8 @@ def build_pages(data, batch):
         same_town = [o for o in members if o is not m and m.get("town") and o.get("town") == m["town"]]
         for o in same_town[:6]:
             cross.append(f'Same residence ({html.escape(m["town"])}): {link(o)}')
-        cross += ['<a href="../warroom.html#committees">Committees in the War Room</a>',
-                  '<a href="../warroom.html#bills">Bills in the War Room</a>',
+        cross += ['<a href="../warroom.html#committees">Committees in the Legislative War Room</a>',
+                  '<a href="../warroom.html#bills">Bills in the Legislative War Room</a>',
                   '<a href="../local.html">Local: towns, counties, parties</a>',
                   '<a href="index.html">All politicians</a>']
         section = (f'<!--enrich--><section id="committees"><h2>Committees</h2>{comm_html}</section>\n'

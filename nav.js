@@ -1,6 +1,6 @@
 /* Maine First shared nav component — single source for every page.
    Usage: <div data-mf-nav data-root="" data-active="warroom"></div>
-          <script src="nav.js?v=nav2" defer></script>
+          <script src="nav.js?v=nav3" defer></script>
    data-root: "" at site root, "../" one level down.
    data-active: editorials|wire|warroom|politicians|local (optional) */
 (function () {
@@ -8,7 +8,7 @@
   var GROUPS = [
     ["Read", [["editorials", "Editorials", "index.html#graphics", "graphics"],
               ["wire", "The Wire", "index.html#wire", "wire"]]],
-    ["Watch", [["warroom", "War Room", "warroom.html"],
+    ["Watch", [["warroom", "Legislative War Room", "warroom.html"],
                ["politicians", "Politicians", "politicians/index.html"],
                ["bills", "Bills", "bills/index.html"],["towns", "Towns", "towns/index.html"],["local", "Local", "local.html"]]],
     ["Follow", [["fb", "FB Page", "https://www.facebook.com/search/pages?q=Maine%20First"]]],

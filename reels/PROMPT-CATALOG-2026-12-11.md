@@ -1,6 +1,6 @@
 # Maine First — Reel Prompt Catalog
 **2026-12-11 · 12 Meta prompts · 10 seconds each · vertical 9:16**
-Built from our three editorials and the Legislature War Room. Catalog only — nothing generated, nothing posted. Matthew generates, reviews, taps.
+Built from our three editorials and the Legislative War Room. Catalog only — nothing generated, nothing posted. Matthew generates, reviews, taps.
 
 ## House prompt laws (every prompt below obeys these)
 - Photorealistic live-action footage, real materials, natural light, subject fills 50–70% of frame, readable at phone brightness.
@@ -85,7 +85,7 @@ Anchors: `anchor:light-bill` · `anchor:towns`
 
 ---
 
-## CHUNK 3 — THE WAR ROOM
+## CHUNK 3 — THE LEGISLATIVE WAR ROOM
 Door: https://kairos-coder.github.io/maine-first/warroom.html · Politicians: https://kairos-coder.github.io/maine-first/politicians/
 Anchor: `anchor:war-room`
 

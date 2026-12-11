@@ -31,14 +31,14 @@ def placeholder(root, active):
     return (f'<div data-mf-nav data-root="{root}" data-active="{active}"></div>'
             f'<noscript><nav class="doors" aria-label="Maine First">'
             f'<a href="{root}index.html">Maine First</a>'
-            f'<a href="{root}warroom.html">War Room</a>'
+            f'<a href="{root}warroom.html">Legislative War Room</a>'
             f'<a href="{root}politicians/index.html">Politicians</a>'
             f'<a href="{root}local.html">Local</a></nav></noscript>')
 
 
 def ensure_assets(html, root):
     css = f'<link rel="stylesheet" href="{root}nav.css?v=nav2">'
-    js = f'<script src="{root}nav.js?v=nav2" defer></script>'
+    js = f'<script src="{root}nav.js?v=nav3" defer></script>'
     html = re.sub(r'<link rel="stylesheet" href="(?:\.\./)?nav\.css[^"]*">', "", html)
     html = re.sub(r'<script src="(?:\.\./)?nav\.js[^"]*"[^>]*></script>', "", html)
     if "</head>" in html:
