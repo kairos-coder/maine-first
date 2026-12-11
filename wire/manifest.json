@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-11T15:50:00+00:00",
-  "status": "Wire updated 2026-12-11T15:50:00+00:00 · 33 events from 35 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 33,
-  "total_items": 35,
+  "built": "2026-12-11T20:56:16+00:00",
+  "status": "Wire updated 2026-12-11T20:56:16+00:00 · 35 events from 36 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 35,
+  "total_items": 36,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -32,55 +32,39 @@
       ]
     },
     {
-      "dedupe_key": "271658d88184",
-      "title": "Investment firm doesn’t want to pay Maine $28M in taxes",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-11T14:27:36+00:00",
-      "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
+      "dedupe_key": "e6bc554d4fbb",
+      "title": "Windham officials investigate nearly $2M in financial errors dating back years",
+      "source": "Maine Public",
+      "section": "Maine",
+      "published": "2026-12-11T17:52:08+00:00",
+      "url": "https://www.mainepublic.org/maine/2026-12-11/windham-officials-investigate-nearly-2m-in-financial-errors-dating-back-years",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9972eb538112",
-      "title": "South Portland won’t pay ransom to cybercriminals after last month’s attack",
+      "dedupe_key": "e8fc75804e3e",
+      "title": "How Belfast went nuts for Perry’s Nut House",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-11T20:46:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/midcoast/midcoast-culture/perrys-nut-house-belfast/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f46ed9304aae",
+      "title": "Ex-student charged with posting fake photo of gunman during swatting call at Quinnipiac University",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-11T19:56:23+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/nation/ex-student-charged-with-posting-fake-photo-of-gunman-during-swatting-call-at-quinnipiac-university/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6df61638bf45",
+      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
       "source": "Bangor Daily News",
       "section": "Land & Sea",
-      "published": "2026-12-11T15:46:13+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/portland/portland-government/south-portland-maine-cyberattack-ransomware/",
-      "also_covered_by": [
-        {
-          "source": "Portland Press Herald",
-          "title": "South Portland says cyberattack sought ransom payment",
-          "url": "https://www.pressherald.com/2026/12/11/south-portland-says-cyberattack-sought-ransom-payment/",
-          "published": "2026-12-11T14:06:00+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "f7ec090238ec",
-      "title": "When you look closely at the quilt in MDI Hospital’s lobby, there’s a story behind every star",
-      "source": "Bangor Daily News",
-      "section": "Health",
-      "published": "2026-12-11T15:08:24+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/hancock/hancock-health/bar-harbor-maine-mdi-hospital-holiday-stars-project-quilt/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c2e7230f4cee",
-      "title": "Deadline Day: Mills Administration Orders Maine Agencies to Identify $925.9 Million in Budget Cuts as Financial Challenges Mount",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-11T13:51:07+00:00",
-      "url": "https://www.themainewire.com/2026/12/deadline-day-mills-administration-orders-maine-agencies-to-identify-925-9-million-in-budget-cuts-as-financial-challenges-mount/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "18d556ad6892",
-      "title": "Police close Route 3 in Searsmont",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-11T14:23:18+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/midcoast/midcoast-police-courts/searsmont-maine-route-3-closed-standoff/",
+      "published": "2026-12-11T19:19:48+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/nation/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
       "also_covered_by": []
     },
     {
@@ -102,30 +86,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "fc431793b44a",
-      "title": "Grant to expand environmental monitoring of Rockland Harbor",
+      "dedupe_key": "bf985601f483",
+      "title": "Old Town High School quarter 1 honor roll",
       "source": "Bangor Daily News",
-      "section": "Land & Sea",
-      "published": "2026-12-11T14:11:30+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/midcoast/midcoast-environment/rockland-maine-harbor-environmental-monitoring-grant/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "49c760da6fe8",
-      "title": "Carnival agrees to $10M settlement for polluting coastal waters, including in Maine",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-11T13:52:50+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/state/state-police-courts/maine-carnival-settlement-clean-water-act-violations/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d9f6d5e6a6f4",
-      "title": "Carnival cruises to pay federal fine over wastewater violations in Maine and other states",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-11T15:42:28+00:00",
-      "url": "https://www.sunjournal.com/2026/12/11/carnival-cruises-to-pay-federal-fine-over-wastewater-violations-in-maine-and-other-states/",
+      "section": "Towns",
+      "published": "2026-12-11T19:06:33+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/bdn-maine/old-town-high-school-quarter-1-honor-roll-5/",
       "also_covered_by": []
     },
     {
@@ -156,75 +122,192 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "26f492dc1d44",
-      "title": "Monmouth residents question water costs, housing market as Route 202 plan heads to committee",
-      "source": "The Maine Monitor",
-      "section": "Land & Sea",
-      "published": "2026-12-11T15:43:39+00:00",
-      "url": "https://themainemonitor.org/monmouth-residents-question-water-costs-housing-market/",
+      "dedupe_key": "1e8904c63995",
+      "title": "Fill the Theatre with Toys: Penquis, Penobscot Theatre Company and KeyBank team up to bring holiday gifts to local kids",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-11T18:13:24+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/11/bdn-maine/fill-the-theatre-with-toys-penquis-penobscot-theatre-company-and-keybank-team-up-to-bring-holiday-gifts-to-local-kids/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2776e5531f4c",
-      "title": "Oakland Town Council approves preconstruction contract for historic Memorial Hall",
+      "dedupe_key": "271658d88184",
+      "title": "Investment firm doesn’t want to pay Maine $28M in taxes",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-11T14:27:36+00:00",
+      "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "af89462529ef",
+      "title": "Congress is expected to avoid a government shutdown. Where does Maine stand?",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-11T20:04:54+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/congress-is-expected-to-avoid-a-government-shutdown-where-does-maine-stand/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "60c187b6ab16",
+      "title": "East Machias voters approve data center moratorium at special town meeting",
       "source": "The Maine Monitor",
       "section": "Towns",
-      "published": "2026-12-11T15:31:10+00:00",
-      "url": "https://themainemonitor.org/oakland-approves-preconstruction-contract-memorial-hall/",
+      "published": "2026-12-11T20:16:21+00:00",
+      "url": "https://themainemonitor.org/east-machias-approves-data-center-moratorium/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a8921400f379",
-      "title": "Brewery construction, holiday celebrations, basketball among Lewiston area week in photos",
+      "dedupe_key": "ce55beb933c9",
+      "title": "Dixfield says solar permit does not include data center",
+      "source": "Sun Journal",
+      "section": "Energy",
+      "published": "2026-12-11T18:40:42+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/dixfield-says-solar-permit-does-not-include-data-center/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "dbf89e66982f",
+      "title": "DeVito, Patriots get dose of reality from Vikings",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-11T19:56:17+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/devito-patriots-get-dose-of-reality-from-vikings/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4b8e8a7d5e98",
+      "title": "Not feeling the holiday spirit? Here are 5 Grinch-themed events in Maine to make your heart grow 3 sizes",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-11T12:49:09+00:00",
-      "url": "https://www.sunjournal.com/2026/12/11/brewery-construction-holiday-celebrations-basketball-among-lewiston-area-week-in-photos/",
+      "published": "2026-12-11T18:20:30+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/not-feeling-the-holiday-spirit-here-are-5-grinch-themed-events-in-maine-to-make-your-heart-grow-3-sizes/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6875591de884",
-      "title": "Pregnant 15-Year-Old Remains Behind Bars at Long Creek as Maine Faces Renewed Questions Over Care for Children With Disabilities.",
+      "dedupe_key": "d64aa5d969c7",
+      "title": "Explaining the ‘lemon law’: What can Mainers do if they buy a faulty used car?",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-11T18:01:58+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/explaining-the-lemon-law-what-can-mainers-do-if-they-buy-a-faulty-used-car/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9c97a3b4bd63",
+      "title": "Portland group home fined $6.6K by OSHA after worker’s fatal stabbing",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-11T18:51:56+00:00",
+      "url": "https://www.pressherald.com/2026/12/11/portland-group-home-fined-6-6k-by-osha-after-workers-fatal-stabbing/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e62552cb664c",
+      "title": "RSU 19 sets Feb. 1 vaccine deadline for students or they could face removal",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-11T18:27:57+00:00",
+      "url": "https://themainemonitor.org/rsu19-sets-vaccine-deadline/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c2e7230f4cee",
+      "title": "Deadline Day: Mills Administration Orders Maine Agencies to Identify $925.9 Million in Budget Cuts as Financial Challenges Mount",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-11T13:51:07+00:00",
+      "url": "https://www.themainewire.com/2026/12/deadline-day-mills-administration-orders-maine-agencies-to-identify-925-9-million-in-budget-cuts-as-financial-challenges-mount/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "24fd2b321042",
+      "title": "Teen pedestrian in Skowhegan not seriously hurt after crash, police say",
+      "source": "Central Maine",
+      "section": "Courts & Crime",
+      "published": "2026-12-11T18:13:42+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/teen-pedestrian-in-skowhegan-not-seriously-hurt-after-crash-police-say/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "12800609274b",
+      "title": "Skowhegan to change public hours for town office in the new year",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-11T18:12:14+00:00",
+      "url": "https://themainemonitor.org/skowhegan-changing-public-hours-town-office/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d2fc197db6e3",
+      "title": "Maine Commies Break With National Group Over 2020 Groping Incident, Start Maine Workers Party",
       "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-11T15:47:17+00:00",
-      "url": "https://www.themainewire.com/2026/12/pregnant-15-year-old-remains-behind-bars-at-long-creek-as-maine-faces-renewed-questions-over-care-for-children-with-disabilities/",
+      "published": "2026-12-11T20:01:37+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-commies-break-with-national-group-over-2020-groping-incident-start-maine-workers-party/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "215122367fad",
-      "title": "Biden’s First Choice For Presidential Center Tells Him To Shove It Where The Sun Don’t Shine",
+      "dedupe_key": "0548269d54ca",
+      "title": "Portland’s Merrill Auditorium to close for 5 months",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-11T17:21:12+00:00",
+      "url": "https://www.pressherald.com/2026/12/11/portlands-merrill-auditorium-to-close-for-five-months/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "44a1a87f63bc",
+      "title": "Carnival cruises to pay $10M fine over wastewater violations in Maine and other states",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-11T15:42:28+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/carnival-cruises-to-pay-federal-fine-over-wastewater-violations-in-maine-and-other-states/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e30ef1c1dc85",
+      "title": "Biddeford parking garage subscription rates could increase next year",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-11T17:03:59+00:00",
+      "url": "https://www.pressherald.com/2026/12/11/biddeford-parking-garage-subscription-rates-could-increase-next-year/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "194cb164a490",
+      "title": "Kents Hill School leaves a precious legacy | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-11T17:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/kents-hill-school-leaves-a-precious-legacy-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4e8b7e2b35a7",
+      "title": "Farmington garden club decks the halls at Titcomb House",
+      "source": "Central Maine",
+      "section": "Legislature",
+      "published": "2026-12-11T16:45:37+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/farmington-garden-club-decks-the-halls-at-titcomb-house/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "67e028d5c91b",
+      "title": "South Portland says cyberattack sought ransom payment",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-11T14:06:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/11/south-portland-says-cyberattack-sought-ransom-payment/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "40f669dc7bec",
+      "title": "Thomaston Police Call Bomb Squad After Military Ordinance Discovered in Home",
       "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-11T15:37:53+00:00",
-      "url": "https://www.themainewire.com/2026/12/bidens-first-choice-for-presidential-center-tells-him-to-shove-it-where-the-sun-dont-shine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5929021cd3fe",
-      "title": "Bridge mystery solved",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-11T10:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/11/bridge-mystery-solved/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f5faab6c6448",
-      "title": "Madrid native keeps local history alive in barn-turned museum",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-11T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/11/madrid-native-keeps-local-history-alive-in-barn-turned-museum/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e32b6275efc6",
-      "title": "Introducing Free Story Friday, a weekly chance to read our work without hitting the paywall",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-11T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/11/introducing-free-story-friday-a-weekly-chance-to-read-our-work-without-hitting-the-paywall/",
+      "section": "Courts & Crime",
+      "published": "2026-12-11T17:02:05+00:00",
+      "url": "https://www.themainewire.com/2026/12/thomaston-police-call-bomb-squad-after-military-ordinance-discovered-in-home/",
       "also_covered_by": []
     },
     {
@@ -237,84 +320,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "cee6879fd5b3",
-      "title": "Pass the Alzheimer’s Screening and Prevention Act | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-11T09:30:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/11/pass-the-alzheimers-screening-and-prevention-act-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "39586f1dd61a",
-      "title": "Don’t bet against Maine’s immigrant support army | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-11T09:16:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/11/dont-bet-against-maines-immigrant-support-army-opinion/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "9a5efe33009d",
       "title": "Roux Institute nod to B&M is a shining example | Column",
       "source": "Portland Press Herald",
       "section": "Maine",
       "published": "2026-12-11T09:00:00+00:00",
       "url": "https://www.pressherald.com/2026/12/11/roux-institute-nod-to-bm-is-a-shining-example-column/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e66d12b5f831",
-      "title": "Vassalboro names former Maine transportation commissioner as town manager",
-      "source": "Central Maine",
-      "section": "Towns",
-      "published": "2026-12-11T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/11/vassalboro-names-former-maine-transportation-commissioner-as-town-manager/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "dfe5b3cab8d5",
-      "title": "Death Notice: Denis Adrien Morneau",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-11T06:01:01+00:00",
-      "url": "https://www.centralmaine.com/2026/12/11/obituarydenis-adrien-morneau/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "980af0ecf158",
-      "title": "A CMP transmission line project is getting pushback in Greater Portland. Here’s what you need to know.",
-      "source": "Portland Press Herald",
-      "section": "Energy",
-      "published": "2026-12-10T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/10/a-cmp-transmission-line-project-is-getting-pushback-in-greater-portland-heres-what-you-need-to-know/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "25f94fbf6bc4",
-      "title": "Portland Water District customers’ bills to rise 10% in 2027",
-      "source": "Portland Press Herald",
-      "section": "Legislature",
-      "published": "2026-12-10T22:53:26+00:00",
-      "url": "https://www.pressherald.com/2026/12/10/portland-water-district-customers-bills-to-rise-10-in-2027/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9df7ccb3dd1f",
-      "title": "Honoring beloved traditions and creating new ones at Chocolate Church | Column",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-10T21:40:57+00:00",
-      "url": "https://www.pressherald.com/2026/12/10/honoring-beloved-traditions-and-creating-new-ones-at-chocolate-church-column/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b52b9c4f68cd",
-      "title": "Lubec School Board considers mounting maintenance issues",
-      "source": "The Maine Monitor",
-      "section": "Towns",
-      "published": "2026-12-09T19:57:38+00:00",
-      "url": "https://themainemonitor.org/lubec-considers-mounting-school-maintenance-issues/",
       "also_covered_by": []
     }
   ]
