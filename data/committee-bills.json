@@ -4,61 +4,61 @@
  "committees": {
   "Agriculture, Conservation and Forestry": {
    "code": "ACF",
-   "total": 106,
+   "total": 76,
    "bills": [
     {
-     "ld": 0,
-     "title": "Philip Fanning of Bangor for Reappointment to Board of Pesticides Control",
-     "status": "CONF",
-     "action_date": "2026-09-22",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 473,
+     "title": "Resolve, Directing the Department of Agriculture, Conservation and Forestry to Enter into Rulemaking Regarding Rule Chapter 30: Quarantine (Potato)",
+     "status": "OTP-AM",
+     "action_date": "2026-04-06",
+     "sponsor": "Sen Rachel Talbot Ross of Cumberland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=473&snum=132"
     },
     {
-     "ld": 0,
-     "title": "David Adams of Mapleton for Reappointment to Board of Pesticides Control",
-     "status": "CONF",
-     "action_date": "2026-09-22",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2118,
+     "title": "An Act to Eliminate the Natural Areas Program and Reassign Certain Responsibilities Under the Program to the Department of Inland Fisheries and Wildlife and to Amend the Law Governing Administration of the Department of Inland Fisheries and Wildlife, Bureau of Resource Management",
+     "status": "OTP-AM",
+     "action_date": "2026-04-03",
+     "sponsor": "Rep Jim Dill of Old Town",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2118&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Mark Neavyn, M.D.  of Falmouth for Reappointment to Board of Pesticides Control",
-     "status": "CONF",
-     "action_date": "2026-09-22",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 1547,
+     "title": "An Act to Fund Maine's Snowmobile Trail Programs",
+     "status": "OTP-AM",
+     "action_date": "2026-04-01",
+     "sponsor": "Sen Russell Black of Franklin",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1547&snum=132"
     },
     {
-     "ld": 0,
-     "title": "L. Brian Perkins of Cutler for Appointment to Board of Pesticides Control",
-     "status": "CONF",
-     "action_date": "2026-09-22",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 299,
+     "title": "An Act to Authorize a General Fund Bond Issue to Support Maine's Agricultural and Forestry Sectors and Expand Grant Eligibility Under the Farmers Drought Resilience Program Fund",
+     "status": "OTP-AM",
+     "action_date": "2026-03-27",
+     "sponsor": "Rep Bill Pluecker of Warren",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=299&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Steven Tatko of Willimantic for Appointment to Land For Maine's Future Board",
-     "status": "CONF",
-     "action_date": "2026-09-22",
+     "ld": 2238,
+     "title": "Resolve, Regarding Legislative Review of Chapter 348: Exemption for On-farm Raising, Slaughter, and Processing of Less than 1,000 Ready-to-cook Whole Poultry, a Late-filed Major Substantive Rule of the Department of Agriculture, Conservation and Forestry\r\n\r\n",
+     "status": "OTP",
+     "action_date": "2026-03-26",
      "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2238&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Judith Camuso of Falmouth for Appointment to Land For Maine's Future Board",
-     "status": "CONF",
-     "action_date": "2026-09-22",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 1054,
+     "title": "An Act to Amend Certain Definitions in the Laws Governing Conservation Easements",
+     "status": "OTP-AM",
+     "action_date": "2026-03-23",
+     "sponsor": "Rep Jim Dill of Old Town",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1054&snum=132"
     }
    ]
   },
   "Appropriations and Financial Affairs": {
    "code": "AFA",
-   "total": 37,
+   "total": 35,
    "bills": [
     {
      "ld": 705,
@@ -93,20 +93,20 @@
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1636&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Elaine Clark of Cumberland Foreside for Appointment as Commissioner of the Department of  Administrative and Financial Services",
-     "status": "CONF",
-     "action_date": "2026-01-13",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
      "ld": 1775,
      "title": "An Act to Authorize the Issuance of a Revenue Bond to Upgrade County Jails to Meet the Corrections Needs of Maine's Counties ",
      "status": "TABLED",
      "action_date": "2025-12-15",
      "sponsor": "Rep Jack Ducharme of Madison",
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1775&snum=132"
+    },
+    {
+     "ld": 1521,
+     "title": "An Act to Require All State Agencies to Provide a Zero-based Budget Once Every 10 Years",
+     "status": "TABLED",
+     "action_date": "2025-12-15",
+     "sponsor": "Rep Jack Ducharme of Madison",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1521&snum=132"
     }
    ]
   },
@@ -166,70 +166,62 @@
   },
   "Education and Cultural Affairs": {
    "code": "EDU",
-   "total": 248,
+   "total": 190,
    "bills": [
     {
-     "ld": 0,
-     "title": "Thomas H. Platz of Auburn for Reappointment to Maine Public Broadcasting Corporation, Board of Trustees",
-     "status": "CONF",
-     "action_date": "2026-09-29",
+     "ld": 2226,
+     "title": "An Act to Amend the Essential Programs and Services School Funding Formula",
+     "status": "OTP-AM/ONTP",
+     "action_date": "2026-04-10",
      "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2226&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Matthew McHatten of Mapleton for Appointment to University of Maine System, Board of Trustees",
-     "status": "CONF",
-     "action_date": "2026-09-29",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2192,
+     "title": "An Act Regarding School Employee Investigations",
+     "status": "OTP-AM",
+     "action_date": "2026-04-02",
+     "sponsor": "Sen Margaret Rotundo of Androscoggin",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2192&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Jasmine Sanders of Augusta for Appointment to Maine Community College System, Board of Trustees",
-     "status": "CONF",
-     "action_date": "2026-09-29",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 1892,
+     "title": "An Act Regarding Funding for School Construction",
+     "status": "OTP-AM/ONTP",
+     "action_date": "2026-04-02",
+     "sponsor": "Rep Michael Brennan of Portland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1892&snum=132"
     },
     {
-     "ld": 0,
-     "title": "David Keaton of Caribou for Appointment to Maine Community College System, Board of Trustees",
-     "status": "CONF",
-     "action_date": "2026-09-29",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2204,
+     "title": "Resolve, Directing the Department of Education to Develop Guidance for School Leaders to Ensure Supportive Measures for Young Students Involved in Challenging, Disruptive or Unsafe Behaviors",
+     "status": "OTP-AM",
+     "action_date": "2026-03-30",
+     "sponsor": "Sen Craig Hickman of Kennebec",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2204&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Ryan Bushey of Houlton for Appointment to Maine Community College System, Board of Trustees",
-     "status": "CONF",
-     "action_date": "2026-09-29",
+     "ld": 2175,
+     "title": "Resolve, Regarding Legislative Review of Portions of Chapter 115: The Credentialing of Education Personnel, a Major Substantive Rule of the Department of Education, State Board of Education",
+     "status": "OTP-AM/OTP-AM",
+     "action_date": "2026-03-30",
      "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2175&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Hailey Blanchard of Stockton Springs for Appointment to Maine Maritime Academy, Board of Trustees",
-     "status": "CONF",
-     "action_date": "2026-09-29",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2020,
+     "title": "An Act to Update Department of Education Reporting Requirements",
+     "status": "ONTP",
+     "action_date": "2026-03-24",
+     "sponsor": "Rep Kelly Murphy of Scarborough",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2020&snum=132"
     }
    ]
   },
   "Energy, Utilities and Technology": {
    "code": "EUT",
-   "total": 126,
+   "total": 106,
    "bills": [
-    {
-     "ld": 0,
-     "title": "Carlos Barrionuevo of Georgetown for Reappointment to Maine Connectivity Authority",
-     "status": "CONF",
-     "action_date": "2026-03-31",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
     {
      "ld": 1966,
      "title": "An Act to Increase Disclosure of Utility Charges and Improve Access to Distributed Generation Resources in the State",
@@ -263,35 +255,27 @@
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2112&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Christopher Rauscher of Cape Elizabeth for Reappointment to Efficiency Maine Trust Board",
-     "status": "CONF",
-     "action_date": "2026-03-25",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2234,
+     "title": "An Act to Increase the Debt Limit of the Vinalhaven Water District",
+     "status": "OTP",
+     "action_date": "2026-03-24",
+     "sponsor": "Rep Holly Eaton of Deer Isle",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2234&snum=132"
+    },
+    {
+     "ld": 2038,
+     "title": "An Act to Require Maine Transmission and Distribution Utility Participation in a Regional Transmission Organization",
+     "status": "OTP-AM/ONTP",
+     "action_date": "2026-03-20",
+     "sponsor": "Rep Christopher Kessler of South Portland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2038&snum=132"
     }
    ]
   },
   "Environment and Natural Resources": {
    "code": "ENR",
-   "total": 108,
+   "total": 98,
    "bills": [
-    {
-     "ld": 0,
-     "title": "William T. Glidden, Jr.  of Topsham for Appointment to Board of Environmental Protection",
-     "status": "CONF",
-     "action_date": "2026-09-28",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Robert G. Marvinney of Readfield for Reappointment to Board of Environmental Protection",
-     "status": "CONF",
-     "action_date": "2026-09-28",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
     {
      "ld": 2141,
      "title": "An Act Regarding Enforcement of the Annual Reporting Requirement of the Laws Governing Unclaimed Beverage Container Deposits",
@@ -323,6 +307,22 @@
      "action_date": "2026-03-20",
      "sponsor": "None None None None",
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2227&snum=132"
+    },
+    {
+     "ld": 2210,
+     "title": "An Act to Clarify Board of Environmental Protection Procedures Regarding Appeals of Licensing or Permitting Decisions of the Commissioner of Environmental Protection",
+     "status": "OTP-AM",
+     "action_date": "2026-03-20",
+     "sponsor": "None None None None",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2210&snum=132"
+    },
+    {
+     "ld": 2187,
+     "title": "An Act to Update Certain Water Quality Standards and to Reclassify Certain Waters of the State",
+     "status": "OTP/OTP-AM",
+     "action_date": "2026-03-20",
+     "sponsor": "None None None None",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2187&snum=132"
     }
    ]
   },
@@ -387,16 +387,8 @@
   },
   "Health Coverage, Insurance and Financial Services": {
    "code": "HCIFS",
-   "total": 200,
+   "total": 182,
    "bills": [
-    {
-     "ld": 0,
-     "title": "Dr. Patrick Connolly of Falmouth for Appointment to Advisory Council on Affordable Health Care",
-     "status": "Ant. Div. Rep.",
-     "action_date": "2026-08-27",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
     {
      "ld": 1803,
      "title": "An Act to Amend the Laws Governing Optometric Practice",
@@ -436,66 +428,74 @@
      "action_date": "2026-04-06",
      "sponsor": "None None None None",
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2242&snum=132"
+    },
+    {
+     "ld": 2201,
+     "title": "An Act to Implement Certain Recommendations Related to the Regulatory Review and Approval of Certain Health Care Transactions Involving Private Equity Companies, Hedge Funds or Management Services Organizations from the Commission to Evaluate the Scope of Regulatory Review and Oversight over Health Care Transactions That Impact the Delivery of Health Care Services in the State ",
+     "status": "OTP-AM",
+     "action_date": "2026-04-06",
+     "sponsor": "None None None None",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2201&snum=132"
     }
    ]
   },
   "Housing and Economic Development": {
    "code": "HED",
-   "total": 189,
+   "total": 149,
    "bills": [
     {
-     "ld": 0,
-     "title": "Thomas Vaneck of Gloucester for Appointment to Maine Space Corporation, Board of Directors",
-     "status": "CONF",
-     "action_date": "2026-09-29",
+     "ld": 2230,
+     "title": "An Act to Invest in the Construction of Industrialized Housing",
+     "status": "OTP-AM/ONTP",
+     "action_date": "2026-04-10",
      "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2230&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Steven Levesque of Greeville for Appointment to Maine Space Corporation, Board of Directors",
-     "status": "CONF",
-     "action_date": "2026-09-29",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2173,
+     "title": "An Act to Update the Laws Regarding Housing Developments and Accessory Dwelling Units",
+     "status": "OTP-AM",
+     "action_date": "2026-04-09",
+     "sponsor": "Rep Amanda Collamore of Pittsfield",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2173&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Martin Grohman of Biddeford for Appointment to Maine Space Corporation, Board of Directors",
-     "status": "CONF",
-     "action_date": "2026-09-29",
+     "ld": 2231,
+     "title": "An Act to Support Owners of Manufactured Housing, Mobile Homes and Tiny Homes",
+     "status": "OTP-AM/OTP-AM",
+     "action_date": "2026-04-07",
      "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2231&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Jessica Fusco of Dedham for Appointment to Maine Space Corporation, Board of Directors",
-     "status": "CONF",
-     "action_date": "2026-09-29",
+     "ld": 2216,
+     "title": "An Act to Establish the Maine Blue Economy Center",
+     "status": "OTP-AM/ONTP",
+     "action_date": "2026-04-06",
      "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2216&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Erika Haskins of Scarborough for Appointment to Maine Space Corporation, Board of Directors",
-     "status": "CONF",
-     "action_date": "2026-09-29",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2149,
+     "title": "An Act to Protect Affordability in Mobile Home Parks and Manufactured Housing Communities ",
+     "status": "OTP-AM",
+     "action_date": "2026-04-06",
+     "sponsor": "Sen Cameron Reny of Lincoln",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2149&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Tami Gower of Wells for Appointment to Finance Authority of Maine",
-     "status": "CONF",
-     "action_date": "2026-09-29",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2097,
+     "title": "An Act to Modify the Law Governing Revocation of a Code Enforcement Officer's Certification",
+     "status": "OTP-AM/ONTP",
+     "action_date": "2026-04-06",
+     "sponsor": "Rep Traci Gere of Kennebunkport",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2097&snum=132"
     }
    ]
   },
   "Inland Fisheries and Wildlife": {
    "code": "IFW",
-   "total": 75,
+   "total": 63,
    "bills": [
     {
      "ld": 2236,
@@ -549,78 +549,13 @@
   },
   "Joint Rules": {
    "code": "RUL",
-   "total": 4,
-   "bills": [
-    {
-     "ld": 0,
-     "title": "Joint Order, to Amend Joint Rule 208 to Eliminate All but Certain Concept Drafts",
-     "status": "In committee",
-     "action_date": "",
-     "sponsor": "Rep Katrina Smith of Palermo",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Senate Order, Regarding Placement of Bills Involving a Loss or Gain of Revenue on a Special Appropriations Table",
-     "status": "In committee",
-     "action_date": "",
-     "sponsor": "Sen Richard Bennett of Oxford",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Joint Order, to Amend the Joint Rules to Increase the Number of Members on the Joint Standing Committee on Appropriations and Financial Affairs Committee",
-     "status": "In committee",
-     "action_date": "",
-     "sponsor": "Sen Richard Bennett of Oxford",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Joint Order, to Require the Joint Select Committee on Joint Rules to Convene and Consider Certain Changes to the Joint Rules",
-     "status": "In committee",
-     "action_date": "",
-     "sponsor": "Sen Richard Bennett of Oxford",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    }
-   ]
+   "total": 0,
+   "bills": []
   },
   "Judiciary": {
    "code": "JUD",
-   "total": 293,
+   "total": 245,
    "bills": [
-    {
-     "ld": 0,
-     "title": "Angela Cannon, Esq, of Brunswick for Appointment as District Court Judge",
-     "status": "CONF",
-     "action_date": "2026-09-23",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Robert C. LeBrasseur of Sabattus for Appointment as District Court Judge",
-     "status": "CONF",
-     "action_date": "2026-09-23",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Miriam A. Johnson of Bath for Appointment as District Court Judge",
-     "status": "CONF",
-     "action_date": "2026-09-23",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Gerald D. Reid of Harpswell for Appointment as Superior Court Justice",
-     "status": "Ant. Div. Rep.",
-     "action_date": "2026-09-23",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
     {
      "ld": 426,
      "title": "An Act to Protect the Human Rights of Individuals in the State",
@@ -636,45 +571,45 @@
      "action_date": "2026-04-13",
      "sponsor": "Sen Rachel Talbot Ross of Cumberland",
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=395&snum=132"
+    },
+    {
+     "ld": 785,
+     "title": "An Act to Amend Certain Tax Laws Regarding the Wabanaki Nations",
+     "status": "OTP-AM/OTP-AM/OTP-AM",
+     "action_date": "2026-04-13",
+     "sponsor": "Sen Rachel Talbot Ross of Cumberland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=785&snum=132"
+    },
+    {
+     "ld": 391,
+     "title": "An Act to Advance Recognition of the Inherent Rights of the Wabanaki Nations",
+     "status": "LTW",
+     "action_date": "2026-04-10",
+     "sponsor": "Sen Anne Carney of Cumberland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=391&snum=132"
+    },
+    {
+     "ld": 595,
+     "title": "An Act to Update Privacy Protections for Maine Consumers",
+     "status": "LTW",
+     "action_date": "2026-04-10",
+     "sponsor": "Sen Anne Carney of Cumberland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=595&snum=132"
+    },
+    {
+     "ld": 456,
+     "title": "An Act to Improve Public Defense Services",
+     "status": "LTW",
+     "action_date": "2026-04-10",
+     "sponsor": "Sen Anne Carney of Cumberland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=456&snum=132"
     }
    ]
   },
   "Labor": {
    "code": "LAB",
-   "total": 145,
+   "total": 107,
    "bills": [
-    {
-     "ld": 0,
-     "title": "Vaughan Woodruff of Pittsfield for Appointment as State Workforce Development Board, Chair",
-     "status": "CONF",
-     "action_date": "2026-09-22",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Kristie Jandreau of Winslow for Appointment to Workers' Compensation Board",
-     "status": "CONF",
-     "action_date": "2026-09-22",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Timothy J. Feeley of Brunswick for Appointment to Maine Unemployment Insurance Commission",
-     "status": "CONF",
-     "action_date": "2026-09-22",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Michael Crouse of Kittery for Appointment to Maine Labor Relations Board",
-     "status": "CONF",
-     "action_date": "2026-09-22",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
     {
      "ld": 2067,
      "title": "An Act to Include Community Mental Health Workers Under the 1998 Special Plan for Retirement",
@@ -690,6 +625,38 @@
      "action_date": "2026-03-31",
      "sponsor": "Rep Charles Skold of Portland",
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2110&snum=132"
+    },
+    {
+     "ld": 2018,
+     "title": "An Act to Amend the Requirements Governing Self-insurance Plans in the Paid Family and Medical Leave Benefits Program",
+     "status": "OTP-AM/OTP-AM",
+     "action_date": "2026-03-31",
+     "sponsor": "Rep Kristi Mathieson of Kittery",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2018&snum=132"
+    },
+    {
+     "ld": 725,
+     "title": "Resolve, Directing the Efficiency Maine Trust to Study the Quality of Jobs It Creates in Consultation with an Advisory Group",
+     "status": "OTP-AM/ONTP",
+     "action_date": "2026-03-25",
+     "sponsor": "Rep Sophia Warren of Scarborough",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=725&snum=132"
+    },
+    {
+     "ld": 669,
+     "title": "An Act to Provide a Death Benefit for Department of Transportation Workers",
+     "status": "OTP-AM",
+     "action_date": "2026-03-24",
+     "sponsor": "Rep Amy Roeder of Bangor",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=669&snum=132"
+    },
+    {
+     "ld": 2089,
+     "title": "An Act to Amend the Law Governing Agricultural Labor Housing Standards",
+     "status": "OTP-AM/ONTP",
+     "action_date": "2026-03-20",
+     "sponsor": "Rep Bill Pluecker of Warren",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2089&snum=132"
     }
    ]
   },
@@ -705,7 +672,7 @@
   },
   "Marine Resources": {
    "code": "MAR",
-   "total": 56,
+   "total": 40,
    "bills": [
     {
      "ld": 2025,
@@ -714,14 +681,6 @@
      "action_date": "2026-03-31",
      "sponsor": "Rep Morgan Rielly of Westbrook",
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2025&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Luis Tirado of South Portland for Appointment to Marine Resources Advisory Council",
-     "status": "CONF",
-     "action_date": "2026-03-26",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
     },
     {
      "ld": 2002,
@@ -740,20 +699,28 @@
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1353&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Dana Hammond II of Bristol for Reappointment to Marine Resources Advisory Council",
-     "status": "CONF",
-     "action_date": "2026-03-19",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2031,
+     "title": "An Act to Offer Military Veterans a 50 Percent Discount on the License Fee for a Commercial Shellfish License",
+     "status": "ONTP/OTP-AM",
+     "action_date": "2026-03-13",
+     "sponsor": "Rep Will Tuell of East Machias",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2031&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Curtis Haycock of Millbridge for Reappointment to Marine Resources Advisory Council",
-     "status": "CONF",
-     "action_date": "2026-03-19",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 2013,
+     "title": "An Act to Authorize the Commissioner of Marine Resources to Adopt Emergency Rules to Protect Certain Marine Mammals in Exceptional Circumstances",
+     "status": "OTP-AM",
+     "action_date": "2026-03-13",
+     "sponsor": "Rep Allison Hepler of Woolwich",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2013&snum=132"
+    },
+    {
+     "ld": 475,
+     "title": "An Act to Protect Maine's Marine Resources",
+     "status": "LTW",
+     "action_date": "2026-03-05",
+     "sponsor": "Sen Denise Tepler of Sagadahoc",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=475&snum=132"
     }
    ]
   },
@@ -764,48 +731,8 @@
   },
   "State and Local Government": {
    "code": "SLG",
-   "total": 146,
+   "total": 138,
    "bills": [
-    {
-     "ld": 0,
-     "title": "Stephen Moriarty, Esq. of Cumberland for Appointment to Maine Governmental Facilities Authority",
-     "status": "CONF",
-     "action_date": "2026-09-21",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Janet Waldron of Vassalboro for Appointment to Maine Governmental Facilities Authority",
-     "status": "CONF",
-     "action_date": "2026-09-21",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Avery Day of Yarmouth for Reappointment to State Civil Service Appeals Board",
-     "status": "CONF",
-     "action_date": "2026-09-21",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Arthur Kyricos of York Harbor for Reappointment to State Civil Service Appeals Board",
-     "status": "CONF",
-     "action_date": "2026-09-21",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Elizabeth Stivers of Yarmouth for Appointment to State Civil Service Appeals Board",
-     "status": "Ant. Div. Rep.",
-     "action_date": "2026-09-21",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
     {
      "ld": 2092,
      "title": "An Act to Update Certain Terms and References Regarding Information Technology and Cybersecurity",
@@ -813,6 +740,46 @@
      "action_date": "2026-04-08",
      "sponsor": "Rep Suzanne Salisbury of Westbrook",
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2092&snum=132"
+    },
+    {
+     "ld": 1004,
+     "title": "An Act to Adjust Certain Implementation and Reporting Dates in Legislation Held by the Governor That Became Law",
+     "status": "OTP-AM/OTP-AM/ONTP",
+     "action_date": "2026-04-07",
+     "sponsor": "Rep Matt Moonen of Portland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1004&snum=132"
+    },
+    {
+     "ld": 695,
+     "title": "An Act Regarding the Laws of the State of Maine",
+     "status": "OTP-AM/OTP-AM/OTP-AM",
+     "action_date": "2026-04-03",
+     "sponsor": "Sen Teresa Pierce of Cumberland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=695&snum=132"
+    },
+    {
+     "ld": 2148,
+     "title": "An Act to Amend the Laws Governing the Health Insurance Premium Cap for State Employees",
+     "status": "OTP-AM/OTP-AM/ONTP",
+     "action_date": "2026-04-02",
+     "sponsor": "Sen Cameron Reny of Lincoln",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2148&snum=132"
+    },
+    {
+     "ld": 2180,
+     "title": "An Act to Make Changes to the Laws Regarding the Department of Administrative and Financial Services, Bureau of Human Resources and the State Civil Service Appeals Board",
+     "status": "OTP-AM",
+     "action_date": "2026-04-02",
+     "sponsor": "Rep Suzanne Salisbury of Westbrook",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2180&snum=132"
+    },
+    {
+     "ld": 1969,
+     "title": "An Act to Amend the Maine Revised Unclaimed Property Act and Clarify the Definition of \"Virtual Currency\"",
+     "status": "OTP-AM",
+     "action_date": "2026-03-31",
+     "sponsor": "Rep Morgan Rielly of Westbrook",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1969&snum=132"
     }
    ]
   },
@@ -877,7 +844,7 @@
   },
   "Transportation": {
    "code": "TRA",
-   "total": 151,
+   "total": 137,
    "bills": [
     {
      "ld": 2213,
@@ -931,24 +898,8 @@
   },
   "Veterans and Legal Affairs": {
    "code": "VLA",
-   "total": 142,
+   "total": 133,
    "bills": [
-    {
-     "ld": 0,
-     "title": "Dennis L. Keschl of Belgrade for Appointment to Commission on Governmental Ethics and Election Practices",
-     "status": "CONF",
-     "action_date": "2026-09-21",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
-    {
-     "ld": 0,
-     "title": "Jill M. Goldthwait of Bar Harbor for Appointment to Commission on Governmental Ethics and Election Practices",
-     "status": "CONF",
-     "action_date": "2026-09-21",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
-    },
     {
      "ld": 1847,
      "title": "An Act to Institute Testing and Tracking of Medical Use Cannabis and Cannabis Products Similar to Adult Use Cannabis and Cannabis Products, Dedicate a Portion of the Adult Use Cannabis Sales and Excise Tax to Medical Use Cannabis Programs and Create a Study Group",
@@ -958,28 +909,44 @@
      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1847&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Withdrawn: Dennis R. Marble of Hampden for Reappointment to Commission on Governmental Ethics and Election Practices",
-     "status": "Ant. Div. Rep.",
-     "action_date": "2026-04-09",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 1365,
+     "title": "An Act to Allow Consumption of Adult Use Cannabis in Locally Approved Hospitality Lounges",
+     "status": "ONTP/OTP-AM",
+     "action_date": "2026-04-02",
+     "sponsor": "Rep David Boyer of Poland",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1365&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Colton Gross, Esq. of Portland for Appointment to Commission on Governmental Ethics and Election Practices",
-     "status": "CONF",
-     "action_date": "2026-04-09",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 1902,
+     "title": "An Act to Support Nonprofit Organizations by Authorizing the Operation of Electronic Lucky Seven Devices and Similar Sealed Ticket Games",
+     "status": "ONTP/OTP-AM",
+     "action_date": "2026-04-01",
+     "sponsor": "Sen Craig Hickman of Kennebec",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1902&snum=132"
     },
     {
-     "ld": 0,
-     "title": "Brooke J. Bailey, Esq. of Westbrook for Appointment to Commission on Governmental Ethics and Election Practices",
-     "status": "CONF",
-     "action_date": "2026-04-09",
-     "sponsor": "None None None None",
-     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=0&snum=132"
+     "ld": 1488,
+     "title": "An Act Regarding Adult Use Cannabis Testing",
+     "status": "OTP-AM",
+     "action_date": "2026-03-26",
+     "sponsor": "Sen Michael Tipping of Penobscot",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1488&snum=132"
+    },
+    {
+     "ld": 1851,
+     "title": "An Act to Bring Parity Among the Wabanaki Nations Regarding the Generation of Revenues from Gaming",
+     "status": "ONTP/OTP-AM",
+     "action_date": "2026-03-19",
+     "sponsor": "Rep Marc Malon of Biddeford",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1851&snum=132"
+    },
+    {
+     "ld": 1609,
+     "title": "An Act Regarding Background Checks for Medical Cannabis Providers",
+     "status": "OTP-AM",
+     "action_date": "2026-03-19",
+     "sponsor": "Rep Ann Fredericks of Sanford",
+     "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1609&snum=132"
     }
    ]
   }

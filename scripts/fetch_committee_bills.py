@@ -11,7 +11,7 @@ comms = get(f"getCommittees?legislature={LEG}")
 out = {}
 for c in comms:
     bills = get(f"getCommitteeBills?legislature={LEG}&committeeCode={c['CommitteeCode']}")
-    bills.sort(key=lambda b: b.get("Request_LatestCommitteeActionDate") or "", reverse=True)
+    bills=[b for b in bills if b.get("Request_LDNumber")]; bills.sort(key=lambda b: b.get("Request_LatestCommitteeActionDate") or "", reverse=True)
     out[c["CommitteeName"]] = {"code": c["CommitteeCode"], "total": len(bills), "bills": [
         {"ld": b["Request_LDNumber"], "title": b["Request_Title"],
          "status": b.get("Request_LatestCommitteeActionDetail") or "In committee",
