@@ -19,3 +19,14 @@ table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #ccc;pad
 
 .comp-chart{box-sizing:border-box;max-width:100%;overflow:hidden}
 @media(max-width:640px){.war{padding:.6rem}.committees{columns:1}}
+
+.war-head{background:linear-gradient(90deg,rgba(16,16,16,.94),rgba(16,16,16,.72) 55%,rgba(16,16,16,.35)),url(assets/capitol-exterior.jpg) center 35%/cover;color:#f5eee5}
+.chamber{position:relative;overflow:hidden;color:#f5eee5;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end}
+.house-card{background:linear-gradient(180deg,rgba(16,16,16,.15),rgba(16,16,16,.92) 72%),url(assets/capitol-house.jpg) center/cover}
+.senate-card{background:linear-gradient(180deg,rgba(16,16,16,.15),rgba(16,16,16,.92) 72%),url(assets/capitol-senate.jpg) center/cover}
+.chamber h2{font-size:2.4rem;text-transform:uppercase;margin:.1rem 0}.chamber-kicker{font-family:monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5eee5;opacity:.9;margin:0}
+.chamber-doors{display:flex;flex-wrap:wrap;gap:.5rem}.chamber-doors a{background:#cb1414;color:#fff;padding:.45rem .7rem;text-decoration:none;font-weight:800}
+.senate-card .chamber-doors a{background:#2456c8}
+.bill-doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem;margin:1rem 0}
+.bill-doors a{border:2px solid #101010;border-top:8px solid #cb1414;padding:1rem;color:#101010;text-decoration:none;background:#fcfbf9}
+.bill-doors strong{display:block;font-size:1.25rem;text-transform:uppercase}.bill-doors span{color:#63615d}
