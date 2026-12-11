@@ -12,7 +12,11 @@
   function paintFaces(chart,opts){
     if(chart._faces){chart._faces.destroy();chart._faces=null;}
     var s=chart.series[0]; if(!s||!s.data.length)return;
-    s.data.forEach(function(p){if(p.graphic)p.graphic.attr({opacity:0});});
+    // Hide underlying item-series dots fully: series group + each point graphic.
+    // (Opacity alone resurrects on hover/mouseOut state changes.)
+    if(s.group){s.group.hide();s.group.attr({visibility:"hidden",opacity:0});}
+    if(s.markerGroup){s.markerGroup.hide();}
+    s.data.forEach(function(p){if(p.graphic){p.graphic.hide();p.graphic.attr({visibility:"hidden",opacity:0});if(p.graphic.element)p.graphic.element.style.display="none";}});
     var rows=opts.rows, n=s.data.length;
     var cx=chart.chartWidth/2, cy=chart.plotTop+chart.plotHeight;
     var outer=Math.min(chart.plotWidth/2-16,chart.plotHeight-8)*opts.scale;
@@ -95,16 +99,16 @@
           return '<div style="min-width:min(210px,72vw);overflow:hidden">'+img+'<b style="color:'+p.color+';font-size:16px">'+esc(p.name)+'</b><br>'+
             (NAMES[p.party]||'Vacant')+(p.district?' · District '+p.district:'')+(p.town?'<br>'+esc(p.town):'')+
             '<br><span style="color:#f5eee5;text-decoration:underline">Open politician page →</span></div>';}},
-      series:[{name:'Seats',data:data,dataLabels:{enabled:false},animation:false,
+      series:[{name:'Seats',enableMouseTracking:false,states:{hover:{enabled:false},inactive:{enabled:false}},data:data,dataLabels:{enabled:false},animation:false,
         center:[(mobile?'46%':'50%'),(mobile?'86%':'92%')],
         size:(mobile?opts.sizeMobile:opts.size),startAngle:-100,endAngle:100,
         itemPadding:opts.padding,rows:opts.rows,
         point:{borderColor:'#000000',borderWidth:1,events:{
           click:function(){window.location.href=this.page;},
           mouseOver:function(){var c=this;this.series.data.forEach(function(p){var o=p.party===c.party?1:0.2;
-            if(p.graphic)p.graphic.attr({opacity:o}); if(p._face)p._face.attr({opacity:o});});},
+            if(p._face)p._face.attr({opacity:o});});},
           mouseOut:function(){this.series.data.forEach(function(p){
-            if(p.graphic)p.graphic.attr({opacity:1}); if(p._face)p._face.attr({opacity:1});});}
+            if(p._face)p._face.attr({opacity:1});});}
         }}}]
     });
   }
