@@ -48,7 +48,7 @@ def page(m):
 <article class="chamber"><h2>Profile</h2>{f'<img src="{html.escape(photo)}" alt="{name}" style="max-width:100%">' if photo else ''}
 <p>{chamber} District {district} · {party} · {town}</p><p><a href="{html.escape(profile)}">Official profile at legislature.maine.gov →</a></p></article>
 <article class="chamber"><h2>District Map</h2>{map_block}<p><a href="{html.escape(maplink)}">District {district} map — official source →</a></p></article>
-</section><section><h2>Record</h2><p>Bills, votes and committee assignments wire in from primary sources. Red = good / ours · Blue = bad / theirs.</p></section></main></body></html>"""
+</section><section><h2>Record</h2><p>Bills, votes and committee assignments wire in from primary sources. Red = Republican · Blue = Democrat.</p></section></main></body></html>"""
 
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("--batch",type=int,default=1); ap.add_argument("--size",type=int,default=35)

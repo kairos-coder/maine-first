@@ -7,7 +7,7 @@
   const q = document.getElementById('roster-q'), ch = document.getElementById('roster-chamber');
   const count = document.getElementById('roster-count');
   function card(m) {
-    const cls = m.party === 'R' ? 'good' : m.party === 'D' ? 'bad' : 'mid';
+    const cls = m.party === 'R' ? 'rep' : m.party === 'D' ? 'dem' : 'mid';
     const img = m.photo ? `<img loading="lazy" src="${m.photo}" alt="${m.name}">` : '<div class="no-photo">No photo</div>';
     const where = m.town || m.county || '';
     const map = m.map_url ? `<a href="${m.map_url}">District map</a>` : m.maps_index_url ? `<a href="${m.maps_index_url}">District maps</a>` : '';

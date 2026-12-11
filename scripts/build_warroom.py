@@ -84,11 +84,11 @@ for m in members:
 <p>{ch} District {dist} · {party} · {town}</p><p><a href="{html.escape(m.get('profile_url') or 'https://legislature.maine.gov/')}">Official profile at legislature.maine.gov →</a></p></article>
 <article class="chamber"><h2>District Map</h2>{map_block}<p><a href="{html.escape(map_url)}">District {dist} map — official source →</a></p></article>
 </section><section><h2>Committees</h2>{comm_html}</section>
-<section><h2>Record</h2><p>Bills and votes wire in from primary sources. Red = good / ours · Blue = bad / theirs.</p></section></main>
+<section><h2>Record</h2><p>Bills and votes wire in from primary sources. Red = Republican · Blue = Democrat.</p></section></main>
 <footer class="foot"><p>Maine First, Augusta last.</p></footer></body></html>""")
 links = "\n".join(f'<li><span style="color:{party_color(m.get("party"))}">■</span> <a href="{m["page"].split("/",1)[1]}">{html.escape(m["name"])}</a> — {m["chamber"].title()} District {m.get("district") or "—"} {m.get("party") or ""} {html.escape(m.get("town") or m.get("county") or "")}</li>'
                   for m in sorted(members, key=lambda x: (x["chamber"], x.get("district") or 999)))
-(out / "index.html").write_text(f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Politicians — Maine First</title><link rel="stylesheet" href="../style.css?v=ed1"><link rel="stylesheet" href="../warroom.css?v=war2"></head><body><nav class="doors"><a href="../warroom.html">War Room</a></nav><main class="war"><h1>Politicians ({len(members)})</h1><p>133rd Legislature roster, primary source legislature.maine.gov. Red = R / good · Blue = D / bad.</p><ul>{links}</ul></main></body></html>')
+(out / "index.html").write_text(f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Politicians — Maine First</title><link rel="stylesheet" href="../style.css?v=ed1"><link rel="stylesheet" href="../warroom.css?v=war2"></head><body><nav class="doors"><a href="../warroom.html">War Room</a></nav><main class="war"><h1>Politicians ({len(members)})</h1><p>133rd Legislature roster, primary source legislature.maine.gov. Red = Republican (R) · Blue = Democrat (D).</p><ul>{links}</ul></main></body></html>')
 print(f"politician pages={len(members)}")
 
 # --- comp charts: jsDelivr CDN (code.highcharts.com 403s), dark text on paper ---

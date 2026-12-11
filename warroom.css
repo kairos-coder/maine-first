@@ -1,15 +1,15 @@
 .doors{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;background:#101010;color:#f5eee5;padding:.7rem 1rem;font-family:"Roboto Mono",monospace;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;border-bottom:4px solid #cb1414}
 .doors a{color:#f5eee5;text-decoration:none}.doors a:hover{color:#cb1414}.doors-estate{margin-left:auto;color:#a3a3a3}
 .war-head{background:#101010;color:#f5eee5;padding:2.5rem 1rem}.war-head h1{font-size:clamp(2.6rem,9vw,6rem);line-height:.9;margin:.2rem 0}.war-head h1 span{color:#cb1414}
-.swatch{display:inline-block;width:.9rem;height:.9rem;vertical-align:-2px}.swatch.good{background:#cb1414}.swatch.bad{background:#2456c8}
+.swatch{display:inline-block;width:.9rem;height:.9rem;vertical-align:-2px}.swatch.rep{background:#cb1414}.swatch.dem{background:#2456c8}
 .war{max-width:1100px;margin:auto;padding:1rem}.chambers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
-.chamber{border:2px solid #101010;padding:1rem}.good-card{border-top:8px solid #cb1414}.bad-card{border-top:8px solid #2456c8}.num{font-size:3.5rem;font-weight:900;margin:0}
+.chamber{border:2px solid #101010;padding:1rem}.rep-card{border-top:8px solid #cb1414}.dem-card{border-top:8px solid #2456c8}.num{font-size:3.5rem;font-weight:900;margin:0}
 .committees{columns:2;list-style:none;padding:0}.committee{padding:.35rem 0;border-bottom:1px solid #ddd}.dot{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:#cb1414;margin-right:.5rem}
-table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #ccc;padding:.5rem;text-align:left}.good-t{color:#cb1414;font-weight:700}.bad-t{color:#2456c8;font-weight:700}.note{color:#63615d}
+table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #ccc;padding:.5rem;text-align:left}.rep-t{color:#cb1414;font-weight:700}.dem-t{color:#2456c8;font-weight:700}.note{color:#63615d}
 
 .roster-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .member{border-top:4px solid #888;padding:8px;background:#fff8}
-.member.good{border-color:#cb1414}.member.bad{border-color:#2456a6}
+.member.rep{border-color:#cb1414}.member.dem{border-color:#2456a6}
 .member img{width:100%;height:150px;object-fit:cover;object-position:top}
 .member h3{font-size:1rem;margin:.4rem 0}.member p{font-size:.85rem;margin:.2rem 0}
 .no-photo{height:150px;display:grid;place-items:center;background:#ddd}
