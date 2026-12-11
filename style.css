@@ -195,3 +195,11 @@ a:focus-visible { outline: 3px solid var(--alert); outline-offset: 2px; }
 .wire-col .src{color:#63615d}
 .opinion-col .card-grid{grid-template-columns:1fr}
 @media(max-width:52rem){.front{grid-template-columns:1fr}}
+
+.ed-featured{padding:1.5rem;border-left-width:10px;background:#141414}
+.ed-featured h3{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.05}
+.ed-featured p{font-size:1.08rem;line-height:1.65}
+.ed-featured .ed-lede{font-size:1.22rem;color:#f5eee5}
+.ed-featured .ed-punch{font:900 clamp(1.3rem,2.6vw,1.8rem)/1.25 var(--serif);color:#ff4d4d}
+.ed-continue{color:#f5eee5;font-weight:900;text-transform:uppercase;letter-spacing:.06em}
+.ed-continue:hover{color:#ff4d4d}
