@@ -108,11 +108,18 @@ def main():
         for d in load(q, {}).get("drafts", []):
             seen.add(d["url"])
     drafts = []
+    per_source = {}
     for it in items:
+        # Rebalance 2026-12-11: no outlet dominates the editorial queue;
+        # The Maine Wire capped hardest (2), others 3.
+        cap = 2 if it["source"] == "The Maine Wire" else 3
+        if per_source.get(it["source"], 0) >= cap:
+            continue
         if it["url"] in seen:
             continue
         towns = [t for t in TOWNS if re.search(re.escape(t), it["title"], re.I)]
         topics = [t for t in TOPICS if re.search(re.escape(t), it["title"], re.I)]
+        per_source[it["source"]] = per_source.get(it["source"], 0) + 1
         drafts.append({
             "status": "awaiting_tap",
             "page": "Maine First (Facebook)",

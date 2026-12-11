@@ -158,3 +158,11 @@ a:focus-visible { outline: 3px solid var(--alert); outline-offset: 2px; }
 .share-card figcaption{padding:.5rem .25rem .25rem;font-size:.8rem}
 .share-card figcaption a{color:#f5eee5;text-decoration:none}
 .share-card figcaption a:hover{text-decoration:underline}
+
+/* Rebalance 2026-12-11: editorials primary, wire demoted */
+.graphics{border-top:6px solid #cb1414;padding-top:.5rem}
+.graphics h2{font-size:clamp(2rem,6vw,3.4rem);text-transform:uppercase;letter-spacing:-.01em;margin:.2rem 0 .4rem}
+.ed-kicker{text-align:center;font:700 .8rem/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:#cb1414;margin:1rem 0 0}
+#editorial-link{font-weight:700;font-size:1rem}
+.wire-head{max-width:74rem;margin:1.5rem auto 0;padding:1rem 1rem 0;border-top:1px solid var(--rule);font:700 .85rem/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);text-align:center}
+.splash a{font-size:clamp(1.3rem,3.6vw,2.2rem)}

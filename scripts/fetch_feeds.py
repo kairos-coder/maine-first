@@ -117,6 +117,7 @@ def main():
     boosts = [(term_regex(k), float(w)) for k, w in cfg.get("boosts", {}).items()]
     mutes = [term_regex(m) for m in cfg.get("mutes", [])]
     weights = {f["name"]: float(f.get("weight", 1)) for f in cfg["feeds"]}
+    caps = {f["name"]: int(f.get("max_per_source", cfg["max_per_source"])) for f in cfg["feeds"]}
 
     entries = []
     for feed in cfg["feeds"]:
@@ -153,7 +154,7 @@ def main():
     # per-source cap so one outlet can't flood the wall
     counts, picked = {}, []
     for e in ranked:
-        if counts.get(e["source"], 0) >= cfg["max_per_source"]:
+        if counts.get(e["source"], 0) >= caps.get(e["source"], cfg["max_per_source"]):
             continue
         counts[e["source"]] = counts.get(e["source"], 0) + 1
         picked.append({
