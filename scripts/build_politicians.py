@@ -48,7 +48,7 @@ def page(m):
 <article class="chamber"><h2>Profile</h2>{f'<img src="{html.escape(photo)}" alt="{name}" style="max-width:100%">' if photo else ''}
 <p>{chamber} District {district} · {party} · {town}</p><p><a href="{html.escape(profile)}">Official profile at legislature.maine.gov →</a></p></article>
 <article class="chamber"><h2>District Map</h2>{map_block}<p><a href="{html.escape(maplink)}">District {district} map — official source →</a></p></article>
-</section><section><h2>Record</h2><p>Bills, votes and committee assignments wire in from primary sources. Red = Republican · Blue = Democrat.</p></section></main><script src="../nav.js?v=nav3" defer></script></body></html>"""
+</section><section><h2>Record</h2><p>Bills, votes and committee assignments wire in from primary sources. Red = Republican · Blue = Democrat.</p></section></main><script src="../nav.js?v=nav4" defer></script></body></html>"""
 
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("--batch",type=int,default=1); ap.add_argument("--size",type=int,default=35)
@@ -59,6 +59,6 @@ def main():
     sel=rows if a.all else rows[(a.batch-1)*a.size:a.batch*a.size]
     for m in sel: (OUT/f"{slug(m['name'])}.html").write_text(page(m))
     links="\n".join(f'<li><a href="{slug(m["name"])}.html">{html.escape(m["name"])}</a> — {html.escape(str(m.get("chamber","")).title())} {html.escape(str(m.get("district","")))} {html.escape(m.get("party",""))}</li>' for m in rows)
-    (OUT/"index.html").write_text(f'<!doctype html><html><head><meta charset="utf-8"><title>Politicians — Maine First</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../warroom.css"><link rel="stylesheet" href="../nav.css?v=nav4"></head><body><div data-mf-nav data-root="../" data-active="politicians"></div><nav class="doors sub-doors"><a href="../warroom.html">Legislative War Room</a></nav><main class="war"><h1>Politicians ({len(rows)})</h1><ul>{links}</ul></main><script src="../nav.js?v=nav3" defer></script></body></html>')
+    (OUT/"index.html").write_text(f'<!doctype html><html><head><meta charset="utf-8"><title>Politicians — Maine First</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../warroom.css"><link rel="stylesheet" href="../nav.css?v=nav4"></head><body><div data-mf-nav data-root="../" data-active="politicians"></div><nav class="doors sub-doors"><a href="../warroom.html">Legislative War Room</a></nav><main class="war"><h1>Politicians ({len(rows)})</h1><ul>{links}</ul></main><script src="../nav.js?v=nav4" defer></script></body></html>')
     print(f"roster={len(rows)} generated={len(sel)} batch={a.batch}")
 if __name__=="__main__": main()
