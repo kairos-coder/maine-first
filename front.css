@@ -1,0 +1,139 @@
+/* Maine First front page — clean structure, one file.
+   Palette: black #101010 · cream #f5eee5 · red #cb1414 · paper #fcfbf9
+   Order: base · header A · ticker · switcher · front columns · footer */
+:root{
+  --black:#101010; --cream:#f5eee5; --red:#cb1414; --red-bright:#ff4d4d;
+  --paper:#fcfbf9; --ink:#0d0c0c; --muted:#63615d; --gray:#a3a3a3;
+  --display:Archivo,Arial,sans-serif;
+  --serif:Georgia,"Times New Roman",serif;
+  --mono:"Roboto Mono",ui-monospace,Menlo,monospace;
+  --ticker-h:34px;
+}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);scroll-padding-top:calc(var(--ticker-h) + 56px)}
+body{margin:0;font-family:var(--display);line-height:1.35;-webkit-text-size-adjust:100%}
+body.front-page{--mf-nav-top:var(--ticker-h)}
+a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+/* ---- Header A: full-bleed coast ---- */
+.masthead{position:relative;overflow:hidden;isolation:isolate;background:var(--black);color:var(--cream);
+  min-height:min(72vh,600px);display:flex;flex-direction:column;justify-content:flex-end}
+.masthead::before{content:"";position:absolute;inset:0;z-index:-2;
+  background:url("assets/bg/coast-flag.jpg") center 42%/cover no-repeat}
+.masthead::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(16,16,16,.18),transparent 38%,rgba(16,16,16,.55) 68%,rgba(16,16,16,.94))}
+.masthead-inner{padding:clamp(1.2rem,4vw,3rem)}
+.masthead-kicker{margin:0;font:700 .78rem/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.masthead-kicker b{color:var(--red-bright)}
+.wordmark{margin:.08em 0 0;font:900 clamp(4.2rem,15.5vw,13.5rem)/.82 var(--display);
+  letter-spacing:-.035em;text-transform:uppercase;text-shadow:0 4px 30px rgba(0,0,0,.55)}
+.wordmark span{color:var(--red);-webkit-text-stroke:2px var(--cream)}
+.masthead-sub{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-top:1rem}
+.tagline{margin:0;font:700 .78rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.stamp{margin:0;font:500 .78rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#d8d2c4}
+.hero-credit{position:absolute;right:.7rem;bottom:.6rem;margin:0;
+  font:500 .62rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:rgba(245,238,229,.75);
+  text-shadow:0 1px 8px #000}
+@media(max-width:52rem){.masthead{min-height:62vh}}
+
+/* ---- Live wire ticker (sticky, directly under header) ---- */
+.ticker{position:sticky;top:0;z-index:50;display:flex;align-items:stretch;height:var(--ticker-h);
+  background:var(--black);color:var(--cream);overflow:hidden;border-top:6px solid var(--red)}
+.ticker-label{flex:0 0 auto;display:flex;align-items:center;padding:0 .8rem;background:var(--red);color:#fff;
+  font:700 .75rem/1 var(--mono);letter-spacing:.12em}
+.ticker-viewport{flex:1;overflow:hidden;display:flex;align-items:center}
+.ticker-track{display:inline-flex;align-items:center;white-space:nowrap;will-change:transform;
+  animation:ticker-scroll var(--ticker-duration,90s) linear infinite}
+.ticker:hover .ticker-track,.ticker:focus-within .ticker-track{animation-play-state:paused}
+.ticker-item{display:inline-flex;align-items:baseline;gap:.45rem;padding:.45rem 1.1rem;
+  color:var(--cream);text-decoration:none;font-weight:700;font-size:.92rem}
+.ticker-item:visited{color:var(--cream)}
+.ticker-item:hover{text-decoration:underline}
+.ticker-src{font:500 .7rem/1 var(--mono);text-transform:uppercase;letter-spacing:.05em;opacity:.75}
+.ticker-sep{opacity:.5;color:var(--red-bright)}
+@keyframes ticker-scroll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}.ticker-viewport{overflow-x:auto}}
+
+.doors-noscript{background:var(--black);padding:.8rem 1rem;font-family:var(--mono);text-transform:uppercase}
+.doors-noscript a{color:var(--cream);margin-right:1rem}
+
+/* ---- Mobile Opinion | Wire switcher ---- */
+.front-switch{display:none}
+@media(max-width:52rem){
+  .front-switch{display:grid;grid-template-columns:1fr 1fr;position:sticky;
+    top:calc(var(--ticker-h) + 52px);z-index:45;background:var(--black);border-bottom:4px solid var(--red)}
+  .front-switch button{appearance:none;border:0;border-radius:0;min-height:52px;padding:.8rem .5rem;
+    background:var(--black);color:var(--gray);font:900 .95rem/1 var(--mono);
+    letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+  .front-switch button+button{border-left:1px solid #333}
+  .front-switch button[aria-pressed="true"]{background:var(--red);color:#fff}
+  .front-switch button:focus-visible{outline:3px solid var(--cream);outline-offset:-3px}
+}
+
+/* ---- Front columns: opinion (inverted) beside wire (cream) ---- */
+.front{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:82rem;margin:0 auto;align-items:start}
+@media(max-width:52rem){
+  .front{grid-template-columns:1fr}
+  .front[data-view="opinion"] .wire-col{display:none}
+  .front[data-view="wire"] .opinion-col{display:none}
+}
+.col-kicker{margin:1rem 0 0;font:700 .8rem/1 var(--mono);letter-spacing:.18em;text-transform:uppercase}
+.opinion-col h2,.wire-col h2{margin:.2rem 0 .4rem;font:900 clamp(2rem,6vw,3.4rem)/1.1 var(--serif);
+  letter-spacing:-.01em;text-transform:uppercase}
+.tag{display:inline-block;font:900 .68rem/1 var(--mono);letter-spacing:.18em;
+  padding:.32rem .5rem;text-transform:uppercase}
+.tag-opinion{background:var(--red);color:#fff}
+.tag-wire{background:var(--black);color:var(--cream);margin-bottom:.35rem}
+
+/* Opinion column */
+.opinion-col{background:var(--black);color:var(--cream);border-top:6px solid var(--red);padding:1rem 1.25rem 2rem}
+.opinion-col .col-kicker{color:var(--red-bright)}
+.ed-card{background:#171717;border:1px solid #333;border-left:6px solid var(--red);padding:1rem;margin:0 0 1rem}
+.ed-card h3{margin:.5rem 0;font:900 clamp(1.4rem,3vw,2rem)/1.12 var(--serif)}
+.ed-card h3 a{color:var(--cream);text-decoration:none}
+.ed-card h3 a:hover{color:var(--red-bright);text-decoration:underline}
+.ed-card p{color:#d8d0c2;margin:.4rem 0}
+.ed-by{font:700 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gray)!important}
+.ed-featured{padding:1.5rem;border-left-width:10px;background:#141414}
+.ed-featured h3{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.05}
+.ed-featured p{font-size:1.08rem;line-height:1.65}
+.ed-featured .ed-lede{font-size:1.22rem;color:var(--cream)}
+.ed-featured .ed-punch{font:900 clamp(1.3rem,2.6vw,1.8rem)/1.25 var(--serif);color:var(--red-bright)}
+.ed-continue{color:var(--cream);font-weight:900;text-transform:uppercase;letter-spacing:.06em}
+.ed-continue:hover{color:var(--red-bright)}
+.card-grid{display:grid;grid-template-columns:1fr;gap:1.25rem}
+.share-card{margin:0;background:var(--black);border-top:6px solid var(--red);padding:.5rem}
+.share-card img{width:100%;height:auto;display:block}
+.share-card figcaption{padding:.5rem .25rem .25rem;font-size:.8rem}
+.share-card figcaption a{color:var(--cream);text-decoration:none}
+.share-card figcaption a:hover{text-decoration:underline}
+.graphics-note{font-weight:700}
+.graphics-note a{color:var(--cream)}
+
+/* Wire column */
+.wire-col{background:var(--paper);color:var(--ink);border-top:6px solid var(--black);padding:1rem 1.25rem 2rem}
+.wire-col .col-kicker{color:var(--muted)}
+.splash{padding:1rem 0 1.25rem;border-top:3px solid var(--red);border-bottom:1px solid #d6d9d6}
+.splash:empty{display:none}
+.splash a{font:900 clamp(1.3rem,3.6vw,2.2rem)/1.1 var(--serif);color:var(--ink);text-decoration:none}
+.splash a:hover{text-decoration:underline}
+.wall{display:grid;grid-template-columns:1fr}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{padding:.6rem 0;border-bottom:1px solid #d6d9d6}
+.col a{font-weight:700;font-size:1.05rem;color:var(--ink);text-decoration:none}
+.col a:visited{color:var(--muted)}
+.col a:hover{text-decoration:underline}
+.src{display:block;margin-top:.15rem;font-size:.78rem;color:var(--muted)}
+.notice{max-width:58rem;margin:0 auto;padding:1rem;text-align:center;color:var(--muted)}
+
+/* ---- Footer doors ---- */
+.foot{border-top:6px solid var(--red);background:var(--black);color:#d8d2c4;
+  padding:1.25rem 1rem 2rem;text-align:center;font-size:.85rem}
+.foot-doors{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.2rem;margin-bottom:1rem;
+  font:700 .78rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.foot-doors a{color:var(--cream);text-decoration:none}
+.foot-doors a:hover{color:var(--red-bright)}
+.foot-estate{display:inline-flex;gap:1.2rem}
+.foot-estate a{color:var(--gray)}
+.foot p{margin:.3rem auto;max-width:58rem}
+.foot p a{color:var(--cream)}

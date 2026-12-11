@@ -5,95 +5,121 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maine First</title>
   <meta name="description" content="Maine news, picked by hand and by rule. Every headline links to the original source.">
-  <link rel="stylesheet" href="style.css?v=mobile1">
-  <link rel="stylesheet" href="hero.css?v=bg1">
-  <link rel="stylesheet" href="nav.css?v=nav1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="nav.css?v=nav2">
+  <link rel="stylesheet" href="front.css?v=refactor1">
 </head>
-<body>
+<body class="front-page">
+
+  <!-- Header A: full-bleed coast -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <p class="masthead-kicker"><b>&#9679;</b> Bucksport, Maine &middot; Picked by hand and by rule</p>
+      <h1 class="wordmark">Maine<br><span>First</span></h1>
+      <div class="masthead-sub">
+        <p class="tagline">Maine news, picked by hand and by rule. Every headline links to the original source.</p>
+        <p class="stamp" id="stamp">Loading headlines&hellip;</p>
+      </div>
+    </div>
+    <p class="hero-credit">NightCafe &middot; Rugged Maine coast</p>
+  </header>
+
+  <!-- Live wire ticker -->
   <div class="ticker" id="ticker" aria-label="Latest Maine headlines">
     <span class="ticker-label">LIVE&nbsp;WIRE</span>
     <div class="ticker-viewport"><div class="ticker-track" id="ticker-track"></div></div>
   </div>
-  <header class="masthead">
-    <h1 class="wordmark">MAINE FIRST</h1>
-    <p class="tagline">Maine news, picked by hand and by rule. Every headline links to the original source.</p>
-    <p class="stamp" id="stamp">Loading headlines…</p>
-  </header>
 
-  <nav class="mf-nav" data-open="false" aria-label="Maine First">
-    <div class="mf-nav-inner">
-      <a class="mf-brand" href="index.html"><span class="mf-sigil" aria-hidden="true">&#127794;</span>MAINE&nbsp;<em>FIRST</em></a>
-      <button class="mf-toggle" type="button" aria-expanded="false" aria-controls="mf-groups">Menu</button>
-      <div class="mf-groups" id="mf-groups">
-        <div class="mf-group" role="group" aria-label="Read"><span class="mf-group-label">Read</span><a href="index.html#graphics" data-spy="graphics">Editorials</a><a href="index.html#wire" data-spy="wire">The Wire</a></div>
-        <div class="mf-group" role="group" aria-label="Watch"><span class="mf-group-label">Watch</span><a href="warroom.html">War Room</a><a href="local.html">Local</a></div>
-        <div class="mf-group" role="group" aria-label="Follow"><span class="mf-group-label">Follow</span><a href="https://www.facebook.com/search/pages?q=Maine%20First" rel="noopener">FB Page</a></div>
-        <div class="mf-group mf-group-estate" role="group" aria-label="Estate"><span class="mf-group-label">Estate</span><a href="https://kairos-coder.github.io/gaia/">Gaia</a><a href="https://kairos-coder.github.io/divination/">Divination</a><a href="https://kairos-coder.github.io/ealdforn/">Ealdforn</a></div>
-      </div>
-    </div>
-  </nav>
+  <!-- Shared nav component (nav.js) -->
+  <div data-mf-nav data-root="" data-active=""></div>
+  <noscript><nav class="doors-noscript" aria-label="Maine First">
+    <a href="index.html#graphics">Editorials</a> <a href="index.html#wire">The Wire</a>
+    <a href="warroom.html">War Room</a> <a href="politicians/index.html">Politicians</a>
+    <a href="local.html">Local</a>
+  </nav></noscript>
+
   <main>
-   <div class="front-switch" role="group" aria-label="Front page view">
-     <button type="button" data-front-view="opinion" aria-pressed="true">Opinion</button>
-     <button type="button" data-front-view="wire" aria-pressed="false">The Wire</button>
-   </div>
-   <div class="front" data-view="opinion">
-    <section class="graphics opinion-col" id="graphics" aria-label="Maine First editorials">
-      <p class="ed-kicker">Our editorials &middot; Maine First</p>
-      <h2>Editorials</h2>
-      <div class="editorial-list">
-        <article class="ed-card ed-featured"><span class="tag tag-opinion">OPINION &middot; FEATURED</span><h3><a href="editorials/augusta-grew-the-budget.html">Augusta Grew the Budget. Augusta Can Shrink It.</a></h3><p class="ed-lede">Today is deadline day in Augusta. Seventeen state agencies have to hand the Mills administration plans to cut <strong>$925.9 million</strong> over the next two-year budget. Not trim around the edges. Nearly a billion dollars.</p><p>It wasn&rsquo;t because Maine people stopped paying. The state&rsquo;s own revenue forecasters just raised their estimate by <strong>$388.3 million</strong> for 2028 and 2029. The money coming in went <em>up</em>. And Augusta still can&rsquo;t make the math work.</p><p class="ed-punch">That&rsquo;s not a revenue problem. That&rsquo;s a spending problem.</p><p><a class="ed-continue" href="editorials/augusta-grew-the-budget.html">Read the full editorial &rarr;</a></p><p class="ed-by">Maine First Editorial Board</p></article>
-        <article class="ed-card"><span class="tag tag-opinion">OPINION</span><h3><a href="editorials/the-light-bill-is-a-tax-bill.html">The Light Bill Is a Tax Bill</a></h3><p>CMP bills carry Augusta mandates in every line. Maine families pay the levy.</p><p class="ed-by">Maine First Editorial Board</p></article>
-        <article class="ed-card"><span class="tag tag-opinion">OPINION</span><h3><a href="editorials/towns-are-not-branch-offices.html">Towns Are Not Branch Offices</a></h3><p>Home rule means towns govern themselves. Augusta keeps sending the bill.</p><p class="ed-by">Maine First Editorial Board</p></article>
-      </div>
-      <div class="card-grid" id="card-grid"></div>
-      <p class="graphics-note" id="editorial-link"></p>
-    </section>
-    <section class="wire-col" id="wire" aria-label="Wire reports">
-      <p class="wire-kicker">Reports &middot; linked to source</p>
-      <h2 class="wire-head">The Wire</h2>
-      <section class="splash" id="splash" aria-live="polite"></section>
-      <div class="wall" id="wall">
-        <section class="col"><ul id="col-1"></ul></section>
-        <section class="col"><ul id="col-2"></ul></section>
-        <section class="col"><ul id="col-3"></ul></section>
-      </div>
-    </section>
-   </div>
-    <noscript><p class="notice">This page needs JavaScript to show headlines.</p></noscript>
+    <!-- Mobile Opinion | Wire switcher (desktop shows both columns) -->
+    <div class="front-switch" role="group" aria-label="Front page view">
+      <button type="button" data-front-view="opinion" aria-pressed="true">Opinion</button>
+      <button type="button" data-front-view="wire" aria-pressed="false">The Wire</button>
+    </div>
 
+    <div class="front" data-view="opinion">
+
+      <!-- Left: our editorials, inverted palette -->
+      <section class="opinion-col" id="graphics" aria-label="Maine First editorials">
+        <p class="col-kicker">Our editorials &middot; Maine First</p>
+        <h2>Editorials</h2>
+
+        <article class="ed-card ed-featured">
+          <span class="tag tag-opinion">Opinion &middot; Featured</span>
+          <h3><a href="editorials/augusta-grew-the-budget.html">Augusta Grew the Budget. Augusta Can Shrink It.</a></h3>
+          <p class="ed-lede">Today is deadline day in Augusta. Seventeen state agencies have to hand the Mills administration plans to cut <strong>$925.9 million</strong> over the next two-year budget. Not trim around the edges. Nearly a billion dollars.</p>
+          <p>It wasn&rsquo;t because Maine people stopped paying. The state&rsquo;s own revenue forecasters just raised their estimate by <strong>$388.3 million</strong> for 2028 and 2029. The money coming in went <em>up</em>. And Augusta still can&rsquo;t make the math work.</p>
+          <p class="ed-punch">That&rsquo;s not a revenue problem. That&rsquo;s a spending problem.</p>
+          <p><a class="ed-continue" href="editorials/augusta-grew-the-budget.html">Read the full editorial &rarr;</a></p>
+          <p class="ed-by">Maine First Editorial Board</p>
+        </article>
+
+        <article class="ed-card">
+          <span class="tag tag-opinion">Opinion</span>
+          <h3><a href="editorials/the-light-bill-is-a-tax-bill.html">The Light Bill Is a Tax Bill</a></h3>
+          <p>CMP bills carry Augusta mandates in every line. Maine families pay the levy.</p>
+          <p class="ed-by">Maine First Editorial Board</p>
+        </article>
+
+        <article class="ed-card">
+          <span class="tag tag-opinion">Opinion</span>
+          <h3><a href="editorials/towns-are-not-branch-offices.html">Towns Are Not Branch Offices</a></h3>
+          <p>Home rule means towns govern themselves. Augusta keeps sending the bill.</p>
+          <p class="ed-by">Maine First Editorial Board</p>
+        </article>
+
+        <div class="card-grid" id="card-grid"></div>
+        <p class="graphics-note" id="editorial-link"></p>
+      </section>
+
+      <!-- Right: wire reports, cream palette -->
+      <section class="wire-col" id="wire" aria-label="Wire reports">
+        <p class="col-kicker">Reports &middot; linked to source</p>
+        <h2>The Wire</h2>
+        <section class="splash" id="splash" aria-live="polite"></section>
+        <div class="wall" id="wall">
+          <section class="col"><ul id="col-1"></ul></section>
+          <section class="col"><ul id="col-2"></ul></section>
+          <section class="col"><ul id="col-3"></ul></section>
+        </div>
+      </section>
+
+    </div>
+    <noscript><p class="notice">This page needs JavaScript to show headlines.</p></noscript>
   </main>
 
+  <!-- Doors -->
   <footer class="foot">
+    <nav class="foot-doors" aria-label="Doors">
+      <a href="index.html#graphics">Editorials</a>
+      <a href="index.html#wire">The Wire</a>
+      <a href="warroom.html">Legislature War Room</a>
+      <a href="politicians/index.html">Politicians</a>
+      <a href="local.html">Local</a>
+      <a href="https://www.facebook.com/search/pages?q=Maine%20First" rel="noopener">FB Page</a>
+      <span class="foot-estate">
+        <a href="https://kairos-coder.github.io/gaia/">Gaia</a>
+        <a href="https://kairos-coder.github.io/divination/">Divination</a>
+        <a href="https://kairos-coder.github.io/ealdforn/">Ealdforn</a>
+      </span>
+    </nav>
     <p>Curated by Matthew Hogan and built from Bucksport, Maine. Headlines are linked from Maine news outlets; click through for the full story.</p>
     <p>For straight coverage of state and local government, see <a href="https://maine-politics.github.io/home/">Maine Politics</a>.</p>
   </footer>
 
-  <script src="app.js?v=front1"></script>
-  <script src="hero.js?v=bg1"></script>
-  <script src="nav.js?v=nav1"></script>
-  <script src="front-switch.js?v=mobile1"></script>
-
-  <script>
-  fetch("cards/index.json", {cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{
-    if(!d) return;
-    var grid=document.getElementById("card-grid");
-    d.cards.forEach(c=>{
-      var fig=document.createElement("figure"); fig.className="share-card";
-      var img=document.createElement("img"); img.src=c.file; img.alt=c.headline; img.loading="lazy";
-      var cap=document.createElement("figcaption");
-      var a=document.createElement("a"); a.href=c.url; a.rel="noopener noreferrer"; a.target="_blank";
-      a.textContent=c.source+" \u00b7 "+c.date+" \u00b7 published · Matthew edits later";
-      cap.appendChild(a); fig.appendChild(img); fig.appendChild(cap); grid.appendChild(fig);
-    });
-    if(d.editorial_queue){
-      var p=document.getElementById("editorial-link");
-      var a=document.createElement("a");
-      a.href="https://github.com/kairos-coder/maine-first/blob/main/"+d.editorial_queue;
-      a.textContent="Today's editorial queue ("+d.date+") \u2014 scaffolds, finished by hand";
-      p.appendChild(a);
-    }
-  }).catch(()=>{});
-  </script>
+  <script src="nav.js?v=nav2" defer></script>
+  <script src="app.js?v=front1" defer></script>
+  <script src="front-switch.js?v=mobile1" defer></script>
+  <script src="cards.js?v=refactor1" defer></script>
 </body>
 </html>
