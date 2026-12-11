@@ -5,9 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maine First</title>
   <meta name="description" content="Maine news, picked by hand and by rule. Every headline links to the original source.">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=ticker1">
 </head>
 <body>
+  <div class="ticker" id="ticker" aria-label="Latest Maine headlines">
+    <span class="ticker-label">MAINE&nbsp;WIRE</span>
+    <div class="ticker-viewport"><div class="ticker-track" id="ticker-track"></div></div>
+  </div>
   <header class="masthead">
     <h1 class="wordmark">MAINE FIRST</h1>
     <p class="tagline">Maine news, picked by hand and by rule. Every headline links to the original source.</p>
@@ -29,6 +33,6 @@
     <p>For straight coverage of state and local government, see <a href="https://maine-politics.github.io/home/">Maine Politics</a>.</p>
   </footer>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=ticker1"></script>
 </body>
 </html>

@@ -4,6 +4,7 @@
   var REFRESH_MS = 10 * 60 * 1000;
   var stamp = document.getElementById("stamp");
   var splashEl = document.getElementById("splash");
+  var tickerTrack = document.getElementById("ticker-track");
   var cols = [1, 2, 3].map(function (n) { return document.getElementById("col-" + n); });
 
   function safeUrl(u) {
@@ -44,7 +45,46 @@
     return a;
   }
 
+
+  function renderTicker(data) {
+    if (!tickerTrack) return;
+    tickerTrack.textContent = "";
+    var items = [];
+    if (data.splash) items.push(data.splash);
+    items = items.concat(data.items || []);
+    items = items.filter(function (item) { return item && item.title && safeUrl(item.url); }).slice(0, 30);
+    if (!items.length) { document.getElementById("ticker").style.display = "none"; return; }
+    document.getElementById("ticker").style.display = "";
+    // Two copies for a seamless -50% loop; second copy hidden from AT/tab order.
+    for (var copy = 0; copy < 2; copy++) {
+      items.forEach(function (item) {
+        var a = anchor(item);
+        a.className = "ticker-item";
+        a.textContent = "";
+        var title = document.createElement("span");
+        title.textContent = item.title;
+        a.appendChild(title);
+        if (item.source) {
+          var src = document.createElement("span");
+          src.className = "ticker-src";
+          src.textContent = item.source;
+          a.appendChild(src);
+        }
+        if (copy === 1) { a.setAttribute("aria-hidden", "true"); a.tabIndex = -1; }
+        tickerTrack.appendChild(a);
+        var sep = document.createElement("span");
+        sep.className = "ticker-sep";
+        sep.textContent = "\u25cf";
+        sep.setAttribute("aria-hidden", "true");
+        tickerTrack.appendChild(sep);
+      });
+    }
+    var chars = items.reduce(function (n, item) { return n + item.title.length + 24; }, 0);
+    tickerTrack.style.setProperty("--ticker-duration", Math.max(45, Math.round(chars / 7)) + "s");
+  }
+
   function render(data) {
+    renderTicker(data);
     splashEl.textContent = "";
     cols.forEach(function (c) { c.textContent = ""; });
 
