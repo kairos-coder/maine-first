@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Maine First</title>
   <meta name="description" content="Maine news, picked by hand and by rule. Every headline links to the original source.">
-  <link rel="stylesheet" href="style.css?v=front1">
+  <link rel="stylesheet" href="style.css?v=mobile1">
   <link rel="stylesheet" href="hero.css?v=bg1">
   <link rel="stylesheet" href="nav.css?v=nav1">
 </head>
@@ -33,12 +33,16 @@
     </div>
   </nav>
   <main>
-   <div class="front">
+   <div class="front-switch" role="group" aria-label="Front page view">
+     <button type="button" data-front-view="opinion" aria-pressed="true">Opinion</button>
+     <button type="button" data-front-view="wire" aria-pressed="false">The Wire</button>
+   </div>
+   <div class="front" data-view="opinion">
     <section class="graphics opinion-col" id="graphics" aria-label="Maine First editorials">
       <p class="ed-kicker">Our editorials &middot; Maine First</p>
       <h2>Editorials</h2>
       <div class="editorial-list">
-        <article class="ed-card ed-featured"><span class="tag tag-opinion">OPINION &middot; FEATURED</span><h3><a href="editorials/augusta-grew-the-budget.html">Augusta Grew the Budget. Augusta Can Shrink It.</a></h3><p class="ed-lede">Today is deadline day in Augusta. Seventeen state agencies have to hand the Mills administration plans to cut <strong>25.9 million</strong> over the next two-year budget. Not trim around the edges. Nearly a billion dollars.</p><p>It wasn&rsquo;t because Maine people stopped paying. The state&rsquo;s own revenue forecasters just raised their estimate by <strong>88.3 million</strong> for 2028 and 2029. The money coming in went <em>up</em>. And Augusta still can&rsquo;t make the math work.</p><p class="ed-punch">That&rsquo;s not a revenue problem. That&rsquo;s a spending problem.</p><p><a class="ed-continue" href="editorials/augusta-grew-the-budget.html">Read the full editorial &rarr;</a></p><p class="ed-by">Maine First Editorial Board</p></article>
+        <article class="ed-card ed-featured"><span class="tag tag-opinion">OPINION &middot; FEATURED</span><h3><a href="editorials/augusta-grew-the-budget.html">Augusta Grew the Budget. Augusta Can Shrink It.</a></h3><p class="ed-lede">Today is deadline day in Augusta. Seventeen state agencies have to hand the Mills administration plans to cut <strong>$925.9 million</strong> over the next two-year budget. Not trim around the edges. Nearly a billion dollars.</p><p>It wasn&rsquo;t because Maine people stopped paying. The state&rsquo;s own revenue forecasters just raised their estimate by <strong>$388.3 million</strong> for 2028 and 2029. The money coming in went <em>up</em>. And Augusta still can&rsquo;t make the math work.</p><p class="ed-punch">That&rsquo;s not a revenue problem. That&rsquo;s a spending problem.</p><p><a class="ed-continue" href="editorials/augusta-grew-the-budget.html">Read the full editorial &rarr;</a></p><p class="ed-by">Maine First Editorial Board</p></article>
         <article class="ed-card"><span class="tag tag-opinion">OPINION</span><h3><a href="editorials/the-light-bill-is-a-tax-bill.html">The Light Bill Is a Tax Bill</a></h3><p>CMP bills carry Augusta mandates in every line. Maine families pay the levy.</p><p class="ed-by">Maine First Editorial Board</p></article>
         <article class="ed-card"><span class="tag tag-opinion">OPINION</span><h3><a href="editorials/towns-are-not-branch-offices.html">Towns Are Not Branch Offices</a></h3><p>Home rule means towns govern themselves. Augusta keeps sending the bill.</p><p class="ed-by">Maine First Editorial Board</p></article>
       </div>
@@ -68,6 +72,7 @@
   <script src="app.js?v=front1"></script>
   <script src="hero.js?v=bg1"></script>
   <script src="nav.js?v=nav1"></script>
+  <script src="front-switch.js?v=mobile1"></script>
 
   <script>
   fetch("cards/index.json", {cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{

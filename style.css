@@ -203,3 +203,16 @@ a:focus-visible { outline: 3px solid var(--alert); outline-offset: 2px; }
 .ed-featured .ed-punch{font:900 clamp(1.3rem,2.6vw,1.8rem)/1.25 var(--serif);color:#ff4d4d}
 .ed-continue{color:#f5eee5;font-weight:900;text-transform:uppercase;letter-spacing:.06em}
 .ed-continue:hover{color:#ff4d4d}
+
+/* Mobile switcher: Opinion | The Wire (desktop keeps both columns) */
+.front-switch{display:none}
+@media(max-width:52rem){
+  .front{grid-template-columns:1fr}
+  .front[data-view="opinion"] .wire-col{display:none}
+  .front[data-view="wire"] .opinion-col{display:none}
+  .front-switch{display:grid;grid-template-columns:1fr 1fr;position:sticky;top:0;z-index:60;background:#101010;border-bottom:4px solid #cb1414}
+  .front-switch button{appearance:none;border:0;border-radius:0;min-height:52px;padding:.8rem .5rem;background:#101010;color:#a3a3a3;font:900 .95rem/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+  .front-switch button+button{border-left:1px solid #333}
+  .front-switch button[aria-pressed="true"]{background:#cb1414;color:#fff}
+  .front-switch button:focus-visible{outline:3px solid #f5eee5;outline-offset:-3px}
+}

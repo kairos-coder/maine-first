@@ -16,3 +16,6 @@ table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #ccc;pad
 
 .comp-chart{min-height:200px;border:2px solid #101010;background:#fcfbf9;margin:.6rem 0;padding:.4rem}
 .committee-detail{border-bottom:1px solid #ddd;padding:.45rem 0}.committee-detail summary{cursor:pointer;font-weight:700}.committee-detail ul{list-style:none;padding-left:.4rem}.committee-detail li{padding:.2rem 0}
+
+.comp-chart{box-sizing:border-box;max-width:100%;overflow:hidden}
+@media(max-width:640px){.war{padding:.6rem}.committees{columns:1}}
