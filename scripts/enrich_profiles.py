@@ -87,6 +87,7 @@ def first_key(f):
     return NICK.get(f, f)
 def name_parts(name):
     p = [x for x in re.sub(r"[^a-z ]", " ", (name or "").lower()).split() if len(x) > 1]
+    while p and p[-1] in ("jr", "sr", "ii", "iii", "iv", "v"): p.pop()
     return (first_key(p[0]), p[-1]) if len(p) >= 2 else (first_key(p[0]), "") if p else ("", "")
 
 roster = json.loads((ROOT / "data/roster.json").read_text())
@@ -97,6 +98,12 @@ by_key = {}
 for m in members:
     by_key.setdefault((m["chamber"],) + name_parts(m["name"]), []).append(m)
     by_key.setdefault(("any",) + name_parts(m["name"]), []).append(m)
+    # quoted nickname + middle names as first-name alternates (e.g. Harold "Trey" Stewart)
+    last = name_parts(m["name"])[1]
+    alts = re.findall(r'"([^"]+)"', m["name"]) + re.sub(r"[^a-z ]", " ", m["name"].lower()).split()[1:-1]
+    for alt in alts:
+        if len(alt) > 1:
+            by_key.setdefault((m["chamber"], first_key(alt), last), []).append(m)
 
 def match_member(chamber, first, last, frm=""):
     """Match a 132nd name to a 133rd roster member; chamber 'house'/'senate'/None."""
@@ -105,10 +112,12 @@ def match_member(chamber, first, last, frm=""):
     cands = []
     for ch in ([chamber] if chamber else ["house", "senate"]):
         cands += by_key.get((ch, fk, last.split()[-1] if last else ""), [])
+    if not cands and chamber:  # chamber movers: Rep in 132nd, Senator in 133rd (or reverse)
+        other = "senate" if chamber == "house" else "house"
+        cands = by_key.get((other, fk, last.split()[-1] if last else ""), [])
     if not cands:  # last name + residence/county fallback, unique only
         frm_clean = re.sub(r"^of\s+", "", (frm or "").lower()).strip()
-        pool = [m for m in members if name_parts(m["name"])[1] == (last.split()[-1] if last else "")
-                and (not chamber or m["chamber"] == chamber)]
+        pool = [m for m in members if name_parts(m["name"])[1] == (last.split()[-1] if last else "")]
         if frm_clean:
             hit = [m for m in pool if frm_clean in ((m.get("town") or "") + " " + (m.get("county") or "")).lower()]
             if len(hit) == 1: return hit[0]
