@@ -21,10 +21,10 @@
 
   <main>
     <section class="graphics" id="graphics">
-      <p class="ed-kicker">Drafted editorials &middot; awaiting tap</p>
+      <p class="ed-kicker">Drafted editorials &middot; published · Matthew edits later</p>
       <h2>Editorials First</h2>
       <p class="graphics-note">Our drafted editorials lead. Share cards and scaffolds from today's queue, finished by hand &mdash; nothing posts itself, every one waits for Matthew's tap. Headlines are the wire below, not the product.</p>
-      <div class="card-grid" id="card-grid"></div>
+      <div class="editorial-list"><p><a href="editorials/augusta-grew-the-budget.html">Augusta Grew the Budget. Augusta Can Shrink It.</a></p><p><a href="editorials/the-light-bill-is-a-tax-bill.html"></a></p><p><a href="editorials/towns-are-not-branch-offices.html">Towns Are Not Branch Offices</a></p></div><div class="card-grid" id="card-grid"></div>
       <p class="graphics-note" id="editorial-link"></p>
     </section>
     <h2 class="wire-head">The Wire &mdash; headlines</h2>
@@ -55,7 +55,7 @@
       var img=document.createElement("img"); img.src=c.file; img.alt=c.headline; img.loading="lazy";
       var cap=document.createElement("figcaption");
       var a=document.createElement("a"); a.href=c.url; a.rel="noopener noreferrer"; a.target="_blank";
-      a.textContent=c.source+" \u00b7 "+c.date+" \u00b7 awaiting tap";
+      a.textContent=c.source+" \u00b7 "+c.date+" \u00b7 published · Matthew edits later";
       cap.appendChild(a); fig.appendChild(img); fig.appendChild(cap); grid.appendChild(fig);
     });
     if(d.editorial_queue){
