@@ -70,8 +70,10 @@ for m in members:
     dist = m.get("district") or "—"; town = html.escape(m.get("town") or m.get("county") or "")
     photo = ("../" + m["photo"]) if m.get("photo") else ""
     map_url = m.get("map_url") or m.get("maps_index_url") or "https://legislature.maine.gov/"
-    map_block = (f'<a href="{html.escape(map_url)}"><img src="{html.escape(map_url)}" alt="Senate District {dist} map" style="max-width:100%"></a>'
-                 if m.get("map_url") else f'<p>House district map: <a href="{html.escape(map_url)}">official SOS district maps →</a></p>')
+    local_map = f"../assets/maps/house-district-{dist}.svg" if m["chamber"] == "house" and isinstance(dist, int) else None
+    map_block = (f'<a href="{local_map}"><img src="{local_map}" alt="House District {dist} map" style="max-width:100%"></a>'
+                 if local_map else f'<a href="{html.escape(map_url)}"><img src="{html.escape(map_url)}" alt="Senate District {dist} map" style="max-width:100%"></a>'
+                 if m.get("map_url") and m["chamber"] == "senate" else f'<p>District map: <a href="{html.escape(map_url)}">official source →</a></p>')
     my_comms = comm_of.get(m["page"], [])
     by_dist = {(x["chamber"], x.get("district")): x for x in members if isinstance(x.get("district"), int)}
     def dist_link(d, arrow):
