@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-11T15:26:10+00:00",
+  "signals": {
+    "date": "2026-12-11",
+    "headlines_scanned": 37,
+    "town_hits": [
+      [
+        "Portland",
+        3
+      ],
+      [
+        "Rockland",
+        1
+      ],
+      [
+        "Bangor",
+        1
+      ],
+      [
+        "Lewiston",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "budget",
+        1
+      ],
+      [
+        "bridge",
+        1
+      ],
+      [
+        "CMP",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Deadline Day: Mills Administration Orders Maine Agencies to Identify $925.9 Million in Budget Cuts as Financial Challenges Mount",
+      "url": "https://www.themainewire.com/2026/12/deadline-day-mills-administration-orders-maine-agencies-to-identify-925-9-million-in-budget-cuts-as-financial-challenges-mount/",
+      "source": "The Maine Wire",
+      "published": "2026-12-11T13:51:07+00:00",
+      "towns": [],
+      "topics": [
+        "budget",
+        "mill"
+      ],
+      "draft_post": "Deadline Day: Mills Administration Orders Maine Agencies to Identify $925.9 Million in Budget Cuts as Financial Challenges Mount\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/deadline-day-mills-administration-orders-maine-agencies-to-identify-925-9-million-in-budget-cuts-as-financial-challenges-mount/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "SCOTUS Hears Oral Arguments in Challenge to Trump Administration’s Third-Country Deportation Policy",
+      "url": "https://www.themainewire.com/2026/12/scotus-hears-oral-arguments-in-challenge-to-trump-administrations-third-country-deportation-policy/",
+      "source": "The Maine Wire",
+      "published": "2026-12-11T14:47:54+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "SCOTUS Hears Oral Arguments in Challenge to Trump Administration’s Third-Country Deportation Policy\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/scotus-hears-oral-arguments-in-challenge-to-trump-administrations-third-country-deportation-policy/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Press Association Cancels 2027 Annual Drunk, Assessing Future Under New Executive Director",
+      "url": "https://www.themainewire.com/2026/12/maine-press-association-cancels-2027-annual-drunk-assessing-future-under-new-executive-director/",
+      "source": "The Maine Wire",
+      "published": "2026-12-11T13:56:55+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine Press Association Cancels 2027 Annual Drunk, Assessing Future Under New Executive Director\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/maine-press-association-cancels-2027-annual-drunk-assessing-future-under-new-executive-director/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Investment firm doesn’t want to pay Maine $28M in taxes",
+      "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-11T14:27:36+00:00",
+      "towns": [],
+      "topics": [
+        "tax"
+      ],
+      "draft_post": "Investment firm doesn’t want to pay Maine $28M in taxes\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "When you look closely at the quilt in MDI Hospital’s lobby, there’s a story behind every star",
+      "url": "https://www.bangordailynews.com/2026/12/11/hancock/hancock-health/bar-harbor-maine-mdi-hospital-holiday-stars-project-quilt/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-11T15:08:24+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "When you look closely at the quilt in MDI Hospital’s lobby, there’s a story behind every star\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/11/hancock/hancock-health/bar-harbor-maine-mdi-hospital-holiday-stars-project-quilt/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Police close Route 3 in Searsmont",
+      "url": "https://www.bangordailynews.com/2026/12/11/midcoast/midcoast-police-courts/searsmont-maine-route-3-closed-standoff/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-11T14:23:18+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Police close Route 3 in Searsmont\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/11/midcoast/midcoast-police-courts/searsmont-maine-route-3-closed-standoff/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Grant to expand environmental monitoring of Rockland Harbor",
+      "url": "https://www.bangordailynews.com/2026/12/11/midcoast/midcoast-environment/rockland-maine-harbor-environmental-monitoring-grant/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-11T14:11:30+00:00",
+      "towns": [
+        "Rockland"
+      ],
+      "topics": [],
+      "draft_post": "Grant to expand environmental monitoring of Rockland Harbor\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/11/midcoast/midcoast-environment/rockland-maine-harbor-environmental-monitoring-grant/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Carnival agrees to $10M settlement for polluting coastal waters, including in Maine",
+      "url": "https://www.bangordailynews.com/2026/12/11/state/state-police-courts/maine-carnival-settlement-clean-water-act-violations/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-11T13:52:50+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Carnival agrees to $10M settlement for polluting coastal waters, including in Maine\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/11/state/state-police-courts/maine-carnival-settlement-clean-water-act-violations/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "It would take $235M to keep more than 200-year-old Maine boarding school open",
+      "url": "https://www.bangordailynews.com/2026/12/11/central-maine/central-maine-education/readfield-maine-kents-hill-school-financial-struggles/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-11T13:43:56+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "It would take $235M to keep more than 200-year-old Maine boarding school open\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/11/central-maine/central-maine-education/readfield-maine-kents-hill-school-financial-struggles/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline",
+      "url": "https://www.bangordailynews.com/2026/12/11/nation/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-11T13:41:46+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "The Latest: Senate expects to pass bill to avoid shutdown before midnight deadline\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/11/nation/the-latest-senate-expects-to-pass-bill-to-avoid-shutdown-before-midnight-deadline/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "2 earthquakes shake the ground near Millinocket",
+      "url": "https://www.bangordailynews.com/2026/12/11/penobscot/penobscot-environment/millinocket-maine-earthquakes-december-6-7-2026/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-11T13:12:05+00:00",
+      "towns": [],
+      "topics": [
+        "mill"
+      ],
+      "draft_post": "2 earthquakes shake the ground near Millinocket\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/11/penobscot/penobscot-environment/millinocket-maine-earthquakes-december-6-7-2026/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Morning Update: What you need to know in Maine today",
+      "url": "https://www.bangordailynews.com/2026/12/11/morning-update/maine-news-morning-update-december-11-2026/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-11T12:37:06+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Morning Update: What you need to know in Maine today\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/11/morning-update/maine-news-morning-update-december-11-2026/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}

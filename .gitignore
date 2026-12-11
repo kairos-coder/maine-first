@@ -1,0 +1,9 @@
+.env
+.env.*
+*.key
+*.pem
+profiles/
+profile/
+__pycache__/
+*.pyc
+.DS_Store
