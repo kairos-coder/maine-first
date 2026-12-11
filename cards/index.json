@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-11",
+  "status": "awaiting_tap",
+  "cards": [
+    {
+      "file": "cards/2026-12-11/01-deadline-day-mills-administration-orders-maine-a.png",
+      "headline": "Deadline Day: Mills Administration Orders Maine Agencies to Identify $925.9 Million in Budget Cuts as Financial Challenges Mount",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/deadline-day-mills-administration-orders-maine-agencies-to-identify-925-9-million-in-budget-cuts-as-financial-challenges-mount/",
+      "towns": [],
+      "topics": [
+        "budget",
+        "mill"
+      ],
+      "date": "2026-12-11",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-11/02-scotus-hears-oral-arguments-in-challenge-to-trum.png",
+      "headline": "SCOTUS Hears Oral Arguments in Challenge to Trump Administration\u2019s Third-Country Deportation Policy",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/scotus-hears-oral-arguments-in-challenge-to-trump-administrations-third-country-deportation-policy/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-11",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-11/03-maine-press-association-cancels-2027-annual-drun.png",
+      "headline": "Maine Press Association Cancels 2027 Annual Drunk, Assessing Future Under New Executive Director",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/maine-press-association-cancels-2027-annual-drunk-assessing-future-under-new-executive-director/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-11",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-11/04-investment-firm-doesn-t-want-to-pay-maine-28m-in.png",
+      "headline": "Investment firm doesn\u2019t want to pay Maine $28M in taxes",
+      "source": "The Maine Monitor",
+      "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
+      "towns": [],
+      "topics": [
+        "tax"
+      ],
+      "date": "2026-12-11",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-11/05-when-you-look-closely-at-the-quilt-in-mdi-hospit.png",
+      "headline": "When you look closely at the quilt in MDI Hospital\u2019s lobby, there\u2019s a story behind every star",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/11/hancock/hancock-health/bar-harbor-maine-mdi-hospital-holiday-stars-project-quilt/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-11",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-11/06-police-close-route-3-in-searsmont.png",
+      "headline": "Police close Route 3 in Searsmont",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/11/midcoast/midcoast-police-courts/searsmont-maine-route-3-closed-standoff/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-11",
+      "status": "awaiting_tap"
+    }
+  ],
+  "editorial_queue": "editorials/queue-2026-12-11.md"
+}
