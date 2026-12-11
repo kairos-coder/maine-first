@@ -14,8 +14,8 @@
     var s=chart.series[0]; if(!s||!s.data.length)return;
     s.data.forEach(function(p){if(p.graphic)p.graphic.attr({opacity:0});});
     var rows=opts.rows, n=s.data.length;
-    var cx=chart.chartWidth/2, cy=chart.plotTop+chart.plotHeight*0.99;
-    var outer=Math.min(chart.plotWidth/2,chart.plotHeight)*opts.scale;
+    var cx=chart.chartWidth/2, cy=chart.plotTop+chart.plotHeight;
+    var outer=Math.min(chart.plotWidth/2-16,chart.plotHeight-8)*opts.scale;
     var inner=outer*0.42;
     var radii=[],weights=[],wsum=0;
     for(var i=0;i<rows;i++){var rr=rows===1?outer:inner+(outer-inner)*i/(rows-1);radii.push(rr);weights.push(rr);wsum+=rr;}
@@ -33,7 +33,7 @@
     slots.sort(function(a,b){return b.ang-a.ang||a.row-b.row;});
     var rowGap=rows>1?(outer-inner)/(rows-1):outer*0.3;
     var arcGap=Math.PI*inner/Math.max(perRow[0],1);
-    var r=Math.min(rowGap,arcGap)*0.52*opts.grow;
+    var r=Math.min(rowGap,arcGap)*0.52*opts.grow; cy-=r*0.95;
     var g=chart.renderer.g('seat-faces').attr({zIndex:6}).add();
     chart._faces=g;
     var tip=chart._tip;
@@ -41,7 +41,7 @@
       tip.style.cssText='position:absolute;pointer-events:none;background:#030712;color:#fff;border:2px solid #cb1414;padding:8px 10px;font:14px Archivo,sans-serif;display:none;z-index:9;max-width:240px';
       chart.container.style.position='relative';chart.container.appendChild(tip);}
     s.data.forEach(function(p,i){
-      var sl=slots[i]; if(!sl)return;
+      var sl=slots[i]; if(!sl)return; sl={x:sl.x,y:sl.y-r*0.95};
       var face=chart.renderer.g('seat-face').add(g);
       face.element.style.cursor='pointer';
       if(p.photo){
@@ -112,9 +112,9 @@
     fetch('data/roster.json').then(function(r){return r.json();}).then(function(d){
       // Senate: bigger faces. House: zoomed out a bit so 155 faces breathe.
       draw('comp-senate','Senate — 35 seats',d.senate,'senate',
-        {height:540,heightMobile:370,size:'178%',sizeMobile:'112%',ring:4,grow:1.25,padding:2,rows:4,scale:0.97});
+        {height:540,heightMobile:400,size:'178%',sizeMobile:'112%',ring:4,grow:1.25,padding:2,rows:4,scale:0.97});
       draw('comp-house','House — 151 seats + 4 Tribal',d.house,'house',
-        {height:660,heightMobile:400,size:'152%',sizeMobile:'92%',ring:2.5,grow:1.15,padding:1,rows:8,scale:0.88});
+        {height:660,heightMobile:500,size:'152%',sizeMobile:'92%',ring:2.5,grow:1.15,padding:1,rows:8,scale:0.88});
     }).catch(function(){/* fallback text in HTML stands */});
   }
   if(window.Highcharts&&Highcharts.seriesTypes&&Highcharts.seriesTypes.item){init();}
