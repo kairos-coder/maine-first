@@ -10,7 +10,7 @@
               ["wire", "The Wire", "index.html#wire", "wire"]]],
     ["Watch", [["warroom", "War Room", "warroom.html"],
                ["politicians", "Politicians", "politicians/index.html"],
-               ["local", "Local", "local.html"]]],
+               ["bills", "Bills", "bills/index.html"],["towns", "Towns", "towns/index.html"],["local", "Local", "local.html"]]],
     ["Follow", [["fb", "FB Page", "https://www.facebook.com/search/pages?q=Maine%20First"]]],
     ["Estate", [["gaia", "Gaia", "https://kairos-coder.github.io/gaia/"],
                 ["divination", "Divination", "https://kairos-coder.github.io/divination/"],
