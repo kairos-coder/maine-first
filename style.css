@@ -166,3 +166,6 @@ a:focus-visible { outline: 3px solid var(--alert); outline-offset: 2px; }
 #editorial-link{font-weight:700;font-size:1rem}
 .wire-head{max-width:74rem;margin:1.5rem auto 0;padding:1rem 1rem 0;border-top:1px solid var(--rule);font:700 .85rem/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);text-align:center}
 .splash a{font-size:clamp(1.3rem,3.6vw,2.2rem)}
+
+.doors{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;background:#101010;color:#f5eee5;padding:.7rem 1rem;font-family:"Roboto Mono",monospace;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;border-bottom:4px solid #cb1414}
+.doors a{color:#f5eee5;text-decoration:none}.doors a:hover{color:#cb1414}.doors-estate{margin-left:auto;color:#a3a3a3}
