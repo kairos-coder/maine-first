@@ -70,20 +70,28 @@ for m in members:
     dist = m.get("district") or "—"; town = html.escape(m.get("town") or m.get("county") or "")
     photo = ("../" + m["photo"]) if m.get("photo") else ""
     map_url = m.get("map_url") or m.get("maps_index_url") or "https://legislature.maine.gov/"
-    map_block = (f'<img src="{html.escape(map_url)}" alt="Senate District {dist} map" style="max-width:100%">'
+    map_block = (f'<a href="{html.escape(map_url)}"><img src="{html.escape(map_url)}" alt="Senate District {dist} map" style="max-width:100%"></a>'
                  if m.get("map_url") else f'<p>House district map: <a href="{html.escape(map_url)}">official SOS district maps →</a></p>')
     my_comms = comm_of.get(m["page"], [])
-    comm_html = ("<ul>" + "".join(f'<li><a href="../warroom.html#committees">{html.escape(c)}</a>{(" — " + r) if r else ""} <span class="note">({leg_label})</span></li>' for c, r in my_comms) + "</ul>"
+    by_dist = {(x["chamber"], x.get("district")): x for x in members if isinstance(x.get("district"), int)}
+    def dist_link(d, arrow):
+        o = by_dist.get((m["chamber"], d))
+        return f'<a href="{o["page"].split("/",1)[1]}">{arrow} District {d}: {html.escape(o["name"])}</a>' if o else ""
+    dist_nav = " · ".join(x for x in [dist_link(dist-1, "←"), dist_link(dist+1, "→")] if x) if isinstance(dist, int) else ""
+    towns = html.escape(m.get("district_towns") or "")
+    district_info = (f'<p class="note">{towns}</p>' if towns else
+                     f'<p class="note">Residence: {town}. District towns/map at the official source below.</p>' if town else "")
+    comm_html = ("<ul>" + "".join(f'<li><a href="../warroom.html#committee-{slug(c)}">{html.escape(c)}</a>{(" — " + r) if r else ""} <span class="note">({leg_label})</span></li>' for c, r in my_comms) + "</ul>"
                  if my_comms else f'<p class="note">No {leg_label} joint committee seat on record. 133rd assignments pending.</p>')
     (ROOT / m["page"]).write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{name} — Maine First War Room</title><link rel="stylesheet" href="../style.css?v=ed1"><link rel="stylesheet" href="../warroom.css?v=war2"><link rel="stylesheet" href="../nav.css?v=nav1"></head><body>
-<nav class="doors"><a href="../index.html">Maine First</a><a href="../warroom.html">Legislature War Room</a><a href="index.html">All Politicians</a></nav>
-<header class="war-head" style="border-top:8px solid {party_color(party)}"><p class="ed-kicker">{ch} · District {dist} · {party}</p><h1>{name.upper()}</h1><p>{town}</p></header>
+<nav class="doors"><a href="../index.html">Maine First</a><a href="../warroom.html">Legislature War Room</a><a href="../warroom.html#committees">Committees</a><a href="#district">District {dist}</a><a href="index.html">All Politicians</a></nav>
+<header class="war-head" style="border-top:8px solid {party_color(party)}"><p class="ed-kicker">{ch} · <a href="#district">District {dist}</a> · {party}</p><h1>{name.upper()}</h1><p>{town}</p></header>
 <main class="war"><section class="chambers">
 <article class="chamber"><h2>Profile</h2>{f'<img src="{html.escape(photo)}" alt="{name}" style="max-width:100%">' if photo else ''}
-<p>{ch} District {dist} · {party} · {town}</p><p><a href="{html.escape(m.get('profile_url') or 'https://legislature.maine.gov/')}">Official profile at legislature.maine.gov →</a></p></article>
-<article class="chamber"><h2>District Map</h2>{map_block}<p><a href="{html.escape(map_url)}">District {dist} map — official source →</a></p></article>
-</section><section><h2>Committees</h2>{comm_html}</section>
+<p>{ch} <a href="#district">District {dist}</a> · {party} · {town}</p><p><a href="{html.escape(m.get('profile_url') or 'https://legislature.maine.gov/')}">Official profile at legislature.maine.gov →</a></p></article>
+<article class="chamber" id="district"><h2>{ch} District {dist}</h2>{map_block}{district_info}<p><a href="{html.escape(map_url)}">District {dist} map — official source →</a></p>{f'<p class="note">{dist_nav}</p>' if dist_nav else ''}<p class="note"><a href="../warroom.html#committees">Committees in the War Room →</a> · <a href="index.html">All politicians →</a></p></article>
+</section><section id="committees"><h2>Committees</h2>{comm_html}</section>
 <section><h2>Record</h2><p>Bills and votes wire in from primary sources. Red = Republican · Blue = Democrat.</p></section></main>
 <footer class="foot"><p>Maine First, Augusta last.</p></footer></body></html>""")
 links = "\n".join(f'<li><span style="color:{party_color(m.get("party"))}">■</span> <a href="{m["page"].split("/",1)[1]}">{html.escape(m["name"])}</a> — {m["chamber"].title()} District {m.get("district") or "—"} {m.get("party") or ""} {html.escape(m.get("town") or m.get("county") or "")}</li>'
@@ -92,7 +100,7 @@ links = "\n".join(f'<li><span style="color:{party_color(m.get("party"))}">■</s
 print(f"politician pages={len(members)}")
 
 # --- comp charts: jsDelivr CDN (code.highcharts.com 403s), dark text on paper ---
-(ROOT / "comp-charts.js").write_text("""// Maine First chamber composition — Highcharts via jsDelivr (code.highcharts.com returns 403).
+if not (ROOT / "comp-charts.js").exists(): (ROOT / "comp-charts.js").write_text("""// Maine First chamber composition — Highcharts via jsDelivr (code.highcharts.com returns 403).
 // Certified Nov 2026: Senate 11R/24D, House 61R/87D/3I. Red=good(R), Blue=bad(D).
 (function(){
   var data={senate:[{name:'Republican',y:11,color:'#cb1414'},{name:'Democrat',y:24,color:'#2456a6'}],
@@ -124,8 +132,9 @@ if comp:
     block = comp.group(0)
     block = block.replace('<div id="comp-senate">', '<div id="comp-senate" class="comp-chart">')
     block = block.replace('<div id="comp-house">', '<div id="comp-house" class="comp-chart">')
-    w = w.replace(comp.group(0), "")
-    w = w.replace('<section><h2>Joint Standing Committees', block + '\n<section id="committees"><h2>Joint Standing Committees', 1)
+    if '<section id="committees">' in w:
+        w = w.replace(comp.group(0), "")
+        w = w.replace('<section id="committees">', block + '\n<section id="committees">', 1)
 # committees detailed
 def member_li(m):
     label = html.escape(m["name"])
@@ -137,13 +146,18 @@ def member_li(m):
 detail = (f'<p class="note"><strong>133rd assignments not yet made</strong> (official Senate notice). '
           f'Member lists below are the {leg_label} House side (10 per committee; 3 Senate seats per committee unassigned for 133rd). '
           f'Names link to Maine First politician pages where the member still serves in the 133rd; others link to their official profile.</p>'
-          + "".join(f'<details class="committee-detail"><summary>{html.escape(c["name"])} — {len(c["members"])} House members ({leg_label})</summary><ul>'
+          + "".join(f'<details class="committee-detail" id="committee-{slug(c["name"])}"><summary>{html.escape(c["name"])} — {len(c["members"])} House members ({leg_label})</summary><ul>'
                     + "".join(member_li(m) for m in c["members"]) + "</ul></details>" for c in comms))
-w = re.sub(r'(<section id="committees"><h2>Joint Standing Committees.*?</p>)<ul class="committees">.*?</ul>',
+w2 = re.sub(r'(<section id="committees"><h2>Joint Standing Committees.*?</p>)(?:<ul class="committees">.*?</ul>|<p class="note">.*?(?=</section>))',
            lambda m: m.group(1) + detail, w, flags=re.S)
+w = w2  # identical detail on rerun is fine
+if "committee-open" not in w:
+    w = w.replace("</body>", '<script id="committee-open">(function(){function o(){var e=location.hash&&document.querySelector(location.hash);if(e&&e.tagName==="DETAILS"){e.open=true;e.scrollIntoView();}}window.addEventListener("hashchange",o);o();})();</script></body>', 1)
 (ROOT / "warroom.html").write_text(w)
 css = (ROOT / "warroom.css").read_text()
+if ".committee-detail:target" not in css:
+    css += "\n.committee-detail:target{outline:3px solid #cb1414;outline-offset:2px;background:#fff8ec}\n"
 if ".comp-chart" not in css:
     css += "\n.comp-chart{min-height:200px;border:2px solid #101010;background:#fcfbf9;margin:.6rem 0;padding:.4rem}\n.committee-detail{border-bottom:1px solid #ddd;padding:.45rem 0}.committee-detail summary{cursor:pointer;font-weight:700}.committee-detail ul{list-style:none;padding-left:.4rem}.committee-detail li{padding:.2rem 0}\n"
-    (ROOT / "warroom.css").write_text(css)
+(ROOT / "warroom.css").write_text(css)
 print("warroom patched")
