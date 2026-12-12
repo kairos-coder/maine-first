@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-11T20:56:16+00:00",
-  "status": "Wire updated 2026-12-11T20:56:16+00:00 · 35 events from 36 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 35,
-  "total_items": 36,
+  "built": "2026-12-12T07:49:38+00:00",
+  "status": "Wire updated 2026-12-12T07:49:38+00:00 · 31 events from 32 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 31,
+  "total_items": 32,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -16,20 +16,13 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "59342bda0451",
-      "title": "Ludlow Select Board to meet after controversial recall vote held outside locked town hall",
+      "dedupe_key": "016677739d38",
+      "title": "Ludlow officials tight-lipped as residents seek recall of entire select board",
       "source": "Maine Public",
       "section": "Towns",
-      "published": "2026-12-08T23:17:03+00:00",
-      "url": "https://www.mainepublic.org/maine/2026-12-08/ludlow-select-board-to-meet-after-controversial-recall-vote-held-outside-locked-town-hall",
-      "also_covered_by": [
-        {
-          "source": "Maine Public",
-          "title": "Ludlow officials tight-lipped as residents seek recall of entire select board",
-          "url": "https://www.mainepublic.org/maine/2026-12-10/ludlow-officials-tight-lipped-as-residents-seek-recall-of-entire-select-board",
-          "published": "2026-12-10T22:19:48+00:00"
-        }
-      ]
+      "published": "2026-12-10T22:19:48+00:00",
+      "url": "https://www.mainepublic.org/maine/2026-12-10/ludlow-officials-tight-lipped-as-residents-seek-recall-of-entire-select-board",
+      "also_covered_by": []
     },
     {
       "dedupe_key": "e6bc554d4fbb",
@@ -38,33 +31,67 @@
       "section": "Maine",
       "published": "2026-12-11T17:52:08+00:00",
       "url": "https://www.mainepublic.org/maine/2026-12-11/windham-officials-investigate-nearly-2m-in-financial-errors-dating-back-years",
-      "also_covered_by": []
+      "also_covered_by": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Windham investigates nearly $2 million in financial errors made over 8 years",
+          "url": "https://www.pressherald.com/2026/12/11/windham-investigates-financial-errors-overpayments/",
+          "published": "2026-12-11T21:40:23+00:00"
+        }
+      ]
     },
     {
-      "dedupe_key": "e8fc75804e3e",
-      "title": "How Belfast went nuts for Perry’s Nut House",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-11T20:46:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/midcoast/midcoast-culture/perrys-nut-house-belfast/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f46ed9304aae",
-      "title": "Ex-student charged with posting fake photo of gunman during swatting call at Quinnipiac University",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-11T19:56:23+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/nation/ex-student-charged-with-posting-fake-photo-of-gunman-during-swatting-call-at-quinnipiac-university/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6df61638bf45",
-      "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+      "dedupe_key": "cb285ce18159",
+      "title": "A Maine lobsterman has a different take on Nicky Hilton’s lobster salad controversy",
       "source": "Bangor Daily News",
       "section": "Land & Sea",
-      "published": "2026-12-11T19:19:48+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/nation/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+      "published": "2026-12-12T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/12/midcoast/midcoast-culture/maine-lobsterman-nicky-hilton-lobster-salad-controversy-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4f84a810e6b4",
+      "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+      "source": "Bangor Daily News",
+      "section": "Health",
+      "published": "2026-12-12T06:57:37+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/12/nation/prosecutors-liken-killing-of-unitedhealthcare-ceo-brian-thompson-to-an-act-of-terrorism/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "43247f6e9142",
+      "title": "Don McLean remembered in Maine for both his music and domestic violence arrest",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-12T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/12/midcoast/midcoast-culture/don-mclean-remembered-in-maine-music-domestic-violence-arrest-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "27ae5f0e539f",
+      "title": "Aroostook County businesses see highs and lows of new federal hemp law",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-12T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/12/aroostook/aroostook-business/aroostook-county-businesses-federal-hemp-law/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fccb82acafbf",
+      "title": "Protecting Maine’s oldest forests takes all of us",
+      "source": "Bangor Daily News",
+      "section": "Land & Sea",
+      "published": "2026-12-12T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/12/opinion/opinion-contributor/protecting-maines-oldest-forests-takes-all-of-us-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0a30594298fc",
+      "title": "More than 100 immigration cases that ended in October resulted in removal orders for Maine residents",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-11T22:37:34+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/more-than-100-immigration-cases-closed-in-october-resulted-in-removals-of-maine-residents/",
       "also_covered_by": []
     },
     {
@@ -86,48 +113,57 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "bf985601f483",
-      "title": "Old Town High School quarter 1 honor roll",
-      "source": "Bangor Daily News",
-      "section": "Towns",
-      "published": "2026-12-11T19:06:33+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/bdn-maine/old-town-high-school-quarter-1-honor-roll-5/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "621aef0a5a9b",
-      "title": "Maine Supreme Court blocks automatic release of defendants left waiting for an attorney",
-      "source": "Maine Public",
-      "section": "Courts & Crime",
-      "published": "2026-12-08T23:24:57+00:00",
-      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-08/maine-supreme-court-blocks-automatic-release-of-defendants-left-waiting-for-an-attorney",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6963a0afd2af",
-      "title": "Pregnant teen asks Maine Supreme Judicial Court to release her from juvenile detention facility",
-      "source": "Maine Public",
-      "section": "Courts & Crime",
-      "published": "2026-12-08T22:16:55+00:00",
-      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-08/pregnant-teen-asks-maine-supreme-judicial-court-to-release-her-from-juvenile-detention-facility",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "54d4867fc066",
-      "title": "Hampden councilors to consider passing moratorium that hampers Casella's PFAS removal plans",
-      "source": "Maine Public",
-      "section": "Towns",
-      "published": "2026-12-08T21:43:23+00:00",
-      "url": "https://www.mainepublic.org/environment-and-outdoors/2026-12-08/hampden-councilors-pass-moratorium-that-hampers-casellas-pfas-treatment-plans",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1e8904c63995",
-      "title": "Fill the Theatre with Toys: Penquis, Penobscot Theatre Company and KeyBank team up to bring holiday gifts to local kids",
-      "source": "Bangor Daily News",
+      "dedupe_key": "f218a8b6a422",
+      "title": "Celtics beat Spurs to win NBA Cup",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-11T18:13:24+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/11/bdn-maine/fill-the-theatre-with-toys-penquis-penobscot-theatre-company-and-keybank-team-up-to-bring-holiday-gifts-to-local-kids/",
+      "published": "2026-12-12T04:24:39+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/celtics-beat-spurs-to-win-nba-cup/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "41ca95db10a7",
+      "title": "Mainers weigh in on the viral lobster salad debate",
+      "source": "Sun Journal",
+      "section": "Land & Sea",
+      "published": "2026-12-11T21:31:14+00:00",
+      "url": "https://www.sunjournal.com/2026/12/11/mainers-weigh-in-on-the-viral-lobster-salad-debate/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ec48898ea3a7",
+      "title": "High schools Friday: Monmouth boys basketball gets hard-fought win over Mt. Abram",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-12T03:22:44+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/high-schools-friday-monmouth-boys-basketball-gets-hard-fought-win-over-mt-abram/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4ba2b8b160c0",
+      "title": "Maine Mariners rally to ECHL win with 4 goals in third period",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-12T03:00:07+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/maine-mariners-rally-to-echl-win-with-4-goals-in-third-period/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b1222335063b",
+      "title": "Last-place UMass Lowell men’s hockey shuts out Maine, 2-0",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-12T02:35:52+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/last-place-umass-lowell-mens-hockey-shuts-out-maine-2-0/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "744040316a9c",
+      "title": "Maine falls to Greensboro in battle of top teams in G League",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-12T02:33:28+00:00",
+      "url": "https://www.centralmaine.com/2026/12/11/maine-falls-to-greensboro-in-battle-of-top-teams-in-g-league/",
       "also_covered_by": []
     },
     {
@@ -140,21 +176,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "af89462529ef",
-      "title": "Congress is expected to avoid a government shutdown. Where does Maine stand?",
+      "dedupe_key": "d2acb8953e41",
+      "title": "Congress approved bill to avoid a government shutdown. Where does Maine stand?",
       "source": "Sun Journal",
-      "section": "Maine",
+      "section": "Legislature",
       "published": "2026-12-11T20:04:54+00:00",
       "url": "https://www.sunjournal.com/2026/12/11/congress-is-expected-to-avoid-a-government-shutdown-where-does-maine-stand/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "60c187b6ab16",
-      "title": "East Machias voters approve data center moratorium at special town meeting",
-      "source": "The Maine Monitor",
-      "section": "Towns",
-      "published": "2026-12-11T20:16:21+00:00",
-      "url": "https://themainemonitor.org/east-machias-approves-data-center-moratorium/",
+      "dedupe_key": "e63e08e9df27",
+      "title": "Secretary of education talks Title IX, technical learning in visit to Biddeford school",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-11T21:55:18+00:00",
+      "url": "https://www.pressherald.com/2026/12/11/secretary-of-education-talks-title-ix-technical-learning-in-visit-to-biddeford-school/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c2e7230f4cee",
+      "title": "Deadline Day: Mills Administration Orders Maine Agencies to Identify $925.9 Million in Budget Cuts as Financial Challenges Mount",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-11T13:51:07+00:00",
+      "url": "https://www.themainewire.com/2026/12/deadline-day-mills-administration-orders-maine-agencies-to-identify-925-9-million-in-budget-cuts-as-financial-challenges-mount/",
       "also_covered_by": []
     },
     {
@@ -167,15 +212,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "dbf89e66982f",
-      "title": "DeVito, Patriots get dose of reality from Vikings",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-11T19:56:17+00:00",
-      "url": "https://www.centralmaine.com/2026/12/11/devito-patriots-get-dose-of-reality-from-vikings/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "4b8e8a7d5e98",
       "title": "Not feeling the holiday spirit? Here are 5 Grinch-themed events in Maine to make your heart grow 3 sizes",
       "source": "Sun Journal",
@@ -185,12 +221,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d64aa5d969c7",
-      "title": "Explaining the ‘lemon law’: What can Mainers do if they buy a faulty used car?",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-11T18:01:58+00:00",
-      "url": "https://www.sunjournal.com/2026/12/11/explaining-the-lemon-law-what-can-mainers-do-if-they-buy-a-faulty-used-car/",
+      "dedupe_key": "60c187b6ab16",
+      "title": "East Machias voters approve data center moratorium at special town meeting",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-11T20:16:21+00:00",
+      "url": "https://themainemonitor.org/east-machias-approves-data-center-moratorium/",
       "also_covered_by": []
     },
     {
@@ -212,39 +248,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c2e7230f4cee",
-      "title": "Deadline Day: Mills Administration Orders Maine Agencies to Identify $925.9 Million in Budget Cuts as Financial Challenges Mount",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-11T13:51:07+00:00",
-      "url": "https://www.themainewire.com/2026/12/deadline-day-mills-administration-orders-maine-agencies-to-identify-925-9-million-in-budget-cuts-as-financial-challenges-mount/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "24fd2b321042",
-      "title": "Teen pedestrian in Skowhegan not seriously hurt after crash, police say",
-      "source": "Central Maine",
-      "section": "Courts & Crime",
-      "published": "2026-12-11T18:13:42+00:00",
-      "url": "https://www.centralmaine.com/2026/12/11/teen-pedestrian-in-skowhegan-not-seriously-hurt-after-crash-police-say/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "12800609274b",
       "title": "Skowhegan to change public hours for town office in the new year",
       "source": "The Maine Monitor",
       "section": "Towns",
       "published": "2026-12-11T18:12:14+00:00",
       "url": "https://themainemonitor.org/skowhegan-changing-public-hours-town-office/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d2fc197db6e3",
-      "title": "Maine Commies Break With National Group Over 2020 Groping Incident, Start Maine Workers Party",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-11T20:01:37+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-commies-break-with-national-group-over-2020-groping-incident-start-maine-workers-party/",
       "also_covered_by": []
     },
     {
@@ -257,15 +266,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "44a1a87f63bc",
-      "title": "Carnival cruises to pay $10M fine over wastewater violations in Maine and other states",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-11T15:42:28+00:00",
-      "url": "https://www.sunjournal.com/2026/12/11/carnival-cruises-to-pay-federal-fine-over-wastewater-violations-in-maine-and-other-states/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "e30ef1c1dc85",
       "title": "Biddeford parking garage subscription rates could increase next year",
       "source": "Portland Press Herald",
@@ -275,30 +275,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "194cb164a490",
-      "title": "Kents Hill School leaves a precious legacy | Opinion",
-      "source": "Central Maine",
+      "dedupe_key": "d2fc197db6e3",
+      "title": "Maine Commies Break With National Group Over 2020 Groping Incident, Start Maine Workers Party",
+      "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-11T17:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/11/kents-hill-school-leaves-a-precious-legacy-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4e8b7e2b35a7",
-      "title": "Farmington garden club decks the halls at Titcomb House",
-      "source": "Central Maine",
-      "section": "Legislature",
-      "published": "2026-12-11T16:45:37+00:00",
-      "url": "https://www.centralmaine.com/2026/12/11/farmington-garden-club-decks-the-halls-at-titcomb-house/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "67e028d5c91b",
-      "title": "South Portland says cyberattack sought ransom payment",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-11T14:06:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/11/south-portland-says-cyberattack-sought-ransom-payment/",
+      "published": "2026-12-11T20:01:37+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-commies-break-with-national-group-over-2020-groping-incident-start-maine-workers-party/",
       "also_covered_by": []
     },
     {
@@ -308,24 +290,6 @@
       "section": "Courts & Crime",
       "published": "2026-12-11T17:02:05+00:00",
       "url": "https://www.themainewire.com/2026/12/thomaston-police-call-bomb-squad-after-military-ordinance-discovered-in-home/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7e64e14c9ef8",
-      "title": "Grateful for Brunswick Public Works crew | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-11T09:42:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/11/grateful-for-brunswick-public-works-crew-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9a5efe33009d",
-      "title": "Roux Institute nod to B&M is a shining example | Column",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-11T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/11/roux-institute-nod-to-bm-is-a-shining-example-column/",
       "also_covered_by": []
     }
   ]
