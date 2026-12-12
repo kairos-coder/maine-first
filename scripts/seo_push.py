@@ -48,6 +48,7 @@ def page_info(rel, text):
             {"@context": "https://schema.org", "@type": "NewsMediaOrganization",
              "name": "Maine First", "url": BASE,
              "slogan": "Maine first, Augusta last.",
+             "sameAs": ["https://www.facebook.com/mainegroyper/"],
              "areaServed": {"@type": "State", "name": "Maine"}},
         ]
         return dict(url=url, title=title, desc=desc, ld=ld, crumbs=crumbs, pri="1.0", freq="daily")

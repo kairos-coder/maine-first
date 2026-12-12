@@ -1,6 +1,6 @@
 /* Maine First shared nav component — single source for every page.
    Usage: <div data-mf-nav data-root="" data-active="warroom"></div>
-          <script src="nav.js?v=nav5" defer></script>
+          <script src="nav.js?v=nav6" defer></script>
    data-root: "" at site root, "../" one level down.
    data-active: editorials|wire|warroom|politicians|local (optional) */
 (function () {
@@ -11,7 +11,7 @@
     ["Watch", [["warroom", "Legislative War Room", "warroom.html"],
                ["politicians", "Politicians", "politicians/index.html"],
                ["bills", "Bills", "bills/index.html"],["towns", "Towns", "towns/index.html"],["local", "Local", "local.html"],["sports", "Sports", "sports.html"]]],
-    ["Follow", [["fb", "FB Page", "https://www.facebook.com/search/pages?q=Maine%20First"]]],
+    ["Follow", [["fb", "FB Page", "https://www.facebook.com/mainegroyper/"]]],
     ["Estate", [["gaia", "Gaia", "https://kairos-coder.github.io/gaia/"],
                 ["divination", "Divination", "https://kairos-coder.github.io/divination/"],
                 ["ealdforn", "Ealdforn", "https://kairos-coder.github.io/ealdforn/"]]]

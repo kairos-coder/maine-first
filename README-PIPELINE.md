@@ -7,8 +7,8 @@ Existing estate (found 2026-12-11, not created new):
   `config.json`) → `feed.json` → static wall (`index.html`).
 - Scaffold: `~/maine-first/` — entities/counties/politicians/web dirs,
   scraper requirements, never committed, no remote.
-- Facebook Page: **Maine First** — managed Page, not yet operated/audited
-  (per facebook-operations-capability-audit.md).
+- Facebook Page: **Maine First** — https://www.facebook.com/mainegroyper/
+  (URL confirmed by Matthew 2026-12-12; site nav/footer link there).
 - No `maine-first` repo under github.com/kairos-coder yet. Creating one and
   pushing is Matthew's tap, not assumed.
 
