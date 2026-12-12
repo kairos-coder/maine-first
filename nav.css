@@ -56,3 +56,9 @@ html,body{overflow-x:clip}
   .roster-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .mf-nav-inner{padding:0 .5rem}
 }
+
+/* Hit counter in nav (2026-12-12): public hits only, local reads. */
+.mf-hits{display:flex;align-items:center;gap:.4rem;padding:.45rem .7rem;border-left:1px solid #333;color:#bdbdbd;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.mf-hits [data-mf-hits]{color:#f5eee5;font-weight:700;font-size:.8rem;letter-spacing:.05em}
+.mf-hits-dot{width:7px;height:7px;border-radius:50%;background:#dc2626;flex:0 0 auto}
+@media (max-width:720px){.mf-hits{padding:.45rem .5rem;font-size:.6rem}.mf-hits [data-mf-hits]{font-size:.72rem}}

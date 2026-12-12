@@ -1,6 +1,6 @@
 /* Maine First shared nav component — single source for every page.
    Usage: <div data-mf-nav data-root="" data-active="warroom"></div>
-          <script src="nav.js?v=nav3" defer></script>
+          <script src="nav.js?v=nav5" defer></script>
    data-root: "" at site root, "../" one level down.
    data-active: editorials|wire|warroom|politicians|local (optional) */
 (function () {
@@ -37,10 +37,53 @@
       '<div class="mf-nav-inner">' +
       '<a class="mf-brand" href="' + root + 'index.html">' +
       '<span class="mf-sigil" aria-hidden="true">&#127794;</span>MAINE&nbsp;<em>FIRST</em></a>' +
+      '<span class="mf-hits" title="Public page hits \u2014 local visits are not counted">' +
+      '<span class="mf-hits-dot" aria-hidden="true"></span>' +
+      '<span data-mf-hits>\u2014</span>&nbsp;HITS</span>' +
       '<button class="mf-toggle" type="button" aria-expanded="false" aria-controls="mf-groups">Menu</button>' +
       '<div class="mf-groups" id="mf-groups">' + groups + "</div>" +
       "</div></nav>";
     return host.querySelector(".mf-nav");
+  }
+
+  /* Hit counter (2026-12-12): counts PUBLIC page hits only.
+     Local hosts (localhost, LAN, tailnet, file://) read the number
+     without incrementing it, so station/phone testing never inflates it.
+     Matthew can opt his own browser out on the public site once with
+     ?nocount=1 (undo with ?count=1); stored in localStorage only.
+     Backend: Abacus counter API (free, no account, CORS) \u2014 namespace
+     kairos-coder-maine-first, key hits. Counts are public/ornamental:
+     anyone who knows the namespace could increment it. */
+  function isLocalHost(h) {
+    return !h || h === "localhost" || /\.local$/.test(h) || h === "::1" ||
+      /^127\./.test(h) || /^10\./.test(h) || /^192\.168\./.test(h) ||
+      /^172\.(1[6-9]|2\d|3[01])\./.test(h) ||
+      /^100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\./.test(h);
+  }
+  function countHits() {
+    var els = document.querySelectorAll("[data-mf-hits]");
+    if (!els.length || !window.fetch) return;
+    var optOut = false;
+    try {
+      var q = new URLSearchParams(location.search);
+      if (q.has("nocount")) localStorage.setItem("mf-nocount", "1");
+      if (q.has("count")) localStorage.removeItem("mf-nocount");
+      optOut = localStorage.getItem("mf-nocount") === "1";
+    } catch (e) { /* private mode etc: count normally */ }
+    var action = (isLocalHost(location.hostname) || optOut) ? "get" : "hit";
+    fetch("https://abacus.jasoncameron.dev/" + action +
+          "/kairos-coder-maine-first/hits")
+      .then(function (r) {
+        if (r.status === 404) return { value: 0 }; /* not created yet */
+        if (!r.ok) throw new Error(r.status);
+        return r.json();
+      })
+      .then(function (d) {
+        var n = Number(d && d.value);
+        if (!isFinite(n)) return;
+        els.forEach(function (el) { el.textContent = n.toLocaleString("en-US"); });
+      })
+      .catch(function () { /* counter down: leave the dash, nav still works */ });
   }
   document.querySelectorAll("[data-mf-nav]").forEach(function (host) {
     var nav = render(host);
@@ -73,4 +116,5 @@
       sections.forEach(function (s) { io.observe(s); });
     }
   });
+  countHits();
 })();

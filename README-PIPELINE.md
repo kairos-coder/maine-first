@@ -43,3 +43,15 @@ Scheduled daily 07:00 EST via systemd user timer `maine-first-daily`
 - FB page: Maine First (drafts target)
 - Site wall: `index.html` (feed.json)
 - Sister coverage link already in footer: maine-politics.github.io/home
+
+## Hit counter (2026-12-12)
+
+Nav shows public page hits (Abacus counter API, namespace
+`kairos-coder-maine-first`, key `hits`; no account, in `nav.js`).
+Local hosts — localhost, LAN `192.168.*`, tailnet `100.*`, `file://` —
+read the number without incrementing it, so testing never inflates it.
+Matthew's own browser on the public site: visit any page once with
+`?nocount=1` to opt out (`?count=1` undoes). Counts are public and
+ornamental, not analytics; a separate GoatCounter site is the upgrade
+if referrers/per-page stats are wanted (the existing
+`kairos-coder.goatcounter.com` is Divination's — do not mix totals).
