@@ -74,6 +74,7 @@ def scrape_house():
             "profile_url": urllib.parse.urljoin(HOUSE_LIST, html.unescape(link.group(1))),
             "photo_url": photo_url,
             "photo": save_photo(photo_url, "house", name),
+            "page": f"politicians/house-{slug(name)}.html",
         })
     return members
 
@@ -104,6 +105,7 @@ def scrape_senate():
             "profile_url": profile_url,
             "map_url": urllib.parse.urljoin(SENATE_DISTRICTS, html.unescape(map_url)),
             "photo_url": None, "photo": None, "district_towns": None,
+            "page": None if name.lower() == "vacant" else f"politicians/senate-{slug(name)}.html",
         }
         if name.lower() != "vacant":
             try:

@@ -116,7 +116,7 @@
     var counts={}; members.forEach(function(m){var k=m.party||'V';counts[k]=(counts[k]||0)+1;});
     var sub=Object.keys(counts).map(function(k){return '<span style="color:'+(COLORS[k]||'#a3a3a3')+';font-weight:900">'+(NAMES[k]||'Vacant')+' '+counts[k]+'</span>';}).join(' · ');
     var data=members.map(function(m){
-      var page='politicians/'+chamber+'-'+slug(m)+'.html';
+      var page=m.page||('politicians/'+chamber+'-'+slug(m)+'.html');
       return {name:m.name,y:1,color:COLORS[m.party]||'#a3a3a3',party:m.party,district:m.district,
         town:m.town||m.county||'',photo:m.photo||'',page:(m.name==='Vacant'?m.profile_url:page)};
     });

@@ -1,0 +1,2579 @@
+{
+ "scraped_at": "2026-12-12T15:50:57.825187+00:00",
+ "source": "legislature.maine.gov official member profiles (profile_url per member)",
+ "count": 189,
+ "contacts": {
+  "politicians/senate-lucien-daigle.html": {
+   "email": "Lucien.Daigle@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 133; House 132",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "Lucien Daigle",
+   "chamber": "senate",
+   "district": 1,
+   "source": "https://legislature.maine.gov/District1"
+  },
+  "politicians/senate-harold-trey-l-stewart-iii.html": {
+   "email": "Trey.Stewart@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 130-133; House 128-129",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "Harold \"Trey\" L. Stewart, III",
+   "chamber": "senate",
+   "district": 2,
+   "source": "https://legislature.maine.gov/District2"
+  },
+  "politicians/senate-joel-r-stetkis.html": {
+   "email": "Joel.Stetkis@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 133; House 127-130",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "Joel R. Stetkis",
+   "chamber": "senate",
+   "district": 3,
+   "source": "https://legislature.maine.gov/District3"
+  },
+  "politicians/senate-chad-r-perkins.html": {
+   "email": "Chad.Perkins@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 133; House 131-132",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "Chad R. Perkins",
+   "chamber": "senate",
+   "district": 4,
+   "source": "https://legislature.maine.gov/District4"
+  },
+  "politicians/senate-elizabeth-m-caruso.html": {
+   "email": "Elizabeth.Caruso@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 133; House 132",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "Elizabeth M. Caruso",
+   "chamber": "senate",
+   "district": 5,
+   "source": "https://legislature.maine.gov/District5"
+  },
+  "politicians/senate-billy-bob-faulkingham.html": {
+   "email": "William.Faulkingham@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 133; House 129-132",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "Billy Bob Faulkingham",
+   "chamber": "senate",
+   "district": 6,
+   "source": "https://legislature.maine.gov/District6"
+  },
+  "politicians/senate-nicole-c-grohoski.html": {
+   "email": "Nicole.Grohoski@legislature.maine.gov",
+   "mailing_address": "P.O.Box 1732, Ellsworth, Maine 04605, Cell, (207) 358-8333",
+   "legislative_service": "Senate 130-133; House 129-130",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Nicole C. Grohoski",
+   "chamber": "senate",
+   "district": 7,
+   "source": "https://legislature.maine.gov/District7"
+  },
+  "politicians/senate-michael-tipping.html": {
+   "email": "Mike.Tipping@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 131-133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Michael Tipping",
+   "chamber": "senate",
+   "district": 8,
+   "source": "https://legislature.maine.gov/District8"
+  },
+  "politicians/senate-amy-j-roeder.html": {
+   "email": "Amy.Roeder@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133; House 129-132",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Amy J. Roeder",
+   "chamber": "senate",
+   "district": 9,
+   "source": "https://legislature.maine.gov/district9"
+  },
+  "politicians/senate-david-g-haggan.html": {
+   "email": "David.Haggan@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 132- 133; House 128-131",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "David G. Haggan",
+   "chamber": "senate",
+   "district": 10,
+   "source": "https://legislature.maine.gov/District10"
+  },
+  "politicians/senate-glenn-chip-curry.html": {
+   "email": "Chip.Curry@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333, Home, (207) 323-9976",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 130-133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Glenn \"Chip\" Curry",
+   "chamber": "senate",
+   "district": 11,
+   "source": "https://legislature.maine.gov/District11"
+  },
+  "politicians/senate-anne-h-matlack.html": {
+   "email": "Ann.Matlack@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133; House 129- 132",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Anne H. Matlack",
+   "chamber": "senate",
+   "district": 12,
+   "source": "https://legislature.maine.gov/District12"
+  },
+  "politicians/senate-cameron-d-reny.html": {
+   "email": "Cameron.Reny@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 131-133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Cameron D. Reny",
+   "chamber": "senate",
+   "district": 13,
+   "source": "https://legislature.maine.gov/District13"
+  },
+  "politicians/senate-craig-v-hickman.html": {
+   "email": "Craig.Hickman@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "legislative_service": "Senate 130-133; House 126-129",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Craig V. Hickman",
+   "chamber": "senate",
+   "district": 14,
+   "source": "https://legislature.maine.gov/District14"
+  },
+  "politicians/senate-amanda-a-heath.html": {
+   "email": "Amanda.Heath@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Amanda A. Heath",
+   "chamber": "senate",
+   "district": 15,
+   "source": "https://legislature.maine.gov/District15"
+  },
+  "politicians/senate-patric-a-moore.html": {
+   "email": "Patric.Moore@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Patric A. Moore",
+   "chamber": "senate",
+   "district": 16,
+   "source": "https://legislature.maine.gov/District16"
+  },
+  "politicians/senate-rick-g-mason.html": {
+   "email": "Rick.Mason@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 133; House 128-132",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "Rick G.Mason",
+   "chamber": "senate",
+   "district": 17,
+   "source": "https://legislature.maine.gov/District17"
+  },
+  "politicians/senate-elizabeth-d-bosworth.html": {
+   "email": "Elizabeth.Bosworth@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Elizabeth D. Bosworth",
+   "chamber": "senate",
+   "district": 18,
+   "source": "https://legislature.maine.gov/District18"
+  },
+  "politicians/senate-joseph-e-martin.html": {
+   "email": "Joseph.Martin@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 132-133",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "Joseph E. Martin",
+   "chamber": "senate",
+   "district": 19,
+   "source": "https://legislature.maine.gov/District19"
+  },
+  "politicians/senate-michael-r-scott.html": {
+   "email": "Michael.Scott@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Michael R. Scott",
+   "chamber": "senate",
+   "district": 20,
+   "source": "https://legislature.maine.gov/District20"
+  },
+  "politicians/senate-shanna-cox.html": {
+   "email": "Shanna.Cox@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Shanna Cox",
+   "chamber": "senate",
+   "district": 21,
+   "source": "https://legislature.maine.gov/District21"
+  },
+  "politicians/senate-kimberly-pomerleau.html": {
+   "email": "Kimberly.Pomerleau@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 133; House 131-132",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Kimberly Pomerleau",
+   "chamber": "senate",
+   "district": 22,
+   "source": "https://legislature.maine.gov/District22"
+  },
+  "politicians/senate-matthea-e-l-daughtry.html": {
+   "email": "Mattie.Daughtry@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 130-133; House 126-129",
+   "phones": {
+    "state_house": "(207) 287-1500"
+   },
+   "name": "Matthea E.L. Daughtry",
+   "chamber": "senate",
+   "district": 23,
+   "source": "https://legislature.maine.gov/District23"
+  },
+  "politicians/senate-denise-tepler.html": {
+   "email": "Denise.Tepler@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 132-133; House 127-130",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Denise Tepler",
+   "chamber": "senate",
+   "district": 24,
+   "source": "https://legislature.maine.gov/District24"
+  },
+  "politicians/senate-teresa-s-pierce.html": {
+   "email": "Teresa.Pierce@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 131-133; House 127-130",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Teresa S. Pierce",
+   "chamber": "senate",
+   "district": 25,
+   "source": "https://legislature.maine.gov/District25"
+  },
+  "politicians/senate-timothy-e-nangle.html": {
+   "email": "Timothy.Nangle@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 131-133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Timothy E. Nangle",
+   "chamber": "senate",
+   "district": 26,
+   "source": "https://legislature.maine.gov/District26"
+  },
+  "politicians/senate-jill-c-duson.html": {
+   "email": "Jill.Duson@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 131-133",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Jill C. Duson",
+   "chamber": "senate",
+   "district": 27,
+   "source": "https://legislature.maine.gov/District27"
+  },
+  "politicians/senate-rachel-talbot-ross.html": {
+   "email": "Rachel.TalbotRoss@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 132-133; House 128-131",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Rachel Talbot Ross",
+   "chamber": "senate",
+   "district": 28,
+   "source": "https://legislature.maine.gov/District28"
+  },
+  "politicians/senate-sophia-b-warren.html": {
+   "email": "Sophie.Warren@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133; House 130-132",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Sophia B. Warren",
+   "chamber": "senate",
+   "district": 30,
+   "source": "https://legislature.maine.gov/District30"
+  },
+  "politicians/senate-donna-bailey.html": {
+   "email": "Donna.Bailey@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333, Home, (207) 284-9962",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 130-133; House 128-129",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Donna Bailey",
+   "chamber": "senate",
+   "district": 31,
+   "source": "https://legislature.maine.gov/District31"
+  },
+  "politicians/senate-henry-l-ingwersen.html": {
+   "email": "Henry.Ingwersen@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 131-133; House 129",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Henry L. Ingwersen",
+   "chamber": "senate",
+   "district": 32,
+   "source": "https://legislature.maine.gov/District32"
+  },
+  "politicians/senate-matthew-a-harrington.html": {
+   "email": "Matthew.Harrington@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mesenategop.com",
+   "legislative_service": "Senate 131-133; House 127-130",
+   "phones": {
+    "state_house": "(207) 287-1505"
+   },
+   "name": "Matthew A. Harrington",
+   "chamber": "senate",
+   "district": 33,
+   "source": "https://legislature.maine.gov/District33"
+  },
+  "politicians/senate-daniel-r-sayre.html": {
+   "email": "Daniel.Sayre@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133, House 131-132",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Daniel R. Sayre",
+   "chamber": "senate",
+   "district": 34,
+   "source": "https://legislature.maine.gov/District34"
+  },
+  "politicians/senate-michele-meyer.html": {
+   "email": "Michele.Meyer@legislature.maine.gov",
+   "mailing_address": "3 State House Station, Augusta, Maine 04333",
+   "website": "www.mainesenate.org",
+   "legislative_service": "Senate 133; House 129-132",
+   "phones": {
+    "state_house": "(207) 287-1515"
+   },
+   "name": "Michele Meyer",
+   "chamber": "senate",
+   "district": 35,
+   "source": "https://legislature.maine.gov/District35"
+  },
+  "politicians/house-austin-theriault.html": {
+   "email": "austin.theriault@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 133",
+   "seat": "101",
+   "phones": {
+    "cell": "(207) 316-7299"
+   },
+   "name": "Austin Theriault",
+   "chamber": "house",
+   "district": 1,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1453"
+  },
+  "politicians/house-roger-albert.html": {
+   "email": "Roger.Albert@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "16",
+   "phones": {
+    "cell": "(207) 436-9156",
+    "home": "(207) 728-7901"
+   },
+   "name": "Roger Albert",
+   "chamber": "house",
+   "district": 2,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1454"
+  },
+  "politicians/house-sue-bernard.html": {
+   "email": "sue.bernard@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 133",
+   "seat": "36",
+   "phones": {
+    "cell": "(207) 210-0518"
+   },
+   "name": "Sue Bernard",
+   "chamber": "house",
+   "district": 3,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1445"
+  },
+  "politicians/house-timothy-guerrette.html": {
+   "email": "Timothy.Guerrette@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "129",
+   "phones": {
+    "cell": "(207) 227-3577"
+   },
+   "name": "Timothy Guerrette",
+   "chamber": "house",
+   "district": 4,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1456"
+  },
+  "politicians/house-douglas-carlisle.html": {
+   "email": "douglas.carlisle@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "18",
+   "phones": {
+    "cell": "(207) 768-0523"
+   },
+   "name": "Douglas Carlisle",
+   "chamber": "house",
+   "district": 5,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3143"
+  },
+  "politicians/house-donald-ardell.html": {
+   "email": "Donald.Ardell@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "17",
+   "phones": {
+    "cell": "(207) 521-1130"
+   },
+   "name": "Donald Ardell",
+   "chamber": "house",
+   "district": 6,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1457"
+  },
+  "politicians/house-jantzen-craine.html": {
+   "email": "jantzen.craine@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "84",
+   "phones": {
+    "cell": "(207) 538-1900"
+   },
+   "name": "Jantzen Craine",
+   "chamber": "house",
+   "district": 7,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3144"
+  },
+  "politicians/house-tracy-quint.html": {
+   "email": "Tracy.Quint@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "61",
+   "phones": {
+    "home": "(207) 217-4493"
+   },
+   "name": "Tracy Quint",
+   "chamber": "house",
+   "district": 8,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1443"
+  },
+  "politicians/house-arthur-mingo.html": {
+   "email": "Arthur.Mingo@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "45",
+   "phones": {
+    "cell": "(207) 214-8537"
+   },
+   "name": "Arthur Mingo",
+   "chamber": "house",
+   "district": 9,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3107"
+  },
+  "politicians/house-william-tuell.html": {
+   "email": "William.tuell@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 127, 128, 129, 130, 132, 133",
+   "seat": "15",
+   "phones": {
+    "cell": "(207) 271-8521"
+   },
+   "name": "William Tuell",
+   "chamber": "house",
+   "district": 10,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/49"
+  },
+  "politicians/house-tiffany-strout.html": {
+   "email": "tiffany.strout@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "80",
+   "phones": {
+    "cell": "(207) 598-7043"
+   },
+   "name": "Tiffany Strout",
+   "chamber": "house",
+   "district": 11,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1459"
+  },
+  "politicians/house-thomas-hart.html": {
+   "email": "thomas.hart@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "106",
+   "name": "Thomas Hart",
+   "chamber": "house",
+   "district": 12,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3145"
+  },
+  "politicians/house-russell-white.html": {
+   "email": "Russell.White@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "44",
+   "phones": {
+    "cell": "(207) 460-6359"
+   },
+   "name": "Russell White",
+   "chamber": "house",
+   "district": 13,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3108"
+  },
+  "politicians/house-gary-friedmann.html": {
+   "email": "gary.friedmann@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "120",
+   "phones": {
+    "cell": "(207) 460-7362"
+   },
+   "name": "Gary Friedmann",
+   "chamber": "house",
+   "district": 14,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3109"
+  },
+  "politicians/house-holly-eaton.html": {
+   "email": "holly.eaton@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "55",
+   "phones": {
+    "cell": "(207) 610-9281"
+   },
+   "name": "Holly Eaton",
+   "chamber": "house",
+   "district": 15,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1461"
+  },
+  "politicians/house-nina-milliken.html": {
+   "email": "nina.milliken@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "154",
+   "phones": {
+    "cell": "(207) 412-8828"
+   },
+   "name": "Nina Milliken",
+   "chamber": "house",
+   "district": 16,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1462"
+  },
+  "politicians/house-steven-bishop.html": {
+   "email": "Steven.Bishop@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "43",
+   "phones": {
+    "cell": "(207) 991-7909"
+   },
+   "name": "Steven Bishop",
+   "chamber": "house",
+   "district": 17,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3110"
+  },
+  "politicians/house-mathew-mcintyre.html": {
+   "email": "Mathew.McIntyre@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "105",
+   "phones": {
+    "cell": "(207) 680-0678"
+   },
+   "name": "Mathew McIntyre",
+   "chamber": "house",
+   "district": 18,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3111"
+  },
+  "politicians/house-richard-campbell.html": {
+   "email": "Richard.Campbell@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 116, 117, 118, 119, 126, 127, 128, 129, 131, 132, 133",
+   "seat": "57",
+   "phones": {
+    "cell": "(207) 745-7748",
+    "home": "(207) 745-7748"
+   },
+   "name": "Richard Campbell",
+   "chamber": "house",
+   "district": 19,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/21"
+  },
+  "politicians/house-dani-o-halloran.html": {
+   "email": "Dani.OHalloran@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "5",
+   "phones": {
+    "cell": "(207) 745-4499"
+   },
+   "name": "Dani O'Halloran",
+   "chamber": "house",
+   "district": 20,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3112"
+  },
+  "politicians/house-ambureen-rana.html": {
+   "email": "ambureen.rana@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "2",
+   "phones": {
+    "cell": "(207) 350-5081"
+   },
+   "name": "Ambureen Rana",
+   "chamber": "house",
+   "district": 21,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1464"
+  },
+  "politicians/house-laura-supica.html": {
+   "email": "laura.supica@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "153",
+   "phones": {
+    "cell": "(207) 717-5702"
+   },
+   "name": "Laura Supica",
+   "chamber": "house",
+   "district": 22,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1438"
+  },
+  "politicians/house-victoria-kornfield.html": {
+   "email": "victoria.kornfield@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 126, 127, 128, 129, 133",
+   "seat": "68",
+   "phones": {
+    "cell": "(207) 907-9491"
+   },
+   "name": "Victoria Kornfield",
+   "chamber": "house",
+   "district": 23,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/97"
+  },
+  "politicians/house-sean-faircloth.html": {
+   "email": "Sean.Faircloth@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 116, 121, 122, 123, 132, 133",
+   "seat": "142",
+   "phones": {
+    "home": "(207) 307-9868"
+   },
+   "name": "Sean Faircloth",
+   "chamber": "house",
+   "district": 24,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/430"
+  },
+  "politicians/house-laurie-osher.html": {
+   "email": "Laurie.Osher@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "94",
+   "phones": {
+    "cell": "(207) 944-6743"
+   },
+   "name": "Laurie Osher",
+   "chamber": "house",
+   "district": 25,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1436"
+  },
+  "politicians/house-james-dill.html": {
+   "email": "James.Dill@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 125, 126, 131, 132, 133",
+   "seat": "78",
+   "phones": {
+    "home": "(207) 827-3498"
+   },
+   "name": "James Dill",
+   "chamber": "house",
+   "district": 26,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/253"
+  },
+  "politicians/house-david-giles.html": {
+   "email": "david.giles@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "62",
+   "phones": {
+    "cell": "(207) 360-9051"
+   },
+   "name": "David Giles",
+   "chamber": "house",
+   "district": 27,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3146"
+  },
+  "politicians/house-irene-gifford.html": {
+   "email": "Irene.Gifford@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "60",
+   "phones": {
+    "cell": "(207) 290-5087"
+   },
+   "name": "Irene Gifford",
+   "chamber": "house",
+   "district": 28,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1465"
+  },
+  "politicians/house-nancy-theriault.html": {
+   "email": "nancy.theriault@legislature.maine.gov",
+   "office_address": "Office of the Clerk of the House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "104",
+   "phones": {
+    "cell": "(207) 731-9901"
+   },
+   "name": "Nancy Theriault",
+   "chamber": "house",
+   "district": 29,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3142"
+  },
+  "politicians/house-james-white.html": {
+   "email": "james.white@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "66",
+   "phones": {
+    "cell": "(207) 564-7308"
+   },
+   "name": "James White",
+   "chamber": "house",
+   "district": 30,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1466"
+  },
+  "politicians/house-andrew-torbett.html": {
+   "email": "andrew.torbett@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "39",
+   "phones": {
+    "cell": "(207) 659-2368"
+   },
+   "name": "Andrew Torbett",
+   "chamber": "house",
+   "district": 31,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3147"
+  },
+  "politicians/house-shawn-lancaster.html": {
+   "email": "shawn.lancaster@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "20",
+   "phones": {
+    "cell": "(207) 924-5423"
+   },
+   "name": "Shawn Lancaster",
+   "chamber": "house",
+   "district": 32,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3148"
+  },
+  "politicians/house-kenneth-fredette.html": {
+   "email": "kenneth.fredette@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 125, 126, 127, 128, 132, 133",
+   "seat": "23",
+   "phones": {
+    "home": "(207) 368-5562"
+   },
+   "name": "Kenneth Fredette",
+   "chamber": "house",
+   "district": 33,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/65"
+  },
+  "politicians/house-stacey-guerin.html": {
+   "email": "stacey.guerin@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 125, 126, 127, 128, 133",
+   "seat": "82",
+   "phones": {
+    "cell": "(207) 249-0472"
+   },
+   "name": "Stacey Guerin",
+   "chamber": "house",
+   "district": 34,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/76"
+  },
+  "politicians/house-james-thorne.html": {
+   "email": "Jim.Thorne@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "35",
+   "phones": {
+    "cell": "(207) 735-5827"
+   },
+   "name": "James Thorne",
+   "chamber": "house",
+   "district": 35,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1431"
+  },
+  "politicians/house-kimberly-haggan.html": {
+   "email": "Kimberly.Haggan@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "109",
+   "phones": {
+    "cell": "(207) 735-7333"
+   },
+   "name": "Kimberly Haggan",
+   "chamber": "house",
+   "district": 36,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3113"
+  },
+  "politicians/house-reagan-paul.html": {
+   "email": "reagan.paul@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "103",
+   "phones": {
+    "cell": "(207) 944-8033"
+   },
+   "name": "Reagan Paul",
+   "chamber": "house",
+   "district": 37,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1496"
+  },
+  "politicians/house-benjamin-hymes.html": {
+   "email": "Benjamin.Hymes@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "89",
+   "phones": {
+    "cell": "(207) 808-3413"
+   },
+   "name": "Benjamin Hymes",
+   "chamber": "house",
+   "district": 38,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1497"
+  },
+  "politicians/house-madison-cook.html": {
+   "email": "madison.cook@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "147",
+   "phones": {
+    "cell": "(207) 505-1506"
+   },
+   "name": "Madison Cook",
+   "chamber": "house",
+   "district": 39,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3149"
+  },
+  "politicians/house-michael-ray.html": {
+   "email": "michael.ray@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "122",
+   "phones": {
+    "cell": "(207) 930-0371"
+   },
+   "name": "Michael Ray",
+   "chamber": "house",
+   "district": 40,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3114"
+  },
+  "politicians/house-joshua-gerritsen.html": {
+   "email": "joshua.gerritsen@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "121",
+   "phones": {
+    "cell": "(207) 230-9042"
+   },
+   "name": "Joshua Gerritsen",
+   "chamber": "house",
+   "district": 41,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3150"
+  },
+  "politicians/house-valli-geiger.html": {
+   "email": "valli.geiger@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "99",
+   "phones": {
+    "cell": "(207) 956-1565"
+   },
+   "name": "Valli Geiger",
+   "chamber": "house",
+   "district": 42,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1430"
+  },
+  "politicians/house-rhiannon-hampson.html": {
+   "email": "rhiannon.hampson@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "140",
+   "phones": {
+    "cell": "(207) 271-0543"
+   },
+   "name": "Rhiannon Hampson",
+   "chamber": "house",
+   "district": 43,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3151"
+  },
+  "politicians/house-shawn-saindon.html": {
+   "email": "shawn.saindon@legislature.maine.gov",
+   "office_address": "House Independent Office Room 219, Cross Office Building 2 State House Station Augusta, ME 04333",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "118",
+   "phones": {
+    "cell": "(207) 278-5521"
+   },
+   "name": "Shawn Saindon",
+   "chamber": "house",
+   "district": 44,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3152"
+  },
+  "politicians/house-clinton-collamore.html": {
+   "email": "Clinton.Collamore@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 133",
+   "seat": "134",
+   "phones": {
+    "cell": "(207) 790-3114"
+   },
+   "name": "Clinton Collamore",
+   "chamber": "house",
+   "district": 45,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1498"
+  },
+  "politicians/house-jennifer-mayher.html": {
+   "email": "jennifer.mayher@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "151",
+   "phones": {
+    "cell": "(207) 380-5529",
+    "home": "(207) 563-7316"
+   },
+   "name": "Jennifer Mayher",
+   "chamber": "house",
+   "district": 46,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3153"
+  },
+  "politicians/house-wayne-farrin.html": {
+   "email": "Wayne.Farrin@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "123",
+   "phones": {
+    "cell": "(207) 592-9057"
+   },
+   "name": "Wayne Farrin",
+   "chamber": "house",
+   "district": 47,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3115"
+  },
+  "politicians/house-charlotte-nutt.html": {
+   "email": "charlotte.nutt@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "96",
+   "phones": {
+    "cell": "(207) 751-1326"
+   },
+   "name": "Charlotte Nutt",
+   "chamber": "house",
+   "district": 48,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3154"
+  },
+  "politicians/house-trent-vellella.html": {
+   "email": "trent.vellella@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "139",
+   "phones": {
+    "cell": "(207) 508-2643"
+   },
+   "name": "Trent Vellella",
+   "chamber": "house",
+   "district": 49,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3155"
+  },
+  "politicians/house-david-sinclair.html": {
+   "email": "david.sinclair@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "11",
+   "phones": {
+    "cell": "(207) 807-1610"
+   },
+   "name": "David Sinclair",
+   "chamber": "house",
+   "district": 50,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1508"
+  },
+  "politicians/house-rafael-macias.html": {
+   "email": "Rafael.Macias@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "100",
+   "phones": {
+    "cell": "(207) 891-1084"
+   },
+   "name": "Rafael Macias",
+   "chamber": "house",
+   "district": 51,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3116"
+  },
+  "politicians/house-sally-cluchey.html": {
+   "email": "sally.cluchey@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "138",
+   "phones": {
+    "cell": "(207) 814-8879"
+   },
+   "name": "Sally Cluchey",
+   "chamber": "house",
+   "district": 52,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1501"
+  },
+  "politicians/house-michael-lemelin.html": {
+   "email": "Michael.Lemelin@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "88",
+   "phones": {
+    "home": "(207) 798-9399"
+   },
+   "name": "Michael Lemelin",
+   "chamber": "house",
+   "district": 53,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1428"
+  },
+  "politicians/house-karen-montell.html": {
+   "email": "karen.montell@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "125",
+   "phones": {
+    "cell": "(207) 513-0102"
+   },
+   "name": "Karen Montell",
+   "chamber": "house",
+   "district": 54,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1502"
+  },
+  "politicians/house-maureen-aucoin.html": {
+   "email": "maureen.aucoin@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "33",
+   "phones": {
+    "cell": "(207) 446-3479"
+   },
+   "name": "Maureen AuCoin",
+   "chamber": "house",
+   "district": 55,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3156"
+  },
+  "politicians/house-randall-greenwood.html": {
+   "email": "Randall.Greenwood@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 127, 130, 131, 132, 133",
+   "seat": "86",
+   "phones": {
+    "cell": "(207) 754-6604"
+   },
+   "name": "Randall Greenwood",
+   "chamber": "house",
+   "district": 56,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/208"
+  },
+  "politicians/house-tavis-hasenfus.html": {
+   "email": "Tavis.Hasenfus@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "126",
+   "phones": {
+    "cell": "(207) 446-0016"
+   },
+   "name": "Tavis Hasenfus",
+   "chamber": "house",
+   "district": 57,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1427"
+  },
+  "politicians/house-sharon-frost.html": {
+   "email": "Sharon.Frost@legislature.maine.gov",
+   "office_address": "Office of the Clerk of the House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "144",
+   "phones": {
+    "cell": "(207) 242-6079"
+   },
+   "name": "Sharon Frost",
+   "chamber": "house",
+   "district": 58,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3117"
+  },
+  "politicians/house-katrina-ray-saulis.html": {
+   "email": "katrina.ray-saulis@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "54",
+   "phones": {
+    "cell": "(207) 357-5599"
+   },
+   "name": "Katrina Ray-Saulis",
+   "chamber": "house",
+   "district": 59,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3157"
+  },
+  "politicians/house-william-bridgeo.html": {
+   "email": "william.bridgeo@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "137",
+   "phones": {
+    "cell": "(207) 458-2939"
+   },
+   "name": "William Bridgeo",
+   "chamber": "house",
+   "district": 60,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1504"
+  },
+  "politicians/house-alicia-collins.html": {
+   "email": "Alicia.Collins@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "22",
+   "phones": {
+    "cell": "(207) 751-4736"
+   },
+   "name": "Alicia Collins",
+   "chamber": "house",
+   "district": 61,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3119"
+  },
+  "politicians/house-katrina-smith.html": {
+   "email": "katrina.smith@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "107",
+   "phones": {
+    "cell": "(207) 230-9583"
+   },
+   "name": "Katrina Smith",
+   "chamber": "house",
+   "district": 62,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1505"
+  },
+  "politicians/house-paul-flynn.html": {
+   "email": "Paul.Flynn@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "128",
+   "phones": {
+    "cell": "(207) 314-5525"
+   },
+   "name": "Paul Flynn",
+   "chamber": "house",
+   "district": 63,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3120"
+  },
+  "politicians/house-flavia-debrito.html": {
+   "email": "Flavia.DeBrito@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "71",
+   "phones": {
+    "cell": "(207) 660-7212"
+   },
+   "name": "Flavia DeBrito",
+   "chamber": "house",
+   "district": 64,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3121"
+  },
+  "politicians/house-cassie-julia.html": {
+   "email": "cassie.julia@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "141",
+   "phones": {
+    "cell": "(207) 649-5110"
+   },
+   "name": "Cassie Julia",
+   "chamber": "house",
+   "district": 65,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3122"
+  },
+  "politicians/house-michael-perkins.html": {
+   "email": "mike.perkins@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 128, 129, 130, 133",
+   "seat": "59",
+   "phones": {
+    "cell": "(207) 716-6968",
+    "home": "(207) 716-6968"
+   },
+   "name": "Michael Perkins",
+   "chamber": "house",
+   "district": 66,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/125"
+  },
+  "politicians/house-shawn-dixon.html": {
+   "email": "shawn.dixon@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "41",
+   "phones": {
+    "cell": "(207) 314-4648"
+   },
+   "name": "Shawn Dixon",
+   "chamber": "house",
+   "district": 67,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3158"
+  },
+  "politicians/house-amanda-collamore.html": {
+   "email": "Amanda.Collamore@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "81",
+   "phones": {
+    "cell": "(207) 679-7305"
+   },
+   "name": "Amanda Collamore",
+   "chamber": "house",
+   "district": 68,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1432"
+  },
+  "politicians/house-dean-cray.html": {
+   "email": "dean.cray@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 123, 124, 125, 126, 131, 132, 133",
+   "seat": "130",
+   "phones": {
+    "cell": "(207) 478-8279"
+   },
+   "name": "Dean Cray",
+   "chamber": "house",
+   "district": 69,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/249"
+  },
+  "politicians/house-jennifer-poirier.html": {
+   "email": "Jennifer.Poirier@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "14",
+   "phones": {
+    "home": "(207) 399-9784"
+   },
+   "name": "Jennifer Poirier",
+   "chamber": "house",
+   "district": 70,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1433"
+  },
+  "politicians/house-jack-ducharme.html": {
+   "email": "jack.ducharme@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "102",
+   "phones": {
+    "cell": "(207) 431-0775"
+   },
+   "name": "Jack Ducharme",
+   "chamber": "house",
+   "district": 71,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1434"
+  },
+  "politicians/house-doug-thomas.html": {
+   "email": "thomas.douglas@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 109, 110, 122, 123, 124, 125, 126, 133",
+   "seat": "79",
+   "phones": {
+    "home": "(207) 277-3017"
+   },
+   "name": "Doug Thomas",
+   "chamber": "house",
+   "district": 72,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/404"
+  },
+  "politicians/house-michael-soboleski.html": {
+   "email": "michael.soboleski@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "58",
+   "phones": {
+    "cell": "(207) 400-7233"
+   },
+   "name": "Michael Soboleski",
+   "chamber": "house",
+   "district": 73,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1482"
+  },
+  "politicians/house-russell-black.html": {
+   "email": "russell.black@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 125, 126, 127, 128, 133",
+   "seat": "131",
+   "phones": {
+    "cell": "(207) 491-4667"
+   },
+   "name": "Russell Black",
+   "chamber": "house",
+   "district": 74,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/22"
+  },
+  "politicians/house-h-landry.html": {
+   "email": "scott.landry@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 129, 130, 131, 133",
+   "seat": "12",
+   "phones": {
+    "home": "(207) 491-9041"
+   },
+   "name": "H. Landry",
+   "chamber": "house",
+   "district": 75,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1374"
+  },
+  "politicians/house-sheila-lyman.html": {
+   "email": "sheila.lyman@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "108",
+   "phones": {
+    "home": "(207) 320-0588"
+   },
+   "name": "Sheila Lyman",
+   "chamber": "house",
+   "district": 76,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1424"
+  },
+  "politicians/house-tammy-schmersal-burgess.html": {
+   "email": "tammy.schmersal-burgess@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "63",
+   "phones": {
+    "home": "(207) 357-7179"
+   },
+   "name": "Tammy Schmersal-Burgess",
+   "chamber": "house",
+   "district": 77,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1483"
+  },
+  "politicians/house-rachel-henderson.html": {
+   "email": "rachel.henderson@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "38",
+   "phones": {
+    "cell": "(207) 381-4237"
+   },
+   "name": "Rachel Henderson",
+   "chamber": "house",
+   "district": 78,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1484"
+  },
+  "politicians/house-michael-lance.html": {
+   "email": "Michael.Lance@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "87",
+   "phones": {
+    "cell": "(207) 577-1022"
+   },
+   "name": "Michael Lance",
+   "chamber": "house",
+   "district": 79,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3125"
+  },
+  "politicians/house-ernest-fitts.html": {
+   "email": "ernest.fitts@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "40",
+   "phones": {
+    "cell": "(207) 890-4437"
+   },
+   "name": "Ernest Fitts",
+   "chamber": "house",
+   "district": 80,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3159"
+  },
+  "politicians/house-christopher-easton.html": {
+   "email": "christopher.easton@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "145",
+   "phones": {
+    "cell": "(207) 329-7854"
+   },
+   "name": "Christopher Easton",
+   "chamber": "house",
+   "district": 81,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3160"
+  },
+  "politicians/house-christopher-lewey.html": {
+   "email": "christopher.lewey@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "114",
+   "phones": {
+    "cell": "(207) 890-4264"
+   },
+   "name": "Christopher Lewey",
+   "chamber": "house",
+   "district": 82,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3161"
+  },
+  "politicians/house-timothy-becker.html": {
+   "email": "timothy.becker@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "32",
+   "phones": {
+    "cell": "(207) 256-4423"
+   },
+   "name": "Timothy Becker",
+   "chamber": "house",
+   "district": 83,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3162"
+  },
+  "politicians/house-mark-walker.html": {
+   "email": "mark.walker@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "85",
+   "phones": {
+    "cell": "(207) 272-2728"
+   },
+   "name": "Mark Walker",
+   "chamber": "house",
+   "district": 84,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1487"
+  },
+  "politicians/house-adrienne-volpe.html": {
+   "email": "adrienne.volpe@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "42",
+   "phones": {
+    "cell": "(207) 636-6160"
+   },
+   "name": "Adrienne Volpe",
+   "chamber": "house",
+   "district": 85,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3163"
+  },
+  "politicians/house-abigail-geer.html": {
+   "email": "abigail.geer@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "115",
+   "name": "Abigail Geer",
+   "chamber": "house",
+   "district": 86,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3164"
+  },
+  "politicians/house-david-boyer.html": {
+   "email": "David.Boyer@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "21",
+   "phones": {
+    "cell": "(207) 274-4633"
+   },
+   "name": "David Boyer",
+   "chamber": "house",
+   "district": 87,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1489"
+  },
+  "politicians/house-dana-staples.html": {
+   "email": "dana.staples@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "92",
+   "phones": {
+    "cell": "(207) 240-1671"
+   },
+   "name": "Dana Staples",
+   "chamber": "house",
+   "district": 88,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3165"
+  },
+  "politicians/house-adam-lee.html": {
+   "email": "Adam.Lee@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "49",
+   "phones": {
+    "cell": "(207) 312-4057"
+   },
+   "name": "Adam Lee",
+   "chamber": "house",
+   "district": 89,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1491"
+  },
+  "politicians/house-pamela-hart.html": {
+   "email": "pamela.hart@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "4",
+   "name": "Pamela Hart",
+   "chamber": "house",
+   "district": 90,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3166"
+  },
+  "politicians/house-jeffrey-timberlake.html": {
+   "email": "jeffrey.timberlake@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 125, 126, 127, 128, 133",
+   "seat": "132",
+   "phones": {
+    "cell": "(207) 754-6000",
+    "home": "(207) 225-6016"
+   },
+   "name": "Jeffrey Timberlake",
+   "chamber": "house",
+   "district": 91,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/52"
+  },
+  "politicians/house-stephen-wood.html": {
+   "email": "stephen.wood@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 125, 126, 127, 128, 131, 132, 133",
+   "seat": "111",
+   "phones": {
+    "cell": "(207) 740-3723"
+   },
+   "name": "Stephen Wood",
+   "chamber": "house",
+   "district": 92,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/40"
+  },
+  "politicians/house-julia-mccabe.html": {
+   "email": "Julia.McCabe@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "97",
+   "phones": {
+    "cell": "(240) 498-9332"
+   },
+   "name": "Julia McCabe",
+   "chamber": "house",
+   "district": 93,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3130"
+  },
+  "politicians/house-scott-harriman.html": {
+   "email": "scott.harriman@legislature.maine.gov",
+   "office_address": "Office of the Clerk of the House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "30",
+   "name": "Scott Harriman",
+   "chamber": "house",
+   "district": 94,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3141"
+  },
+  "politicians/house-kiernan-majerus-collins.html": {
+   "email": "kiernan.majerus-collins@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "98",
+   "phones": {
+    "home": "(207) 513-2885"
+   },
+   "name": "Kiernan Majerus-Collins",
+   "chamber": "house",
+   "district": 95,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3167"
+  },
+  "politicians/house-kerryl-clement.html": {
+   "email": "kerryl.clement@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "37",
+   "phones": {
+    "cell": "(207) 844-3803"
+   },
+   "name": "Kerryl Clement",
+   "chamber": "house",
+   "district": 96,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3168"
+  },
+  "politicians/house-dale-crafts.html": {
+   "email": "dale.crafts@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 124, 125, 126, 127, 133",
+   "seat": "133",
+   "phones": {
+    "cell": "(207) 576-4748"
+   },
+   "name": "Dale Crafts",
+   "chamber": "house",
+   "district": 97,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/199"
+  },
+  "politicians/house-kilton-webb.html": {
+   "email": "kilton.webb@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "148",
+   "phones": {
+    "cell": "(207) 458-0172"
+   },
+   "name": "Kilton Webb",
+   "chamber": "house",
+   "district": 98,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3131"
+  },
+  "politicians/house-cheryl-golek.html": {
+   "email": "Cheryl.Golek@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "75",
+   "phones": {
+    "cell": "(207) 535-9857"
+   },
+   "name": "Cheryl Golek",
+   "chamber": "house",
+   "district": 99,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1494"
+  },
+  "politicians/house-daniel-ankeles.html": {
+   "email": "Daniel.Ankeles@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "91",
+   "phones": {
+    "cell": "(207) 756-3793"
+   },
+   "name": "Daniel Ankeles",
+   "chamber": "house",
+   "district": 100,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1495"
+  },
+  "politicians/house-poppy-arford.html": {
+   "email": "Poppy.Arford@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "116",
+   "name": "Poppy Arford",
+   "chamber": "house",
+   "district": 101,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1421"
+  },
+  "politicians/house-maura-pillsbury.html": {
+   "email": "maura.pillsbury@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "119",
+   "phones": {
+    "cell": "(207) 200-7015"
+   },
+   "name": "Maura Pillsbury",
+   "chamber": "house",
+   "district": 102,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3169"
+  },
+  "politicians/house-karin-orenstein.html": {
+   "email": "karin.orenstein@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "113",
+   "name": "Karin Orenstein",
+   "chamber": "house",
+   "district": 103,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3170"
+  },
+  "politicians/house-r-winslow.html": {
+   "email": "r.winslow@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "65",
+   "phones": {
+    "cell": "(207) 330-5474"
+   },
+   "name": "R. Winslow",
+   "chamber": "house",
+   "district": 104,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3171"
+  },
+  "politicians/house-anne-graham.html": {
+   "email": "anne.graham@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 125, 126, 131, 132, 133",
+   "seat": "56",
+   "phones": {
+    "home": "(207) 370-4414"
+   },
+   "name": "Anne Graham",
+   "chamber": "house",
+   "district": 105,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/259"
+  },
+  "politicians/house-bradley-youngs.html": {
+   "email": "bradley.youngs@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "143",
+   "phones": {
+    "cell": "(207) 254-9027"
+   },
+   "name": "Bradley Youngs",
+   "chamber": "house",
+   "district": 106,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3172"
+  },
+  "politicians/house-joseph-campbell.html": {
+   "email": "joseph.campbell@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "95",
+   "name": "Joseph Campbell",
+   "chamber": "house",
+   "district": 107,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3173"
+  },
+  "politicians/house-parnell-terry.html": {
+   "email": "parnell.terry@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "26",
+   "phones": {
+    "cell": "(207) 318-1740"
+   },
+   "name": "Parnell Terry",
+   "chamber": "house",
+   "district": 108,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3133"
+  },
+  "politicians/house-seven-siegel.html": {
+   "email": "seven.siegel@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "50",
+   "phones": {
+    "cell": "(207) 200-7344"
+   },
+   "name": "Seven Siegel",
+   "chamber": "house",
+   "district": 109,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3174"
+  },
+  "politicians/house-christina-mitchell.html": {
+   "email": "Christina.Mitchell@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "72",
+   "phones": {
+    "home": "(207) 829-6307"
+   },
+   "name": "Christina Mitchell",
+   "chamber": "house",
+   "district": 110,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3135"
+  },
+  "politicians/house-amy-kuhn.html": {
+   "email": "Amy.Kuhn@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "47",
+   "phones": {
+    "cell": "(207) 939-6903"
+   },
+   "name": "Amy Kuhn",
+   "chamber": "house",
+   "district": 111,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1474"
+  },
+  "politicians/house-sean-mahoney.html": {
+   "email": "sean.mahoney@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "127",
+   "phones": {
+    "cell": "(207) 671-0845"
+   },
+   "name": "Sean Mahoney",
+   "chamber": "house",
+   "district": 112,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3175"
+  },
+  "politicians/house-grayson-lookner.html": {
+   "email": "grayson.lookner@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "112",
+   "phones": {
+    "cell": "(207) 200-3860"
+   },
+   "name": "Grayson Lookner",
+   "chamber": "house",
+   "district": 113,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1416"
+  },
+  "politicians/house-april-fournier.html": {
+   "email": "april.fournier@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "53",
+   "phones": {
+    "cell": "(207) 332-6764"
+   },
+   "name": "April Fournier",
+   "chamber": "house",
+   "district": 114,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3176"
+  },
+  "politicians/house-andrew-zarro.html": {
+   "email": "andrew.zarro@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "51",
+   "phones": {
+    "cell": "(207) 272-1575"
+   },
+   "name": "Andrew Zarro",
+   "chamber": "house",
+   "district": 115,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3177"
+  },
+  "politicians/house-samuel-zager.html": {
+   "email": "sam.zager@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "46",
+   "phones": {
+    "cell": "(207) 400-6846"
+   },
+   "name": "Samuel Zager",
+   "chamber": "house",
+   "district": 116,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1418"
+  },
+  "politicians/house-matt-moonen.html": {
+   "email": "Matt.Moonen@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 126, 127, 128, 129, 131, 132, 133",
+   "seat": "1",
+   "name": "Matt Moonen",
+   "chamber": "house",
+   "district": 117,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/118"
+  },
+  "politicians/house-yusuf-yusuf.html": {
+   "email": "Yusuf.Yusuf@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "90",
+   "phones": {
+    "cell": "(207) 415-3438"
+   },
+   "name": "Yusuf Yusuf",
+   "chamber": "house",
+   "district": 118,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3137"
+  },
+  "politicians/house-michael-dixon.html": {
+   "email": "michael.dixon@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "150",
+   "phones": {
+    "cell": "(207) 653-9854"
+   },
+   "name": "Michael Dixon",
+   "chamber": "house",
+   "district": 119,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3178"
+  },
+  "politicians/house-jason-shedlock.html": {
+   "email": "jason.shedlock@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "31",
+   "phones": {
+    "cell": "(207) 518-3844"
+   },
+   "name": "Jason Shedlock",
+   "chamber": "house",
+   "district": 120,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3179"
+  },
+  "politicians/house-lucy-perkins.html": {
+   "email": "lucy.perkins@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "93",
+   "phones": {
+    "cell": "(207) 210-8017"
+   },
+   "name": "Lucy Perkins",
+   "chamber": "house",
+   "district": 121,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3180"
+  },
+  "politicians/house-matthew-beck.html": {
+   "email": "Matthew.Beck@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "149",
+   "phones": {
+    "home": "(207) 799-4025"
+   },
+   "name": "Matthew Beck",
+   "chamber": "house",
+   "district": 122,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1509"
+  },
+  "politicians/house-michelle-boyer.html": {
+   "email": "michelle.boyer@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "77",
+   "phones": {
+    "cell": "(207) 239-6318"
+   },
+   "name": "Michelle Boyer",
+   "chamber": "house",
+   "district": 123,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3138"
+  },
+  "politicians/house-eric-nathanson.html": {
+   "email": "eric.nathanson@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "117",
+   "name": "Eric Nathanson",
+   "chamber": "house",
+   "district": 124,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3181"
+  },
+  "politicians/house-kelly-murphy.html": {
+   "email": "kelly.murphy@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "25",
+   "phones": {
+    "cell": "(207) 318-3215"
+   },
+   "name": "Kelly Murphy",
+   "chamber": "house",
+   "district": 125,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1477"
+  },
+  "politicians/house-drew-gattine.html": {
+   "email": "andrew.gattine@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 126, 127, 128, 129, 131, 132, 133",
+   "seat": "24",
+   "phones": {
+    "cell": "(207) 409-3477"
+   },
+   "name": "Drew Gattine",
+   "chamber": "house",
+   "district": 126,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/68"
+  },
+  "politicians/house-morgan-rielly.html": {
+   "email": "morgan.rielly@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "69",
+   "phones": {
+    "cell": "(207) 228-5767"
+   },
+   "name": "Morgan Rielly",
+   "chamber": "house",
+   "district": 127,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1414"
+  },
+  "politicians/house-suzanne-salisbury.html": {
+   "email": "suzanne.salisbury@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "27",
+   "phones": {
+    "cell": "(207) 899-6863"
+   },
+   "name": "Suzanne Salisbury",
+   "chamber": "house",
+   "district": 128,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1415"
+  },
+  "politicians/house-marshall-archer.html": {
+   "email": "marshall.archer@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "146",
+   "phones": {
+    "cell": "(207) 653-2173"
+   },
+   "name": "Marshall Archer",
+   "chamber": "house",
+   "district": 129,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3139"
+  },
+  "politicians/house-lynn-copeland.html": {
+   "email": "lynn.copeland@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "52",
+   "phones": {
+    "cell": "(207) 712-6776"
+   },
+   "name": "Lynn Copeland",
+   "chamber": "house",
+   "district": 130,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1410"
+  },
+  "politicians/house-robert-kelly.html": {
+   "email": "robert.kelly@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "10",
+   "phones": {
+    "cell": "(207) 229-5107"
+   },
+   "name": "Robert Kelly",
+   "chamber": "house",
+   "district": 131,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3182"
+  },
+  "politicians/house-ryan-fecteau.html": {
+   "email": "ryan.fecteau@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 127, 128, 129, 130, 132, 133",
+   "seat": "Rostrum",
+   "name": "Ryan Fecteau",
+   "chamber": "house",
+   "district": 132,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/63"
+  },
+  "politicians/house-marc-malon.html": {
+   "email": "Marc.Malon@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "135",
+   "phones": {
+    "cell": "(207) 200-6376"
+   },
+   "name": "Marc Malon",
+   "chamber": "house",
+   "district": 133,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1478"
+  },
+  "politicians/house-traci-gere.html": {
+   "email": "Traci.Gere@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "136",
+   "phones": {
+    "cell": "(207) 710-3557"
+   },
+   "name": "Traci Gere",
+   "chamber": "house",
+   "district": 134,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1408"
+  },
+  "politicians/house-lisa-pratt.html": {
+   "email": "lisa.pratt@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "76",
+   "name": "Lisa Pratt",
+   "chamber": "house",
+   "district": 135,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3183"
+  },
+  "politicians/house-john-eder.html": {
+   "email": "John.Eder@legislature.maine.gov",
+   "office_address": "Office of the Clerk of the House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station,, Augusta, ME 04333",
+   "legislative_service": "House: 121, 122, 132, 133",
+   "seat": "19",
+   "phones": {
+    "home": "(207) 283-5729"
+   },
+   "name": "John Eder",
+   "chamber": "house",
+   "district": 136,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/490"
+  },
+  "politicians/house-charles-tilburg.html": {
+   "email": "charles.tilburg@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "29",
+   "phones": {
+    "cell": "(207) 710-7501"
+   },
+   "name": "Charles Tilburg",
+   "chamber": "house",
+   "district": 137,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3184"
+  },
+  "politicians/house-jonathan-kinney.html": {
+   "email": "jonathan.kinney@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 126, 127, 128, 133",
+   "seat": "13",
+   "phones": {
+    "cell": "(207) 205-6666"
+   },
+   "name": "Jonathan Kinney",
+   "chamber": "house",
+   "district": 138,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/95"
+  },
+  "politicians/house-jamie-newton.html": {
+   "email": "jamie.newton@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "83",
+   "name": "Jamie Newton",
+   "chamber": "house",
+   "district": 139,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3185"
+  },
+  "politicians/house-wayne-parry.html": {
+   "email": "wayne.parry@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 125, 126, 127, 128, 130, 131, 132, 133",
+   "seat": "67",
+   "phones": {
+    "home": "(207) 229-5195"
+   },
+   "name": "Wayne Parry",
+   "chamber": "house",
+   "district": 140,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/124"
+  },
+  "politicians/house-marc-boisse.html": {
+   "email": "marc.boisse@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "64",
+   "phones": {
+    "cell": "(207) 459-4642"
+   },
+   "name": "Marc Boisse",
+   "chamber": "house",
+   "district": 141,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3186"
+  },
+  "politicians/house-ayn-hanselmann.html": {
+   "email": "ayn.hanselmann@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "3",
+   "phones": {
+    "cell": "(207) 206-2294"
+   },
+   "name": "Ayn Hanselmann",
+   "chamber": "house",
+   "district": 142,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3187"
+  },
+  "politicians/house-john-henkelman.html": {
+   "email": "john.henkelman@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "70",
+   "phones": {
+    "cell": "(207) 608-9249"
+   },
+   "name": "John Henkelman",
+   "chamber": "house",
+   "district": 143,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3188"
+  },
+  "politicians/house-karen-gerrish.html": {
+   "email": "karen.gerrish@legislature.maine.gov",
+   "office_address": "House Minority Office Room 332, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 127, 128, 133",
+   "seat": "110",
+   "phones": {
+    "cell": "(207) 651-5452"
+   },
+   "name": "Karen Gerrish",
+   "chamber": "house",
+   "district": 144,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/69"
+  },
+  "politicians/house-kristin-davis.html": {
+   "email": "kristin.davis@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "28",
+   "phones": {
+    "cell": "(818) 823-6693"
+   },
+   "name": "Kristin Davis",
+   "chamber": "house",
+   "district": 145,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3189"
+  },
+  "politicians/house-walter-runte.html": {
+   "email": "gerry.runte@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "124",
+   "phones": {
+    "cell": "(207) 361-7143"
+   },
+   "name": "Walter Runte",
+   "chamber": "house",
+   "district": 146,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1470"
+  },
+  "politicians/house-holly-sargent.html": {
+   "email": "Holly.Sargent@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 131, 132, 133",
+   "seat": "34",
+   "phones": {
+    "cell": "(207) 358-4793"
+   },
+   "name": "Holly Sargent",
+   "chamber": "house",
+   "district": 147,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1471"
+  },
+  "politicians/house-marissa-tasker.html": {
+   "email": "marissa.tasker@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "48",
+   "name": "Marissa Tasker",
+   "chamber": "house",
+   "district": 148,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3190"
+  },
+  "politicians/house-mallory-cook.html": {
+   "email": "mallory.cook@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "73",
+   "phones": {
+    "cell": "(207) 708-6586"
+   },
+   "name": "Mallory Cook",
+   "chamber": "house",
+   "district": 149,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3191"
+  },
+  "politicians/house-alexandros-orestis.html": {
+   "email": "alexandros.orestis@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "74",
+   "name": "Alexandros Orestis",
+   "chamber": "house",
+   "district": 150,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3192"
+  },
+  "politicians/house-kristi-mathieson.html": {
+   "email": "kristi.mathieson@legislature.maine.gov",
+   "office_address": "House Majority Office Room 333, State House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 130, 131, 132, 133",
+   "seat": "152",
+   "phones": {
+    "home": "(603) 969-7496"
+   },
+   "name": "Kristi Mathieson",
+   "chamber": "house",
+   "district": 151,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1406"
+  },
+  "politicians/house-anthony-bouchard.html": {
+   "email": "anthony.bouchard@legislature.maine.gov",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "9",
+   "phones": {
+    "cell": "(518) 536-1075"
+   },
+   "name": "Anthony Bouchard",
+   "chamber": "house",
+   "district": null,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3194"
+  },
+  "politicians/house-brian-reynolds.html": {
+   "email": "brian.reynolds@legislature.maine.gov",
+   "office_address": "Office of the Clerk of the House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 132, 133",
+   "seat": "7",
+   "phones": {
+    "cell": "(207) 538-2552"
+   },
+   "name": "Brian Reynolds",
+   "chamber": "house",
+   "district": null,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3140"
+  },
+  "politicians/house-jim-sappier.html": {
+   "email": "james.sappier@legislature.maine.gov",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 133",
+   "seat": "8",
+   "phones": {
+    "cell": "(603) 540-4365"
+   },
+   "name": "Jim Sappier",
+   "chamber": "house",
+   "district": null,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/3193"
+  },
+  "politicians/house-rena-newell.html": {
+   "email": "rena.newell@legislature.maine.gov",
+   "office_address": "Office of the Clerk of the House 2 State House Station Augusta, Maine 04333-0002",
+   "home_address": "2 State House Station, Augusta, ME 04333",
+   "legislative_service": "House: 129, 130, 133",
+   "seat": "6",
+   "phones": {
+    "cell": "(207) 214-1177",
+    "home": "(207) 277-3017"
+   },
+   "name": "Rena Newell",
+   "chamber": "house",
+   "district": null,
+   "source": "https://legislature.maine.gov/house/MemberProfiles/Details/1193"
+  }
+ }
+}

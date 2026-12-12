@@ -27,7 +27,8 @@
    "photo": "assets/members/house/austin-theriault.jpg",
    "map_url": "assets/maps/house-district-1.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-austin-theriault.html"
   },
   {
    "chamber": "house",
@@ -41,7 +42,8 @@
    "photo": "assets/members/house/roger-albert.jpg",
    "map_url": "assets/maps/house-district-2.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-roger-albert.html"
   },
   {
    "chamber": "house",
@@ -55,7 +57,8 @@
    "photo": "assets/members/house/sue-bernard.jpg",
    "map_url": "assets/maps/house-district-3.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-sue-bernard.html"
   },
   {
    "chamber": "house",
@@ -69,7 +72,8 @@
    "photo": "assets/members/house/timothy-guerrette.jpg",
    "map_url": "assets/maps/house-district-4.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-timothy-guerrette.html"
   },
   {
    "chamber": "house",
@@ -83,7 +87,8 @@
    "photo": null,
    "map_url": "assets/maps/house-district-5.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-douglas-carlisle.html"
   },
   {
    "chamber": "house",
@@ -97,7 +102,8 @@
    "photo": "assets/members/house/donald-ardell.jpg",
    "map_url": "assets/maps/house-district-6.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-donald-ardell.html"
   },
   {
    "chamber": "house",
@@ -111,7 +117,8 @@
    "photo": "assets/members/house/jantzen-craine.jpg",
    "map_url": "assets/maps/house-district-7.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-jantzen-craine.html"
   },
   {
    "chamber": "house",
@@ -125,7 +132,8 @@
    "photo": "assets/members/house/tracy-quint.jpg",
    "map_url": "assets/maps/house-district-8.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-tracy-quint.html"
   },
   {
    "chamber": "house",
@@ -139,7 +147,8 @@
    "photo": "assets/members/house/arthur-mingo.jpg",
    "map_url": "assets/maps/house-district-9.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-arthur-mingo.html"
   },
   {
    "chamber": "house",
@@ -153,7 +162,8 @@
    "photo": "assets/members/house/william-tuell.jpg",
    "map_url": "assets/maps/house-district-10.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-william-tuell.html"
   },
   {
    "chamber": "house",
@@ -167,7 +177,8 @@
    "photo": "assets/members/house/tiffany-strout.jpg",
    "map_url": "assets/maps/house-district-11.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-tiffany-strout.html"
   },
   {
    "chamber": "house",
@@ -181,7 +192,8 @@
    "photo": null,
    "map_url": "assets/maps/house-district-12.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-thomas-hart.html"
   },
   {
    "chamber": "house",
@@ -195,7 +207,8 @@
    "photo": "assets/members/house/russell-white.jpg",
    "map_url": "assets/maps/house-district-13.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-russell-white.html"
   },
   {
    "chamber": "house",
@@ -209,7 +222,8 @@
    "photo": "assets/members/house/gary-friedmann.jpg",
    "map_url": "assets/maps/house-district-14.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-gary-friedmann.html"
   },
   {
    "chamber": "house",
@@ -223,7 +237,8 @@
    "photo": "assets/members/house/holly-eaton.jpg",
    "map_url": "assets/maps/house-district-15.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-holly-eaton.html"
   },
   {
    "chamber": "house",
@@ -237,7 +252,8 @@
    "photo": "assets/members/house/nina-milliken.jpg",
    "map_url": "assets/maps/house-district-16.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-nina-milliken.html"
   },
   {
    "chamber": "house",
@@ -251,7 +267,8 @@
    "photo": "assets/members/house/steven-bishop.jpg",
    "map_url": "assets/maps/house-district-17.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-steven-bishop.html"
   },
   {
    "chamber": "house",
@@ -265,7 +282,8 @@
    "photo": "assets/members/house/mathew-mcintyre.jpg",
    "map_url": "assets/maps/house-district-18.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-mathew-mcintyre.html"
   },
   {
    "chamber": "house",
@@ -279,7 +297,8 @@
    "photo": "assets/members/house/richard-campbell.jpg",
    "map_url": "assets/maps/house-district-19.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-richard-campbell.html"
   },
   {
    "chamber": "house",
@@ -293,7 +312,8 @@
    "photo": "assets/members/house/dani-o-halloran.jpg",
    "map_url": "assets/maps/house-district-20.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-dani-o-halloran.html"
   },
   {
    "chamber": "house",
@@ -307,7 +327,8 @@
    "photo": "assets/members/house/ambureen-rana.jpg",
    "map_url": "assets/maps/house-district-21.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-ambureen-rana.html"
   },
   {
    "chamber": "house",
@@ -321,7 +342,8 @@
    "photo": "assets/members/house/laura-supica.jpg",
    "map_url": "assets/maps/house-district-22.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-laura-supica.html"
   },
   {
    "chamber": "house",
@@ -335,7 +357,8 @@
    "photo": "assets/members/house/victoria-kornfield.jpg",
    "map_url": "assets/maps/house-district-23.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-victoria-kornfield.html"
   },
   {
    "chamber": "house",
@@ -349,7 +372,8 @@
    "photo": "assets/members/house/sean-faircloth.jpg",
    "map_url": "assets/maps/house-district-24.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-sean-faircloth.html"
   },
   {
    "chamber": "house",
@@ -363,7 +387,8 @@
    "photo": "assets/members/house/laurie-osher.jpg",
    "map_url": "assets/maps/house-district-25.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-laurie-osher.html"
   },
   {
    "chamber": "house",
@@ -377,7 +402,8 @@
    "photo": "assets/members/house/james-dill.jpg",
    "map_url": "assets/maps/house-district-26.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-james-dill.html"
   },
   {
    "chamber": "house",
@@ -391,7 +417,8 @@
    "photo": null,
    "map_url": "assets/maps/house-district-27.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-david-giles.html"
   },
   {
    "chamber": "house",
@@ -405,7 +432,8 @@
    "photo": "assets/members/house/irene-gifford.jpg",
    "map_url": "assets/maps/house-district-28.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-irene-gifford.html"
   },
   {
    "chamber": "house",
@@ -419,7 +447,8 @@
    "photo": "assets/members/house/nancy-theriault.jpg",
    "map_url": "assets/maps/house-district-29.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-nancy-theriault.html"
   },
   {
    "chamber": "house",
@@ -433,7 +462,8 @@
    "photo": "assets/members/house/james-white.jpg",
    "map_url": "assets/maps/house-district-30.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-james-white.html"
   },
   {
    "chamber": "house",
@@ -447,7 +477,8 @@
    "photo": "assets/members/house/andrew-torbett.jpg",
    "map_url": "assets/maps/house-district-31.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-andrew-torbett.html"
   },
   {
    "chamber": "house",
@@ -461,7 +492,8 @@
    "photo": "assets/members/house/shawn-lancaster.jpg",
    "map_url": "assets/maps/house-district-32.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-shawn-lancaster.html"
   },
   {
    "chamber": "house",
@@ -475,7 +507,8 @@
    "photo": "assets/members/house/kenneth-fredette.jpg",
    "map_url": "assets/maps/house-district-33.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-kenneth-fredette.html"
   },
   {
    "chamber": "house",
@@ -489,7 +522,8 @@
    "photo": "assets/members/house/stacey-guerin.jpg",
    "map_url": "assets/maps/house-district-34.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-stacey-guerin.html"
   },
   {
    "chamber": "house",
@@ -503,7 +537,8 @@
    "photo": "assets/members/house/james-thorne.jpg",
    "map_url": "assets/maps/house-district-35.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-james-thorne.html"
   },
   {
    "chamber": "house",
@@ -517,7 +552,8 @@
    "photo": "assets/members/house/kimberly-haggan.jpg",
    "map_url": "assets/maps/house-district-36.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-kimberly-haggan.html"
   },
   {
    "chamber": "house",
@@ -531,7 +567,8 @@
    "photo": "assets/members/house/reagan-paul.jpg",
    "map_url": "assets/maps/house-district-37.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-reagan-paul.html"
   },
   {
    "chamber": "house",
@@ -545,7 +582,8 @@
    "photo": "assets/members/house/benjamin-hymes.jpg",
    "map_url": "assets/maps/house-district-38.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-benjamin-hymes.html"
   },
   {
    "chamber": "house",
@@ -559,7 +597,8 @@
    "photo": "assets/members/house/madison-cook.jpg",
    "map_url": "assets/maps/house-district-39.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-madison-cook.html"
   },
   {
    "chamber": "house",
@@ -573,7 +612,8 @@
    "photo": "assets/members/house/michael-ray.jpg",
    "map_url": "assets/maps/house-district-40.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-michael-ray.html"
   },
   {
    "chamber": "house",
@@ -587,7 +627,8 @@
    "photo": "assets/members/house/joshua-gerritsen.jpg",
    "map_url": "assets/maps/house-district-41.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-joshua-gerritsen.html"
   },
   {
    "chamber": "house",
@@ -601,7 +642,8 @@
    "photo": "assets/members/house/valli-geiger.jpg",
    "map_url": "assets/maps/house-district-42.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-valli-geiger.html"
   },
   {
    "chamber": "house",
@@ -615,7 +657,8 @@
    "photo": "assets/members/house/rhiannon-hampson.jpg",
    "map_url": "assets/maps/house-district-43.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-rhiannon-hampson.html"
   },
   {
    "chamber": "house",
@@ -629,7 +672,8 @@
    "photo": "assets/members/house/shawn-saindon.jpg",
    "map_url": "assets/maps/house-district-44.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-shawn-saindon.html"
   },
   {
    "chamber": "house",
@@ -643,7 +687,8 @@
    "photo": "assets/members/house/clinton-collamore.jpg",
    "map_url": "assets/maps/house-district-45.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-clinton-collamore.html"
   },
   {
    "chamber": "house",
@@ -657,7 +702,8 @@
    "photo": "assets/members/house/jennifer-mayher.jpg",
    "map_url": "assets/maps/house-district-46.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-jennifer-mayher.html"
   },
   {
    "chamber": "house",
@@ -671,7 +717,8 @@
    "photo": "assets/members/house/wayne-farrin.jpg",
    "map_url": "assets/maps/house-district-47.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-wayne-farrin.html"
   },
   {
    "chamber": "house",
@@ -685,7 +732,8 @@
    "photo": "assets/members/house/charlotte-nutt.jpg",
    "map_url": "assets/maps/house-district-48.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-charlotte-nutt.html"
   },
   {
    "chamber": "house",
@@ -699,7 +747,8 @@
    "photo": "assets/members/house/trent-vellella.jpg",
    "map_url": "assets/maps/house-district-49.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-trent-vellella.html"
   },
   {
    "chamber": "house",
@@ -713,7 +762,8 @@
    "photo": "assets/members/house/david-sinclair.jpg",
    "map_url": "assets/maps/house-district-50.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-david-sinclair.html"
   },
   {
    "chamber": "house",
@@ -727,7 +777,8 @@
    "photo": "assets/members/house/rafael-macias.jpg",
    "map_url": "assets/maps/house-district-51.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-rafael-macias.html"
   },
   {
    "chamber": "house",
@@ -741,7 +792,8 @@
    "photo": "assets/members/house/sally-cluchey.jpg",
    "map_url": "assets/maps/house-district-52.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-sally-cluchey.html"
   },
   {
    "chamber": "house",
@@ -755,7 +807,8 @@
    "photo": "assets/members/house/michael-lemelin.jpg",
    "map_url": "assets/maps/house-district-53.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-michael-lemelin.html"
   },
   {
    "chamber": "house",
@@ -769,7 +822,8 @@
    "photo": "assets/members/house/karen-montell.jpg",
    "map_url": "assets/maps/house-district-54.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-karen-montell.html"
   },
   {
    "chamber": "house",
@@ -783,7 +837,8 @@
    "photo": "assets/members/house/maureen-aucoin.jpg",
    "map_url": "assets/maps/house-district-55.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-maureen-aucoin.html"
   },
   {
    "chamber": "house",
@@ -797,7 +852,8 @@
    "photo": "assets/members/house/randall-greenwood.jpg",
    "map_url": "assets/maps/house-district-56.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-randall-greenwood.html"
   },
   {
    "chamber": "house",
@@ -811,7 +867,8 @@
    "photo": "assets/members/house/tavis-hasenfus.jpg",
    "map_url": "assets/maps/house-district-57.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-tavis-hasenfus.html"
   },
   {
    "chamber": "house",
@@ -825,7 +882,8 @@
    "photo": "assets/members/house/sharon-frost.jpg",
    "map_url": "assets/maps/house-district-58.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-sharon-frost.html"
   },
   {
    "chamber": "house",
@@ -839,7 +897,8 @@
    "photo": "assets/members/house/katrina-ray-saulis.jpg",
    "map_url": "assets/maps/house-district-59.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-katrina-ray-saulis.html"
   },
   {
    "chamber": "house",
@@ -853,7 +912,8 @@
    "photo": "assets/members/house/william-bridgeo.jpg",
    "map_url": "assets/maps/house-district-60.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-william-bridgeo.html"
   },
   {
    "chamber": "house",
@@ -867,7 +927,8 @@
    "photo": "assets/members/house/alicia-collins.jpg",
    "map_url": "assets/maps/house-district-61.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-alicia-collins.html"
   },
   {
    "chamber": "house",
@@ -881,7 +942,8 @@
    "photo": "assets/members/house/katrina-smith.jpg",
    "map_url": "assets/maps/house-district-62.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-katrina-smith.html"
   },
   {
    "chamber": "house",
@@ -895,7 +957,8 @@
    "photo": "assets/members/house/paul-flynn.jpg",
    "map_url": "assets/maps/house-district-63.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-paul-flynn.html"
   },
   {
    "chamber": "house",
@@ -909,7 +972,8 @@
    "photo": "assets/members/house/flavia-debrito.jpg",
    "map_url": "assets/maps/house-district-64.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-flavia-debrito.html"
   },
   {
    "chamber": "house",
@@ -923,7 +987,8 @@
    "photo": "assets/members/house/cassie-julia.jpg",
    "map_url": "assets/maps/house-district-65.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-cassie-julia.html"
   },
   {
    "chamber": "house",
@@ -937,7 +1002,8 @@
    "photo": "assets/members/house/michael-perkins.jpg",
    "map_url": "assets/maps/house-district-66.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-michael-perkins.html"
   },
   {
    "chamber": "house",
@@ -951,7 +1017,8 @@
    "photo": null,
    "map_url": "assets/maps/house-district-67.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-shawn-dixon.html"
   },
   {
    "chamber": "house",
@@ -965,7 +1032,8 @@
    "photo": "assets/members/house/amanda-collamore.jpg",
    "map_url": "assets/maps/house-district-68.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-amanda-collamore.html"
   },
   {
    "chamber": "house",
@@ -979,7 +1047,8 @@
    "photo": "assets/members/house/dean-cray.jpg",
    "map_url": "assets/maps/house-district-69.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-dean-cray.html"
   },
   {
    "chamber": "house",
@@ -993,7 +1062,8 @@
    "photo": "assets/members/house/jennifer-poirier.jpg",
    "map_url": "assets/maps/house-district-70.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-jennifer-poirier.html"
   },
   {
    "chamber": "house",
@@ -1007,7 +1077,8 @@
    "photo": "assets/members/house/jack-ducharme.jpg",
    "map_url": "assets/maps/house-district-71.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-jack-ducharme.html"
   },
   {
    "chamber": "house",
@@ -1021,7 +1092,8 @@
    "photo": "assets/members/house/doug-thomas.jpg",
    "map_url": "assets/maps/house-district-72.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-doug-thomas.html"
   },
   {
    "chamber": "house",
@@ -1035,7 +1107,8 @@
    "photo": "assets/members/house/michael-soboleski.jpg",
    "map_url": "assets/maps/house-district-73.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-michael-soboleski.html"
   },
   {
    "chamber": "house",
@@ -1049,7 +1122,8 @@
    "photo": "assets/members/house/russell-black.jpg",
    "map_url": "assets/maps/house-district-74.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-russell-black.html"
   },
   {
    "chamber": "house",
@@ -1063,7 +1137,8 @@
    "photo": "assets/members/house/h-landry.jpg",
    "map_url": "assets/maps/house-district-75.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-h-landry.html"
   },
   {
    "chamber": "house",
@@ -1077,7 +1152,8 @@
    "photo": "assets/members/house/sheila-lyman.jpg",
    "map_url": "assets/maps/house-district-76.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-sheila-lyman.html"
   },
   {
    "chamber": "house",
@@ -1091,7 +1167,8 @@
    "photo": "assets/members/house/tammy-schmersal-burgess.jpg",
    "map_url": "assets/maps/house-district-77.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-tammy-schmersal-burgess.html"
   },
   {
    "chamber": "house",
@@ -1105,7 +1182,8 @@
    "photo": "assets/members/house/rachel-henderson.jpg",
    "map_url": "assets/maps/house-district-78.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-rachel-henderson.html"
   },
   {
    "chamber": "house",
@@ -1119,7 +1197,8 @@
    "photo": "assets/members/house/michael-lance.jpg",
    "map_url": "assets/maps/house-district-79.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-michael-lance.html"
   },
   {
    "chamber": "house",
@@ -1133,7 +1212,8 @@
    "photo": "assets/members/house/ernest-fitts.jpg",
    "map_url": "assets/maps/house-district-80.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-ernest-fitts.html"
   },
   {
    "chamber": "house",
@@ -1147,7 +1227,8 @@
    "photo": "assets/members/house/christopher-easton.jpg",
    "map_url": "assets/maps/house-district-81.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-christopher-easton.html"
   },
   {
    "chamber": "house",
@@ -1161,7 +1242,8 @@
    "photo": "assets/members/house/christopher-lewey.jpg",
    "map_url": "assets/maps/house-district-82.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-christopher-lewey.html"
   },
   {
    "chamber": "house",
@@ -1175,7 +1257,8 @@
    "photo": "assets/members/house/timothy-becker.jpg",
    "map_url": "assets/maps/house-district-83.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-timothy-becker.html"
   },
   {
    "chamber": "house",
@@ -1189,7 +1272,8 @@
    "photo": "assets/members/house/mark-walker.jpg",
    "map_url": "assets/maps/house-district-84.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-mark-walker.html"
   },
   {
    "chamber": "house",
@@ -1203,7 +1287,8 @@
    "photo": "assets/members/house/adrienne-volpe.jpg",
    "map_url": "assets/maps/house-district-85.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-adrienne-volpe.html"
   },
   {
    "chamber": "house",
@@ -1217,7 +1302,8 @@
    "photo": "assets/members/house/abigail-geer.jpg",
    "map_url": "assets/maps/house-district-86.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-abigail-geer.html"
   },
   {
    "chamber": "house",
@@ -1231,7 +1317,8 @@
    "photo": "assets/members/house/david-boyer.jpg",
    "map_url": "assets/maps/house-district-87.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-david-boyer.html"
   },
   {
    "chamber": "house",
@@ -1245,7 +1332,8 @@
    "photo": "assets/members/house/dana-staples.jpg",
    "map_url": "assets/maps/house-district-88.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-dana-staples.html"
   },
   {
    "chamber": "house",
@@ -1259,7 +1347,8 @@
    "photo": "assets/members/house/adam-lee.jpg",
    "map_url": "assets/maps/house-district-89.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-adam-lee.html"
   },
   {
    "chamber": "house",
@@ -1273,7 +1362,8 @@
    "photo": "assets/members/house/pamela-hart.jpg",
    "map_url": "assets/maps/house-district-90.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-pamela-hart.html"
   },
   {
    "chamber": "house",
@@ -1287,7 +1377,8 @@
    "photo": "assets/members/house/jeffrey-timberlake.jpg",
    "map_url": "assets/maps/house-district-91.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-jeffrey-timberlake.html"
   },
   {
    "chamber": "house",
@@ -1301,7 +1392,8 @@
    "photo": "assets/members/house/stephen-wood.jpg",
    "map_url": "assets/maps/house-district-92.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-stephen-wood.html"
   },
   {
    "chamber": "house",
@@ -1315,7 +1407,8 @@
    "photo": "assets/members/house/julia-mccabe.jpg",
    "map_url": "assets/maps/house-district-93.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-julia-mccabe.html"
   },
   {
    "chamber": "house",
@@ -1329,7 +1422,8 @@
    "photo": "assets/members/house/scott-harriman.jpg",
    "map_url": "assets/maps/house-district-94.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-scott-harriman.html"
   },
   {
    "chamber": "house",
@@ -1343,7 +1437,8 @@
    "photo": "assets/members/house/kiernan-majerus-collins.jpg",
    "map_url": "assets/maps/house-district-95.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-kiernan-majerus-collins.html"
   },
   {
    "chamber": "house",
@@ -1357,7 +1452,8 @@
    "photo": "assets/members/house/kerryl-clement.jpg",
    "map_url": "assets/maps/house-district-96.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-kerryl-clement.html"
   },
   {
    "chamber": "house",
@@ -1371,7 +1467,8 @@
    "photo": "assets/members/house/dale-crafts.jpg",
    "map_url": "assets/maps/house-district-97.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-dale-crafts.html"
   },
   {
    "chamber": "house",
@@ -1385,7 +1482,8 @@
    "photo": "assets/members/house/kilton-webb.jpg",
    "map_url": "assets/maps/house-district-98.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-kilton-webb.html"
   },
   {
    "chamber": "house",
@@ -1399,7 +1497,8 @@
    "photo": "assets/members/house/cheryl-golek.jpg",
    "map_url": "assets/maps/house-district-99.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-cheryl-golek.html"
   },
   {
    "chamber": "house",
@@ -1413,7 +1512,8 @@
    "photo": "assets/members/house/daniel-ankeles.jpg",
    "map_url": "assets/maps/house-district-100.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-daniel-ankeles.html"
   },
   {
    "chamber": "house",
@@ -1427,7 +1527,8 @@
    "photo": "assets/members/house/poppy-arford.jpg",
    "map_url": "assets/maps/house-district-101.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-poppy-arford.html"
   },
   {
    "chamber": "house",
@@ -1441,7 +1542,8 @@
    "photo": "assets/members/house/maura-pillsbury.jpg",
    "map_url": "assets/maps/house-district-102.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-maura-pillsbury.html"
   },
   {
    "chamber": "house",
@@ -1455,7 +1557,8 @@
    "photo": "assets/members/house/karin-orenstein.jpg",
    "map_url": "assets/maps/house-district-103.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-karin-orenstein.html"
   },
   {
    "chamber": "house",
@@ -1469,7 +1572,8 @@
    "photo": "assets/members/house/r-winslow.jpg",
    "map_url": "assets/maps/house-district-104.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-r-winslow.html"
   },
   {
    "chamber": "house",
@@ -1483,7 +1587,8 @@
    "photo": "assets/members/house/anne-graham.jpg",
    "map_url": "assets/maps/house-district-105.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-anne-graham.html"
   },
   {
    "chamber": "house",
@@ -1497,7 +1602,8 @@
    "photo": "assets/members/house/bradley-youngs.jpg",
    "map_url": "assets/maps/house-district-106.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-bradley-youngs.html"
   },
   {
    "chamber": "house",
@@ -1511,7 +1617,8 @@
    "photo": "assets/members/house/joseph-campbell.jpg",
    "map_url": "assets/maps/house-district-107.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-joseph-campbell.html"
   },
   {
    "chamber": "house",
@@ -1525,7 +1632,8 @@
    "photo": "assets/members/house/parnell-terry.jpg",
    "map_url": "assets/maps/house-district-108.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-parnell-terry.html"
   },
   {
    "chamber": "house",
@@ -1539,7 +1647,8 @@
    "photo": "assets/members/house/seven-siegel.jpg",
    "map_url": "assets/maps/house-district-109.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-seven-siegel.html"
   },
   {
    "chamber": "house",
@@ -1553,7 +1662,8 @@
    "photo": "assets/members/house/christina-mitchell.jpg",
    "map_url": "assets/maps/house-district-110.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-christina-mitchell.html"
   },
   {
    "chamber": "house",
@@ -1567,7 +1677,8 @@
    "photo": "assets/members/house/amy-kuhn.jpg",
    "map_url": "assets/maps/house-district-111.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-amy-kuhn.html"
   },
   {
    "chamber": "house",
@@ -1581,7 +1692,8 @@
    "photo": "assets/members/house/sean-mahoney.jpg",
    "map_url": "assets/maps/house-district-112.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-sean-mahoney.html"
   },
   {
    "chamber": "house",
@@ -1595,7 +1707,8 @@
    "photo": "assets/members/house/grayson-lookner.jpg",
    "map_url": "assets/maps/house-district-113.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-grayson-lookner.html"
   },
   {
    "chamber": "house",
@@ -1609,7 +1722,8 @@
    "photo": "assets/members/house/april-fournier.jpg",
    "map_url": "assets/maps/house-district-114.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-april-fournier.html"
   },
   {
    "chamber": "house",
@@ -1623,7 +1737,8 @@
    "photo": "assets/members/house/andrew-zarro.jpg",
    "map_url": "assets/maps/house-district-115.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-andrew-zarro.html"
   },
   {
    "chamber": "house",
@@ -1637,7 +1752,8 @@
    "photo": "assets/members/house/samuel-zager.jpg",
    "map_url": "assets/maps/house-district-116.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-samuel-zager.html"
   },
   {
    "chamber": "house",
@@ -1651,7 +1767,8 @@
    "photo": "assets/members/house/matt-moonen.jpg",
    "map_url": "assets/maps/house-district-117.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-matt-moonen.html"
   },
   {
    "chamber": "house",
@@ -1665,7 +1782,8 @@
    "photo": "assets/members/house/yusuf-yusuf.jpg",
    "map_url": "assets/maps/house-district-118.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-yusuf-yusuf.html"
   },
   {
    "chamber": "house",
@@ -1679,7 +1797,8 @@
    "photo": "assets/members/house/michael-dixon.jpg",
    "map_url": "assets/maps/house-district-119.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-michael-dixon.html"
   },
   {
    "chamber": "house",
@@ -1693,7 +1812,8 @@
    "photo": "assets/members/house/jason-shedlock.jpg",
    "map_url": "assets/maps/house-district-120.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-jason-shedlock.html"
   },
   {
    "chamber": "house",
@@ -1707,7 +1827,8 @@
    "photo": "assets/members/house/lucy-perkins.jpg",
    "map_url": "assets/maps/house-district-121.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-lucy-perkins.html"
   },
   {
    "chamber": "house",
@@ -1721,7 +1842,8 @@
    "photo": "assets/members/house/matthew-beck.jpg",
    "map_url": "assets/maps/house-district-122.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-matthew-beck.html"
   },
   {
    "chamber": "house",
@@ -1735,7 +1857,8 @@
    "photo": "assets/members/house/michelle-boyer.jpg",
    "map_url": "assets/maps/house-district-123.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-michelle-boyer.html"
   },
   {
    "chamber": "house",
@@ -1749,7 +1872,8 @@
    "photo": "assets/members/house/eric-nathanson.jpg",
    "map_url": "assets/maps/house-district-124.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-eric-nathanson.html"
   },
   {
    "chamber": "house",
@@ -1763,7 +1887,8 @@
    "photo": "assets/members/house/kelly-murphy.jpg",
    "map_url": "assets/maps/house-district-125.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-kelly-murphy.html"
   },
   {
    "chamber": "house",
@@ -1777,7 +1902,8 @@
    "photo": "assets/members/house/drew-gattine.jpg",
    "map_url": "assets/maps/house-district-126.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-drew-gattine.html"
   },
   {
    "chamber": "house",
@@ -1791,7 +1917,8 @@
    "photo": "assets/members/house/morgan-rielly.jpg",
    "map_url": "assets/maps/house-district-127.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-morgan-rielly.html"
   },
   {
    "chamber": "house",
@@ -1805,7 +1932,8 @@
    "photo": "assets/members/house/suzanne-salisbury.jpg",
    "map_url": "assets/maps/house-district-128.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-suzanne-salisbury.html"
   },
   {
    "chamber": "house",
@@ -1819,7 +1947,8 @@
    "photo": "assets/members/house/marshall-archer.jpg",
    "map_url": "assets/maps/house-district-129.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-marshall-archer.html"
   },
   {
    "chamber": "house",
@@ -1833,7 +1962,8 @@
    "photo": "assets/members/house/lynn-copeland.jpg",
    "map_url": "assets/maps/house-district-130.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-lynn-copeland.html"
   },
   {
    "chamber": "house",
@@ -1847,7 +1977,8 @@
    "photo": "assets/members/house/robert-kelly.jpg",
    "map_url": "assets/maps/house-district-131.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-robert-kelly.html"
   },
   {
    "chamber": "house",
@@ -1861,7 +1992,8 @@
    "photo": "assets/members/house/ryan-fecteau.jpg",
    "map_url": "assets/maps/house-district-132.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-ryan-fecteau.html"
   },
   {
    "chamber": "house",
@@ -1875,7 +2007,8 @@
    "photo": "assets/members/house/marc-malon.jpg",
    "map_url": "assets/maps/house-district-133.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-marc-malon.html"
   },
   {
    "chamber": "house",
@@ -1889,7 +2022,8 @@
    "photo": "assets/members/house/traci-gere.jpg",
    "map_url": "assets/maps/house-district-134.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-traci-gere.html"
   },
   {
    "chamber": "house",
@@ -1903,7 +2037,8 @@
    "photo": "assets/members/house/lisa-pratt.jpg",
    "map_url": "assets/maps/house-district-135.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-lisa-pratt.html"
   },
   {
    "chamber": "house",
@@ -1917,7 +2052,8 @@
    "photo": "assets/members/house/john-eder.jpg",
    "map_url": "assets/maps/house-district-136.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-john-eder.html"
   },
   {
    "chamber": "house",
@@ -1931,7 +2067,8 @@
    "photo": "assets/members/house/charles-tilburg.jpg",
    "map_url": "assets/maps/house-district-137.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-charles-tilburg.html"
   },
   {
    "chamber": "house",
@@ -1945,7 +2082,8 @@
    "photo": "assets/members/house/jonathan-kinney.jpg",
    "map_url": "assets/maps/house-district-138.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-jonathan-kinney.html"
   },
   {
    "chamber": "house",
@@ -1959,7 +2097,8 @@
    "photo": "assets/members/house/jamie-newton.jpg",
    "map_url": "assets/maps/house-district-139.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-jamie-newton.html"
   },
   {
    "chamber": "house",
@@ -1973,7 +2112,8 @@
    "photo": "assets/members/house/wayne-parry.jpg",
    "map_url": "assets/maps/house-district-140.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-wayne-parry.html"
   },
   {
    "chamber": "house",
@@ -1987,7 +2127,8 @@
    "photo": "assets/members/house/marc-boisse.jpg",
    "map_url": "assets/maps/house-district-141.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-marc-boisse.html"
   },
   {
    "chamber": "house",
@@ -2001,7 +2142,8 @@
    "photo": "assets/members/house/ayn-hanselmann.jpg",
    "map_url": "assets/maps/house-district-142.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-ayn-hanselmann.html"
   },
   {
    "chamber": "house",
@@ -2015,7 +2157,8 @@
    "photo": "assets/members/house/john-henkelman.jpg",
    "map_url": "assets/maps/house-district-143.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-john-henkelman.html"
   },
   {
    "chamber": "house",
@@ -2029,7 +2172,8 @@
    "photo": "assets/members/house/karen-gerrish.jpg",
    "map_url": "assets/maps/house-district-144.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-karen-gerrish.html"
   },
   {
    "chamber": "house",
@@ -2043,7 +2187,8 @@
    "photo": "assets/members/house/kristin-davis.jpg",
    "map_url": "assets/maps/house-district-145.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-kristin-davis.html"
   },
   {
    "chamber": "house",
@@ -2057,7 +2202,8 @@
    "photo": "assets/members/house/walter-runte.jpg",
    "map_url": "assets/maps/house-district-146.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-walter-runte.html"
   },
   {
    "chamber": "house",
@@ -2071,7 +2217,8 @@
    "photo": "assets/members/house/holly-sargent.jpg",
    "map_url": "assets/maps/house-district-147.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-holly-sargent.html"
   },
   {
    "chamber": "house",
@@ -2085,7 +2232,8 @@
    "photo": "assets/members/house/marissa-tasker.jpg",
    "map_url": "assets/maps/house-district-148.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-marissa-tasker.html"
   },
   {
    "chamber": "house",
@@ -2099,7 +2247,8 @@
    "photo": "assets/members/house/mallory-cook.jpg",
    "map_url": "assets/maps/house-district-149.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-mallory-cook.html"
   },
   {
    "chamber": "house",
@@ -2113,7 +2262,8 @@
    "photo": "assets/members/house/alexandros-orestis.jpg",
    "map_url": "assets/maps/house-district-150.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-alexandros-orestis.html"
   },
   {
    "chamber": "house",
@@ -2127,7 +2277,8 @@
    "photo": "assets/members/house/kristi-mathieson.jpg",
    "map_url": "assets/maps/house-district-151.svg",
    "maps_index_url": "https://www.maine.gov/sos/cec/elec/apport/redistricting22/housemaps2021.html",
-   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0"
+   "map_source": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/ArcGIS/rest/services/MaineVotingDistricts2021House/FeatureServer/0",
+   "page": "politicians/house-kristi-mathieson.html"
   },
   {
    "chamber": "house",
@@ -2140,7 +2291,8 @@
    "photo_url": "https://legislature.maine.gov/house/Repository/MemberProfiles/66960961-216e-4bf2-a9f9-27250e85fd04_Bouchard.jpg",
    "photo": "assets/members/house/anthony-bouchard.jpg",
    "map_url": null,
-   "maps_index_url": null
+   "maps_index_url": null,
+   "page": "politicians/house-anthony-bouchard.html"
   },
   {
    "chamber": "house",
@@ -2153,7 +2305,8 @@
    "photo_url": "https://legislature.maine.gov/house/Repository/MemberProfiles/909de2c4-7928-4af4-8767-3f32cbb0fab6_Reynolds-R-2025.jpg",
    "photo": "assets/members/house/brian-reynolds.jpg",
    "map_url": null,
-   "maps_index_url": null
+   "maps_index_url": null,
+   "page": "politicians/house-brian-reynolds.html"
   },
   {
    "chamber": "house",
@@ -2166,7 +2319,8 @@
    "photo_url": "https://legislature.maine.gov/house/Repository/MemberProfiles/_NoPhotoHolder.jpg",
    "photo": null,
    "map_url": null,
-   "maps_index_url": null
+   "maps_index_url": null,
+   "page": "politicians/house-jim-sappier.html"
   },
   {
    "chamber": "house",
@@ -2179,7 +2333,8 @@
    "photo_url": "https://legislature.maine.gov/house/Repository/MemberProfiles/501f836a-f97d-4ede-b1c6-24340f170e46_Newell.jpg",
    "photo": "assets/members/house/rena-newell.jpg",
    "map_url": null,
-   "maps_index_url": null
+   "maps_index_url": null,
+   "page": "politicians/house-rena-newell.html"
   }
  ],
  "senate": [
@@ -2194,7 +2349,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict1.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/daigle-cropped.jpg",
    "photo": "assets/members/senate/lucien-daigle.jpg",
-   "district_towns": "In Aroostook County: Allagash; Ashland; Caribou; Castle Hill; Caswell; Chapman; Connor Township; Cyr Plantation; Eagle Lake; Fort Fairfield; Fort Kent; Frenchville; Garfield Plantation; Grand Isle; Hamlin; Limestone; Madawaska; Mapleton; Masardis; Nashville Plantation; New Canada; New Sweden; Northwest Aroostook UT; Perham; Portage Lake; Saint Agatha; Saint Francis; Saint John Plantation; Square Lake UT; Stockholm; Van Buren; Wade; Wallagrass; Washburn; Westmanland; Winterville Plantation; and Woodland."
+   "district_towns": "In Aroostook County: Allagash; Ashland; Caribou; Castle Hill; Caswell; Chapman; Connor Township; Cyr Plantation; Eagle Lake; Fort Fairfield; Fort Kent; Frenchville; Garfield Plantation; Grand Isle; Hamlin; Limestone; Madawaska; Mapleton; Masardis; Nashville Plantation; New Canada; New Sweden; Northwest Aroostook UT; Perham; Portage Lake; Saint Agatha; Saint Francis; Saint John Plantation; Square Lake UT; Stockholm; Van Buren; Wade; Wallagrass; Washburn; Westmanland; Winterville Plantation; and Woodland.",
+   "page": "politicians/senate-lucien-daigle.html"
   },
   {
    "chamber": "senate",
@@ -2207,7 +2363,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict2.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/stewart-harold-trey-1.jpg",
    "photo": "assets/members/senate/harold-trey-l-stewart-iii.jpg",
-   "district_towns": "In Aroostook County: Amity; Bancroft Township; Blaine; Bridgewater; Central Aroostook UT; Crystal; Dyer Brook; Easton; Glenwood Plantation; Hammond; Haynesville; Hersey; Hodgdon; Houlton; Island Falls; Linneus; Littleton; Ludlow; Macwahoc Plantation; Mars Hill; Merrill; Monticello; Moro Plantation; New Limerick; Oakfield; Orient; Oxbow North Township; Presque Isle; Reed Plantation; Sherman; Smyrna; South Aroostook UT; Westfield; and Weston."
+   "district_towns": "In Aroostook County: Amity; Bancroft Township; Blaine; Bridgewater; Central Aroostook UT; Crystal; Dyer Brook; Easton; Glenwood Plantation; Hammond; Haynesville; Hersey; Hodgdon; Houlton; Island Falls; Linneus; Littleton; Ludlow; Macwahoc Plantation; Mars Hill; Merrill; Monticello; Moro Plantation; New Limerick; Oakfield; Orient; Oxbow North Township; Presque Isle; Reed Plantation; Sherman; Smyrna; South Aroostook UT; Westfield; and Weston.",
+   "page": "politicians/senate-harold-trey-l-stewart-iii.html"
   },
   {
    "chamber": "senate",
@@ -2220,7 +2377,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict3.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/stetkis-cropped.jpg",
    "photo": "assets/members/senate/joel-r-stetkis.jpg",
-   "district_towns": "In Somerset County: Canaan; Detroit; Madison; Norridgewock; Palmyra; Pittsfield; and Skowhegan."
+   "district_towns": "In Somerset County: Canaan; Detroit; Madison; Norridgewock; Palmyra; Pittsfield; and Skowhegan.",
+   "page": "politicians/senate-joel-r-stetkis.html"
   },
   {
    "chamber": "senate",
@@ -2233,7 +2391,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict4.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/perkins-cropped.jpg",
    "photo": "assets/members/senate/chad-r-perkins.jpg",
-   "district_towns": "In Penobscot County: Bradford; Charleston; Corinna; Corinth; Dexter; Exeter; Garland; Glenburn; Hudson; Kenduskeag; and Levant."
+   "district_towns": "In Penobscot County: Bradford; Charleston; Corinna; Corinth; Dexter; Exeter; Garland; Glenburn; Hudson; Kenduskeag; and Levant.",
+   "page": "politicians/senate-chad-r-perkins.html"
   },
   {
    "chamber": "senate",
@@ -2246,7 +2405,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict5.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/caruso-cropped.jpg",
    "photo": "assets/members/senate/elizabeth-m-caruso.jpg",
-   "district_towns": "In Franklin County: Carrabassett Valley; Chesterville; East Central Franklin UT; Farmington; Industry; Kingfield; New Sharon; New Vineyard; Strong; Wilton; and Wyman Township."
+   "district_towns": "In Franklin County: Carrabassett Valley; Chesterville; East Central Franklin UT; Farmington; Industry; Kingfield; New Sharon; New Vineyard; Strong; Wilton; and Wyman Township.",
+   "page": "politicians/senate-elizabeth-m-caruso.html"
   },
   {
    "chamber": "senate",
@@ -2259,7 +2419,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict6.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/faulkingham.jpg",
    "photo": "assets/members/senate/billy-bob-faulkingham.jpg",
-   "district_towns": "In Hancock County: Amherst; Aurora; Central Hancock UT; East Hancock UT; Eastbrook; Franklin; Gouldsboro; Great Pond; Hancock; Mariaville; Northwest Hancock UT; Osborn; Sorrento; Sullivan; Waltham; and Winter Harbor."
+   "district_towns": "In Hancock County: Amherst; Aurora; Central Hancock UT; East Hancock UT; Eastbrook; Franklin; Gouldsboro; Great Pond; Hancock; Mariaville; Northwest Hancock UT; Osborn; Sorrento; Sullivan; Waltham; and Winter Harbor.",
+   "page": "politicians/senate-billy-bob-faulkingham.html"
   },
   {
    "chamber": "senate",
@@ -2272,7 +2433,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict7.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/senator-grohoski-photo-web.jpg",
    "photo": "assets/members/senate/nicole-c-grohoski.jpg",
-   "district_towns": "In Hancock County: Bar Harbor; Blue Hill; Brooklin; Brooksville; Castine; Cranberry Isles; Deer Isle; Ellsworth; Frenchboro; Lamoine; Marshall Island UT; Mount Desert; Orland; Penobscot; Sedgwick; Southwest Harbor; Stonington; Surry; Swan's Island; Tremont; Trenton; and Verona Island."
+   "district_towns": "In Hancock County: Bar Harbor; Blue Hill; Brooklin; Brooksville; Castine; Cranberry Isles; Deer Isle; Ellsworth; Frenchboro; Lamoine; Marshall Island UT; Mount Desert; Orland; Penobscot; Sedgwick; Southwest Harbor; Stonington; Surry; Swan's Island; Tremont; Trenton; and Verona Island.",
+   "page": "politicians/senate-nicole-c-grohoski.html"
   },
   {
    "chamber": "senate",
@@ -2285,7 +2447,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict8.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/tipping-1.jpg",
    "photo": "assets/members/senate/michael-tipping.jpg",
-   "district_towns": "In Penobscot County: Alton; Argyle Township; Burlington; Carroll Plantation; East Central Penobscot UT; Edinburg; Enfield; Greenbush; Howland; Lagrange; Lakeville; Lee; Lincoln; Lowell; Milford; Old Town; Orono; Passadumkeag; Penobscot Indian Island; Prentiss Township; Springfield; Twombly Ridge Township; Veazie; Webster Plantation; Whitney Township; and Winn."
+   "district_towns": "In Penobscot County: Alton; Argyle Township; Burlington; Carroll Plantation; East Central Penobscot UT; Edinburg; Enfield; Greenbush; Howland; Lagrange; Lakeville; Lee; Lincoln; Lowell; Milford; Old Town; Orono; Passadumkeag; Penobscot Indian Island; Prentiss Township; Springfield; Twombly Ridge Township; Veazie; Webster Plantation; Whitney Township; and Winn.",
+   "page": "politicians/senate-michael-tipping.html"
   },
   {
    "chamber": "senate",
@@ -2298,7 +2461,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict9.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/roeder.jpg",
    "photo": "assets/members/senate/amy-j-roeder.jpg",
-   "district_towns": "In Penobscot County: Bangor and Hermon."
+   "district_towns": "In Penobscot County: Bangor and Hermon.",
+   "page": "politicians/senate-amy-j-roeder.html"
   },
   {
    "chamber": "senate",
@@ -2311,7 +2475,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict10.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/haggan-david.jpg",
    "photo": "assets/members/senate/david-g-haggan.jpg",
-   "district_towns": "In Hancock County: Bucksport; Dedham; and Otis."
+   "district_towns": "In Hancock County: Bucksport; Dedham; and Otis.",
+   "page": "politicians/senate-david-g-haggan.html"
   },
   {
    "chamber": "senate",
@@ -2324,7 +2489,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict11.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/chipcurry-web-1024x683.jpg",
    "photo": "assets/members/senate/glenn-chip-curry.jpg",
-   "district_towns": "All of Waldo County."
+   "district_towns": "All of Waldo County.",
+   "page": "politicians/senate-glenn-chip-curry.html"
   },
   {
    "chamber": "senate",
@@ -2337,7 +2503,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict12.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/matlack-1.jpg",
    "photo": "assets/members/senate/anne-h-matlack.jpg",
-   "district_towns": "In Knox County: Appleton; Camden; Criehaven UT; Cushing; Friendship; Hope; Matinicus Isle Plantation; Muscle Ridge Islands UT; North Haven; Owls Head; Rockland; Rockport; Saint George; South Thomaston; Thomaston; Union; Vinalhaven; and Warren."
+   "district_towns": "In Knox County: Appleton; Camden; Criehaven UT; Cushing; Friendship; Hope; Matinicus Isle Plantation; Muscle Ridge Islands UT; North Haven; Owls Head; Rockland; Rockport; Saint George; South Thomaston; Thomaston; Union; Vinalhaven; and Warren.",
+   "page": "politicians/senate-anne-h-matlack.html"
   },
   {
    "chamber": "senate",
@@ -2350,7 +2517,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict13.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/reny-2.jpg",
    "photo": "assets/members/senate/cameron-d-reny.jpg",
-   "district_towns": "In Lincoln County: Alna; Boothbay; Boothbay Harbor; Bremen; Bristol; Damariscotta; Edgecomb; Hibberts Gore; Jefferson; Louds Island UT; Monhegan Plantation; Newcastle; Nobleboro; Somerville; South Bristol; Southport; Waldoboro; Westport Island; Whitefield; and Wiscasset."
+   "district_towns": "In Lincoln County: Alna; Boothbay; Boothbay Harbor; Bremen; Bristol; Damariscotta; Edgecomb; Hibberts Gore; Jefferson; Louds Island UT; Monhegan Plantation; Newcastle; Nobleboro; Somerville; South Bristol; Southport; Waldoboro; Westport Island; Whitefield; and Wiscasset.",
+   "page": "politicians/senate-cameron-d-reny.html"
   },
   {
    "chamber": "senate",
@@ -2363,7 +2531,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict14.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/hickman-1024x1024.jpg",
    "photo": "assets/members/senate/craig-v-hickman.jpg",
-   "district_towns": "In Kennebec County: Chelsea; Farmingdale; Gardiner; Hallowell; Manchester; Monmouth; Pittston; Randolph; Readfield; Wayne; West Gardiner; and Winthrop."
+   "district_towns": "In Kennebec County: Chelsea; Farmingdale; Gardiner; Hallowell; Manchester; Monmouth; Pittston; Randolph; Readfield; Wayne; West Gardiner; and Winthrop.",
+   "page": "politicians/senate-craig-v-hickman.html"
   },
   {
    "chamber": "senate",
@@ -2376,7 +2545,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict15.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/heath-1.jpg",
    "photo": "assets/members/senate/amanda-a-heath.jpg",
-   "district_towns": "In Kennebec County: Augusta; Belgrade; China; Mount Vernon; Sidney; and Vassalboro."
+   "district_towns": "In Kennebec County: Augusta; Belgrade; China; Mount Vernon; Sidney; and Vassalboro.",
+   "page": "politicians/senate-amanda-a-heath.html"
   },
   {
    "chamber": "senate",
@@ -2389,7 +2559,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict16.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/moore-3.jpg",
    "photo": "assets/members/senate/patric-a-moore.jpg",
-   "district_towns": "In Kennebec County: Albion; Oakland; Waterville; and Winslow."
+   "district_towns": "In Kennebec County: Albion; Oakland; Waterville; and Winslow.",
+   "page": "politicians/senate-patric-a-moore.html"
   },
   {
    "chamber": "senate",
@@ -2402,7 +2573,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict17.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/mason-1.jpg",
    "photo": "assets/members/senate/rick-g-mason.jpg",
-   "district_towns": "In Androscoggin County: Greene; Leeds; Lisbon; Livermore; Livermore Falls; Sabattus; Turner; and Wales."
+   "district_towns": "In Androscoggin County: Greene; Leeds; Lisbon; Livermore; Livermore Falls; Sabattus; Turner; and Wales.",
+   "page": "politicians/senate-rick-g-mason.html"
   },
   {
    "chamber": "senate",
@@ -2415,7 +2587,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict18.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/bosworth.jpg",
    "photo": "assets/members/senate/elizabeth-d-bosworth.jpg",
-   "district_towns": "In Oxford County: Brownfield; Denmark; Fryeburg; Hebron; Norway; Otisfield; Oxford; Paris; Sweden; and Waterford."
+   "district_towns": "In Oxford County: Brownfield; Denmark; Fryeburg; Hebron; Norway; Otisfield; Oxford; Paris; Sweden; and Waterford.",
+   "page": "politicians/senate-elizabeth-d-bosworth.html"
   },
   {
    "chamber": "senate",
@@ -2428,7 +2601,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict19.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/martin-joseph-1-1.jpg",
    "photo": "assets/members/senate/joseph-e-martin.jpg",
-   "district_towns": "In Oxford County: Andover; Bethel; Buckfield; Byron; Canton; Dixfield; Gilead; Greenwood; Hanover; Hartford; Lincoln Plantation; Lovell; Magalloway Plantation; Mexico; Milton Township; Newry; North Oxford UT; Peru; Roxbury; Rumford; South Oxford UT; Stoneham; Stow; Sumner; Upton; West Paris; and Woodstock."
+   "district_towns": "In Oxford County: Andover; Bethel; Buckfield; Byron; Canton; Dixfield; Gilead; Greenwood; Hanover; Hartford; Lincoln Plantation; Lovell; Magalloway Plantation; Mexico; Milton Township; Newry; North Oxford UT; Peru; Roxbury; Rumford; South Oxford UT; Stoneham; Stow; Sumner; Upton; West Paris; and Woodstock.",
+   "page": "politicians/senate-joseph-e-martin.html"
   },
   {
    "chamber": "senate",
@@ -2441,7 +2615,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict20.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/scott.jpg",
    "photo": "assets/members/senate/michael-r-scott.jpg",
-   "district_towns": "In Androscoggin County: Auburn; Durham; and Poland."
+   "district_towns": "In Androscoggin County: Auburn; Durham; and Poland.",
+   "page": "politicians/senate-michael-r-scott.html"
   },
   {
    "chamber": "senate",
@@ -2454,7 +2629,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict21.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/cox.jpg",
    "photo": "assets/members/senate/shanna-cox.jpg",
-   "district_towns": "In Androscoggin County: Lewiston."
+   "district_towns": "In Androscoggin County: Lewiston.",
+   "page": "politicians/senate-shanna-cox.html"
   },
   {
    "chamber": "senate",
@@ -2467,7 +2643,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict22.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/pomerleau.jpg",
    "photo": "assets/members/senate/kimberly-pomerleau.jpg",
-   "district_towns": "In Cumberland County: Baldwin; Naples; Sebago; and Standish."
+   "district_towns": "In Cumberland County: Baldwin; Naples; Sebago; and Standish.",
+   "page": "politicians/senate-kimberly-pomerleau.html"
   },
   {
    "chamber": "senate",
@@ -2480,7 +2657,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict23.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/daughtry-matthea-2.jpg",
    "photo": "assets/members/senate/matthea-e-l-daughtry.jpg",
-   "district_towns": "In Cumberland County: Brunswick; Chebeague Island; Freeport; Harpswell; Pownal; and part of Yarmouth."
+   "district_towns": "In Cumberland County: Brunswick; Chebeague Island; Freeport; Harpswell; Pownal; and part of Yarmouth.",
+   "page": "politicians/senate-matthea-e-l-daughtry.html"
   },
   {
    "chamber": "senate",
@@ -2493,7 +2671,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict24.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/tepler-denise.jpg",
    "photo": "assets/members/senate/denise-tepler.jpg",
-   "district_towns": "All of Sagadahoc County: Arrowsic; Bath; Bowdoin; Bowdoinham; Georgetown; Perkins; Phippsburg; Richmond; Topsham; West Bath; and Woolwich."
+   "district_towns": "All of Sagadahoc County: Arrowsic; Bath; Bowdoin; Bowdoinham; Georgetown; Perkins; Phippsburg; Richmond; Topsham; West Bath; and Woolwich.",
+   "page": "politicians/senate-denise-tepler.html"
   },
   {
    "chamber": "senate",
@@ -2506,7 +2685,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict25.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/pierce-web-748x1024.jpg",
    "photo": "assets/members/senate/teresa-s-pierce.jpg",
-   "district_towns": "In Cumberland County: Cumberland; Falmouth; Gray; North Yarmouth; and part of Long Island; and part of Yarmouth."
+   "district_towns": "In Cumberland County: Cumberland; Falmouth; Gray; North Yarmouth; and part of Long Island; and part of Yarmouth.",
+   "page": "politicians/senate-teresa-s-pierce.html"
   },
   {
    "chamber": "senate",
@@ -2519,7 +2699,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict26.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/nangle.jpg",
    "photo": "assets/members/senate/timothy-e-nangle.jpg",
-   "district_towns": "In Cumberland County: Casco; Frye Island; Raymond; Windham; and part of Westbrook."
+   "district_towns": "In Cumberland County: Casco; Frye Island; Raymond; Windham; and part of Westbrook.",
+   "page": "politicians/senate-timothy-e-nangle.html"
   },
   {
    "chamber": "senate",
@@ -2532,7 +2713,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict27.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/duson-3.jpg",
    "photo": "assets/members/senate/jill-c-duson.jpg",
-   "district_towns": "In Cumberland County: part of Portland; and part of Westbrook."
+   "district_towns": "In Cumberland County: part of Portland; and part of Westbrook.",
+   "page": "politicians/senate-jill-c-duson.html"
   },
   {
    "chamber": "senate",
@@ -2545,7 +2727,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict28.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/talotross-rachel.jpg",
    "photo": "assets/members/senate/rachel-talbot-ross.jpg",
-   "district_towns": "In Cumberland County: part of Portland; and part of Long Island."
+   "district_towns": "In Cumberland County: part of Portland; and part of Long Island.",
+   "page": "politicians/senate-rachel-talbot-ross.html"
   },
   {
    "chamber": "senate",
@@ -2558,7 +2741,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict29.png",
    "photo_url": null,
    "photo": null,
-   "district_towns": null
+   "district_towns": null,
+   "page": null
   },
   {
    "chamber": "senate",
@@ -2571,7 +2755,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict30.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/warren.jpg",
    "photo": "assets/members/senate/sophia-b-warren.jpg",
-   "district_towns": "In Cumberland County: Gorham; and part of Scarborough."
+   "district_towns": "In Cumberland County: Gorham; and part of Scarborough.",
+   "page": "politicians/senate-sophia-b-warren.html"
   },
   {
    "chamber": "senate",
@@ -2584,7 +2769,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict31.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/bailey-donna-8.jpg",
    "photo": "assets/members/senate/donna-bailey.jpg",
-   "district_towns": "In York County: Buxton; Old Orchard Beach; and Saco."
+   "district_towns": "In York County: Buxton; Old Orchard Beach; and Saco.",
+   "page": "politicians/senate-donna-bailey.html"
   },
   {
    "chamber": "senate",
@@ -2597,7 +2783,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict32.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/ingwersen-1024x1024.jpg",
    "photo": "assets/members/senate/henry-l-ingwersen.jpg",
-   "district_towns": "In York County: Arundel; Biddeford; Dayton; Hollis; and Lyman."
+   "district_towns": "In York County: Arundel; Biddeford; Dayton; Hollis; and Lyman.",
+   "page": "politicians/senate-henry-l-ingwersen.html"
   },
   {
    "chamber": "senate",
@@ -2610,7 +2797,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict33.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/harrington-matt.jpg",
    "photo": "assets/members/senate/matthew-a-harrington.jpg",
-   "district_towns": "In York County: Alfred; Lebanon; Sanford; and Waterboro."
+   "district_towns": "In York County: Alfred; Lebanon; Sanford; and Waterboro.",
+   "page": "politicians/senate-matthew-a-harrington.html"
   },
   {
    "chamber": "senate",
@@ -2623,7 +2811,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict34.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/sayre.jpg",
    "photo": "assets/members/senate/daniel-r-sayre.jpg",
-   "district_towns": "In York County: Berwick; Cape Porpoise; Kennebunk; Kennebunkport; North Berwick; and Wells."
+   "district_towns": "In York County: Berwick; Cape Porpoise; Kennebunk; Kennebunkport; North Berwick; and Wells.",
+   "page": "politicians/senate-daniel-r-sayre.html"
   },
   {
    "chamber": "senate",
@@ -2636,7 +2825,8 @@
    "map_url": "https://legislature.maine.gov/uploads/visual_edit/senatedistrict35.png",
    "photo_url": "https://legislature.maine.gov/uploads/visual_edit/meyer-1.jpg",
    "photo": "assets/members/senate/michele-meyer.jpg",
-   "district_towns": "In York County: Eliot; Kittery; Ogunquit; South Berwick; and York."
+   "district_towns": "In York County: Eliot; Kittery; Ogunquit; South Berwick; and York.",
+   "page": "politicians/senate-michele-meyer.html"
   }
  ],
  "maps": {

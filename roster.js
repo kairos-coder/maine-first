@@ -11,9 +11,13 @@
     const img = m.photo ? `<img loading="lazy" src="${m.photo}" alt="${m.name}">` : '<div class="no-photo">No photo</div>';
     const where = m.town || m.county || '';
     const map = m.map_url ? `<a href="${m.map_url}">District map</a>` : m.maps_index_url ? `<a href="${m.maps_index_url}">District maps</a>` : '';
-    return `<article class="member ${cls}">${img}<h3>${m.name}</h3>
+    const page = m.page || null;
+    const pic = page ? `<a href="${page}" aria-label="${m.name} — Maine First profile">${img}</a>` : img;
+    const name = page ? `<a href="${page}">${m.name}</a>` : m.name;
+    const mine = page ? `<a href="${page}">Maine First profile</a> · ` : '';
+    return `<article class="member ${cls}">${pic}<h3>${name}</h3>
       <p>${m.chamber === 'senate' ? 'Senate' : 'House'}${m.district ? ' District ' + m.district : ' · Tribal'} · ${m.party || '—'}${where ? ' · ' + where : ''}</p>
-      <p><a href="${m.profile_url}">Official profile</a>${map ? ' · ' + map : ''}</p></article>`;
+      <p>${mine}<a href="${m.profile_url}">Official profile</a>${map ? ' · ' + map : ''}</p></article>`;
   }
   function render() {
     const term = (q.value || '').toLowerCase();

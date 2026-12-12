@@ -12,6 +12,7 @@ table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #ccc;pad
 .member.rep{border-color:#cb1414}.member.dem{border-color:#2456a6}
 .member img{width:100%;height:150px;object-fit:cover;object-position:top}
 .member h3{font-size:1rem;margin:.4rem 0}.member p{font-size:.85rem;margin:.2rem 0}
+.member>a{display:block}.member h3 a{color:inherit;text-decoration:none}.member h3 a:hover{text-decoration:underline}
 .no-photo{height:150px;display:grid;place-items:center;background:#ddd}
 
 .comp-chart{min-height:200px;border:2px solid #101010;background:#fcfbf9;margin:.6rem 0;padding:.4rem}
