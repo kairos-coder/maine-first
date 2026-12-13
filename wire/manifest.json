@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-12T23:45:46+00:00",
-  "status": "Wire updated 2026-12-12T23:45:46+00:00 · 28 events from 30 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 28,
+  "built": "2026-12-13T12:05:38+00:00",
+  "status": "Wire updated 2026-12-13T12:05:38+00:00 · 30 events from 30 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 30,
   "total_items": 30,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -16,6 +16,15 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "c376acb04387",
+      "title": "Home sales in Portland area expected to slow in 2027, while prices rise",
+      "source": "Maine Public",
+      "section": "Land & Sea",
+      "published": "2026-12-13T11:00:00+00:00",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-13/home-sales-in-portland-area-expected-to-slow-in-2027-while-prices-rise",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "016677739d38",
       "title": "Ludlow officials tight-lipped as residents seek recall of entire select board",
       "source": "Maine Public",
@@ -25,20 +34,121 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e6bc554d4fbb",
-      "title": "Windham officials investigate nearly $2M in financial errors dating back years",
-      "source": "Maine Public",
+      "dedupe_key": "696aa90b09e1",
+      "title": "Low-budget Christmas decorations and a squirrel conspiracy | Column",
+      "source": "Sun Journal",
+      "section": "Budget & Taxes",
+      "published": "2026-12-13T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/13/low-budget-christmas-decorations-and-a-squirrel-conspiracy-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0c354e5c0305",
+      "title": "Family of backcountry skier killed in California avalanche files lawsuit against guides",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-13T04:03:32+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/12/nation/family-of-backcountry-skier-killed-in-california-avalanche-files-lawsuit-against-guides/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e8eeaf50bb22",
+      "title": "Meet Maine’s unpaid army of citizen scientists",
+      "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-11T17:52:08+00:00",
-      "url": "https://www.mainepublic.org/maine/2026-12-11/windham-officials-investigate-nearly-2m-in-financial-errors-dating-back-years",
-      "also_covered_by": [
-        {
-          "source": "Portland Press Herald",
-          "title": "Windham investigates nearly $2 million in financial errors made over 8 years",
-          "url": "https://www.pressherald.com/2026/12/11/windham-investigates-financial-errors-overpayments/",
-          "published": "2026-12-11T21:40:23+00:00"
-        }
-      ]
+      "published": "2026-12-13T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/13/meet-maines-unpaid-army-of-citizen-scientists/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "78eb07cd45ba",
+      "title": "Single mom, amazed by her kids’ generosity, hopes Press Herald Toy Fund can bring them joy",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-13T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/13/single-mom-amazed-by-her-kids-generosity-hopes-press-herald-toy-fund-can-bring-them-joy/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d25bfc86d594",
+      "title": "Pilot program to help inmates return to society breaks ground in historic Auburn house",
+      "source": "Sun Journal",
+      "section": "Legislature",
+      "published": "2026-12-13T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/13/pacos-place-breaks-ground-in-auburn-to-help-inmates-return-to-society-and-be-successful/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1b9d153e540b",
+      "title": "Angel’s Wing in Lisbon asking for aid | Sun Spots",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-13T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/13/angels-wing-in-lisbon-asking-for-aid-sun-spots/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8b741bd738db",
+      "title": "Questions go unanswered on Anson-Madison fluoride overfeed | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-13T09:43:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/13/questions-go-unanswered-on-anson-madison-fluoride-overfeed-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5fc3a2bce1f5",
+      "title": "Warren Buffett was wrong to lend support to abortion | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-13T09:42:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/13/warren-buffett-was-wrong-to-lend-support-to-abortion-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fe318c0b9ff1",
+      "title": "Proposed Jay data center would power AI company backed by Google and Blackstone",
+      "source": "Bangor Daily News",
+      "section": "Energy",
+      "published": "2026-12-13T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/13/mainefocus/mainefocus-environment/jay-data-center-ai-company-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "28c31e4d0570",
+      "title": "Saying goodbye to Maine’s deer season",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-13T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/13/outdoors/outdoors-contributors/saying-goodbye-to-maines-deer-season-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3742adca3d7e",
+      "title": "Susan Collins is helping to protect our elections | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-13T09:34:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/13/susan-collins-is-helping-to-protect-our-elections-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e2f8b25ffa94",
+      "title": "Maternal healthcare in Maine requires careful intervention | Opinion",
+      "source": "Central Maine",
+      "section": "Health",
+      "published": "2026-12-13T09:30:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/13/maternal-healthcare-in-maine-requires-intervention-now-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "dd550f063436",
+      "title": "Half a world away in Ukraine, a sound Maine knows well | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-13T09:09:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/13/half-a-world-away-in-ukraine-a-sound-maine-knows-well-opinion/",
+      "also_covered_by": []
     },
     {
       "dedupe_key": "566630cdf2c6",
@@ -56,103 +166,15 @@
       "section": "Maine",
       "published": "2026-12-12T23:01:32+00:00",
       "url": "https://www.bangordailynews.com/2026/12/12/midcoast/midcoast-police-courts/search-missing-scallop-diver-vinalhaven/",
-      "also_covered_by": [
-        {
-          "source": "Sun Journal",
-          "title": "Officials searching for Vinalhaven scallop diver who failed to surface Saturday",
-          "url": "https://www.sunjournal.com/2026/12/12/officials-searching-for-vinalhaven-scallop-diver-who-failed-to-surface-saturday/",
-          "published": "2026-12-12T22:02:26+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "6655210c081e",
-      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-12T20:25:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/12/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c1d600d54634",
-      "title": "Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-12T18:52:43+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/12/nation/milwaukee-mosque-urges-members-not-to-give-in-to-fear-as-it-opens-doors-a-day-after-deadly-attack/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e108b323ba12",
-      "title": "High schools Saturday: Lawrence boys basketball turns back Skowhegan",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-12T22:12:58+00:00",
-      "url": "https://www.centralmaine.com/2026/12/12/high-schools-saturday-lawrence-boys-basketball-turns-back-skowhegan/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3c9f38236701",
-      "title": "Who can alleviate Maine women’s stress? Maine men. | Victoria Hugo-Vidal",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-12T22:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/12/who-can-alleviate-maine-womens-stress-maine-men-victoria-hugo-vidal/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "554d3c2a3718",
-      "title": "Another rainstorm to hit Maine in coming days with chance of snow next weekend",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-12T20:38:24+00:00",
-      "url": "https://www.sunjournal.com/2026/12/12/another-rainstorm-to-hit-maine-in-coming-days-with-chance-of-snow-next-weekend/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1440e428581f",
-      "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-12T18:22:57+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/12/nation/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "738eeffdb3bc",
-      "title": "Bruins lose Zadorov, fall to Devils",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-12T21:19:21+00:00",
-      "url": "https://www.centralmaine.com/2026/12/12/bruins-lose-zadorov-fall-to-devils/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "39367f7aa51c",
-      "title": "Cony boys basketball tops rival Gardiner to continue hot start",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-12T21:03:48+00:00",
-      "url": "https://www.centralmaine.com/2026/12/12/cony-boys-basketball-tops-rival-gardiner-to-continue-hot-start/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f1165cfadd83",
-      "title": "Maine men’s basketball falls to Boston University",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-12T20:09:47+00:00",
-      "url": "https://www.centralmaine.com/2026/12/12/maine-mens-basketball-falls-to-boston-university/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0a30594298fc",
-      "title": "More than 100 immigration cases that ended in October resulted in removal orders for Maine residents",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-11T22:37:34+00:00",
-      "url": "https://www.sunjournal.com/2026/12/11/more-than-100-immigration-cases-closed-in-october-resulted-in-removals-of-maine-residents/",
+      "dedupe_key": "271658d88184",
+      "title": "Investment firm doesn’t want to pay Maine $28M in taxes",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-11T14:27:36+00:00",
+      "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
       "also_covered_by": []
     },
     {
@@ -174,24 +196,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "603a76d3fd9c",
-      "title": "Lewiston’s mayoral candidates speak on the issues ahead of Tuesday’s runoff election",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-12T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/12/lewistons-mayoral-candidates-speak-on-the-issues-ahead-of-tuesdays-runoff-election/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "12ba26550642",
-      "title": "Maine mom seeks Press Herald Toy Fund help to make Christmas magical for 2-year-old daughter",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-12T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/12/maine-mom-seeks-press-herald-toy-fund-help-to-make-christmas-magical-for-2-year-old-daughter/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "b3a2f3c21197",
       "title": "$39 Million in Revenue, a Dead Employee and a $6,620 Fine: Portland Group Home Raises New Questions About Maine’s Mental Health System",
       "source": "The Maine Wire",
@@ -201,30 +205,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "271658d88184",
-      "title": "Investment firm doesn’t want to pay Maine $28M in taxes",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-11T14:27:36+00:00",
-      "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "980af0ecf158",
-      "title": "A CMP transmission line project is getting pushback in Greater Portland. Here’s what you need to know.",
-      "source": "Portland Press Herald",
-      "section": "Energy",
-      "published": "2026-12-10T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/10/a-cmp-transmission-line-project-is-getting-pushback-in-greater-portland-heres-what-you-need-to-know/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "e63e08e9df27",
       "title": "Secretary of education talks Title IX, technical learning in visit to Biddeford school",
       "source": "Portland Press Herald",
       "section": "Maine",
       "published": "2026-12-11T21:55:18+00:00",
       "url": "https://www.pressherald.com/2026/12/11/secretary-of-education-talks-title-ix-technical-learning-in-visit-to-biddeford-school/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1eb0090198a0",
+      "title": "Windham investigates nearly $2 million in financial errors made over 8 years",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-11T21:40:23+00:00",
+      "url": "https://www.pressherald.com/2026/12/11/windham-investigates-financial-errors-overpayments/",
       "also_covered_by": []
     },
     {
@@ -270,6 +265,15 @@
       "section": "Land & Sea",
       "published": "2026-12-11T17:21:12+00:00",
       "url": "https://www.pressherald.com/2026/12/11/portlands-merrill-auditorium-to-close-for-five-months/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e30ef1c1dc85",
+      "title": "Biddeford parking garage subscription rates could increase next year",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-11T17:03:59+00:00",
+      "url": "https://www.pressherald.com/2026/12/11/biddeford-parking-garage-subscription-rates-could-increase-next-year/",
       "also_covered_by": []
     }
   ]
