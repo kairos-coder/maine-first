@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:45:46+00:00",
+  "updated": "2026-12-13T03:51:24+00:00",
   "splash": {
     "title": "Maine DEP pitches 'streamlined' permitting for schools, housing, solar",
     "url": "https://www.mainepublic.org/business-and-economy/2026-12-10/maine-dep-pitches-streamlined-permitting-for-schools-housing-solar",
@@ -20,6 +20,12 @@
       "published": "2026-12-11T17:52:08+00:00"
     },
     {
+      "title": "Mariners make it two straight in Norfolk",
+      "url": "https://www.centralmaine.com/2026/12/12/mariners-make-it-two-straight-in-norfolk/",
+      "source": "Central Maine",
+      "published": "2026-12-13T03:03:53+00:00"
+    },
+    {
       "title": "BU men’s basketball uses strong second half to coast to victory over UMaine",
       "url": "https://www.bangordailynews.com/2026/12/12/sports/college-basketball/bu-mens-basketball-uses-strong-second-half-to-coast-to-victory-over-umaine/",
       "source": "Bangor Daily News",
@@ -30,6 +36,12 @@
       "url": "https://www.bangordailynews.com/2026/12/12/midcoast/midcoast-police-courts/search-missing-scallop-diver-vinalhaven/",
       "source": "Bangor Daily News",
       "published": "2026-12-12T23:01:32+00:00"
+    },
+    {
+      "title": "Maine Celtics salvage split with Greensboro",
+      "url": "https://www.centralmaine.com/2026/12/12/maine-celtics-salvage-split-with-greensboro/",
+      "source": "Central Maine",
+      "published": "2026-12-13T02:20:25+00:00"
     },
     {
       "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
@@ -50,6 +62,18 @@
       "published": "2026-12-12T18:52:43+00:00"
     },
     {
+      "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
+      "url": "https://www.bangordailynews.com/2026/12/12/nation/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-12T18:22:57+00:00"
+    },
+    {
+      "title": "Another rainstorm to hit Maine in coming days with chance of snow next weekend",
+      "url": "https://www.sunjournal.com/2026/12/12/another-rainstorm-to-hit-maine-in-coming-days-with-chance-of-snow-next-weekend/",
+      "source": "Sun Journal",
+      "published": "2026-12-12T20:38:24+00:00"
+    },
+    {
       "title": "High schools Saturday: Lawrence boys basketball turns back Skowhegan",
       "url": "https://www.centralmaine.com/2026/12/12/high-schools-saturday-lawrence-boys-basketball-turns-back-skowhegan/",
       "source": "Central Maine",
@@ -62,40 +86,34 @@
       "published": "2026-12-12T22:00:00+00:00"
     },
     {
-      "title": "Another rainstorm to hit Maine in coming days with chance of snow next weekend",
-      "url": "https://www.sunjournal.com/2026/12/12/another-rainstorm-to-hit-maine-in-coming-days-with-chance-of-snow-next-weekend/",
-      "source": "Sun Journal",
-      "published": "2026-12-12T20:38:24+00:00"
-    },
-    {
-      "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
-      "url": "https://www.bangordailynews.com/2026/12/12/nation/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
-      "source": "Bangor Daily News",
-      "published": "2026-12-12T18:22:57+00:00"
-    },
-    {
       "title": "Bruins lose Zadorov, fall to Devils",
       "url": "https://www.centralmaine.com/2026/12/12/bruins-lose-zadorov-fall-to-devils/",
       "source": "Central Maine",
       "published": "2026-12-12T21:19:21+00:00"
     },
     {
-      "title": "Cony boys basketball tops rival Gardiner to continue hot start",
-      "url": "https://www.centralmaine.com/2026/12/12/cony-boys-basketball-tops-rival-gardiner-to-continue-hot-start/",
-      "source": "Central Maine",
-      "published": "2026-12-12T21:03:48+00:00"
-    },
-    {
-      "title": "Maine men’s basketball falls to Boston University",
-      "url": "https://www.centralmaine.com/2026/12/12/maine-mens-basketball-falls-to-boston-university/",
-      "source": "Central Maine",
-      "published": "2026-12-12T20:09:47+00:00"
-    },
-    {
       "title": "More than 100 immigration cases that ended in October resulted in removal orders for Maine residents",
       "url": "https://www.sunjournal.com/2026/12/11/more-than-100-immigration-cases-closed-in-october-resulted-in-removals-of-maine-residents/",
       "source": "Sun Journal",
       "published": "2026-12-11T22:37:34+00:00"
+    },
+    {
+      "title": "Investment firm doesn’t want to pay Maine $28M in taxes",
+      "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-11T14:27:36+00:00"
+    },
+    {
+      "title": "Mainers weigh in on the viral lobster salad debate",
+      "url": "https://www.sunjournal.com/2026/12/11/mainers-weigh-in-on-the-viral-lobster-salad-debate/",
+      "source": "Sun Journal",
+      "published": "2026-12-11T21:31:14+00:00"
+    },
+    {
+      "title": "Lewiston’s mayoral candidates speak on the issues ahead of Tuesday’s runoff election",
+      "url": "https://www.sunjournal.com/2026/12/12/lewistons-mayoral-candidates-speak-on-the-issues-ahead-of-tuesdays-runoff-election/",
+      "source": "Sun Journal",
+      "published": "2026-12-12T09:00:00+00:00"
     },
     {
       "title": "Fetherston: Maine Has Become a State Where Failure Is Rewarded",
@@ -110,34 +128,16 @@
       "published": "2026-12-12T16:31:57+00:00"
     },
     {
-      "title": "Lewiston’s mayoral candidates speak on the issues ahead of Tuesday’s runoff election",
-      "url": "https://www.sunjournal.com/2026/12/12/lewistons-mayoral-candidates-speak-on-the-issues-ahead-of-tuesdays-runoff-election/",
-      "source": "Sun Journal",
-      "published": "2026-12-12T09:00:00+00:00"
-    },
-    {
-      "title": "Maine mom seeks Press Herald Toy Fund help to make Christmas magical for 2-year-old daughter",
-      "url": "https://www.sunjournal.com/2026/12/12/maine-mom-seeks-press-herald-toy-fund-help-to-make-christmas-magical-for-2-year-old-daughter/",
-      "source": "Sun Journal",
-      "published": "2026-12-12T09:00:00+00:00"
+      "title": "A CMP transmission line project is getting pushback in Greater Portland. Here’s what you need to know.",
+      "url": "https://www.pressherald.com/2026/12/10/a-cmp-transmission-line-project-is-getting-pushback-in-greater-portland-heres-what-you-need-to-know/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-10T09:00:00+00:00"
     },
     {
       "title": "$39 Million in Revenue, a Dead Employee and a $6,620 Fine: Portland Group Home Raises New Questions About Maine’s Mental Health System",
       "url": "https://www.themainewire.com/2026/12/39-million-in-revenue-a-dead-employee-and-a-6620-fine-portland-group-home-raises-new-questions-about-maines-mental-health-system/",
       "source": "The Maine Wire",
       "published": "2026-12-12T15:22:15+00:00"
-    },
-    {
-      "title": "Investment firm doesn’t want to pay Maine $28M in taxes",
-      "url": "https://themainemonitor.org/blackrock-refusing-28m-tax-bill/",
-      "source": "The Maine Monitor",
-      "published": "2026-12-11T14:27:36+00:00"
-    },
-    {
-      "title": "A CMP transmission line project is getting pushback in Greater Portland. Here’s what you need to know.",
-      "url": "https://www.pressherald.com/2026/12/10/a-cmp-transmission-line-project-is-getting-pushback-in-greater-portland-heres-what-you-need-to-know/",
-      "source": "Portland Press Herald",
-      "published": "2026-12-10T09:00:00+00:00"
     },
     {
       "title": "Secretary of education talks Title IX, technical learning in visit to Biddeford school",

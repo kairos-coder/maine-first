@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-13",
+  "generated": "2026-12-13T03:51:25+00:00",
+  "signals": {
+    "date": "2026-12-13",
+    "headlines_scanned": 30,
+    "town_hits": [
+      [
+        "Portland",
+        4
+      ],
+      [
+        "Lewiston",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "housing",
+        1
+      ],
+      [
+        "solar",
+        1
+      ],
+      [
+        "immigration",
+        1
+      ],
+      [
+        "lobster",
+        1
+      ],
+      [
+        "CMP",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine DEP pitches 'streamlined' permitting for schools, housing, solar",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-10/maine-dep-pitches-streamlined-permitting-for-schools-housing-solar",
+      "source": "Maine Public",
+      "published": "2026-12-10T21:13:55+00:00",
+      "towns": [],
+      "topics": [
+        "housing",
+        "solar"
+      ],
+      "draft_post": "Maine DEP pitches 'streamlined' permitting for schools, housing, solar\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/business-and-economy/2026-12-10/maine-dep-pitches-streamlined-permitting-for-schools-housing-solar",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Ludlow officials tight-lipped as residents seek recall of entire select board",
+      "url": "https://www.mainepublic.org/maine/2026-12-10/ludlow-officials-tight-lipped-as-residents-seek-recall-of-entire-select-board",
+      "source": "Maine Public",
+      "published": "2026-12-10T22:19:48+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Ludlow officials tight-lipped as residents seek recall of entire select board\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/maine/2026-12-10/ludlow-officials-tight-lipped-as-residents-seek-recall-of-entire-select-board",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Windham officials investigate nearly $2M in financial errors dating back years",
+      "url": "https://www.mainepublic.org/maine/2026-12-11/windham-officials-investigate-nearly-2m-in-financial-errors-dating-back-years",
+      "source": "Maine Public",
+      "published": "2026-12-11T17:52:08+00:00",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "draft_post": "Windham officials investigate nearly $2M in financial errors dating back years\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/maine/2026-12-11/windham-officials-investigate-nearly-2m-in-financial-errors-dating-back-years",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Mariners make it two straight in Norfolk",
+      "url": "https://www.centralmaine.com/2026/12/12/mariners-make-it-two-straight-in-norfolk/",
+      "source": "Central Maine",
+      "published": "2026-12-13T03:03:53+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Mariners make it two straight in Norfolk\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/12/mariners-make-it-two-straight-in-norfolk/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "BU men’s basketball uses strong second half to coast to victory over UMaine",
+      "url": "https://www.bangordailynews.com/2026/12/12/sports/college-basketball/bu-mens-basketball-uses-strong-second-half-to-coast-to-victory-over-umaine/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-12T23:04:19+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "BU men’s basketball uses strong second half to coast to victory over UMaine\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/12/sports/college-basketball/bu-mens-basketball-uses-strong-second-half-to-coast-to-victory-over-umaine/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Officials searching for scallop diver who failed to surface near Vinalhaven",
+      "url": "https://www.bangordailynews.com/2026/12/12/midcoast/midcoast-police-courts/search-missing-scallop-diver-vinalhaven/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-12T23:01:32+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Officials searching for scallop diver who failed to surface near Vinalhaven\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/12/midcoast/midcoast-police-courts/search-missing-scallop-diver-vinalhaven/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Celtics salvage split with Greensboro",
+      "url": "https://www.centralmaine.com/2026/12/12/maine-celtics-salvage-split-with-greensboro/",
+      "source": "Central Maine",
+      "published": "2026-12-13T02:20:25+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine Celtics salvage split with Greensboro\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/12/maine-celtics-salvage-split-with-greensboro/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Officials searching for Vinalhaven scallop diver who failed to surface Saturday",
+      "url": "https://www.sunjournal.com/2026/12/12/officials-searching-for-vinalhaven-scallop-diver-who-failed-to-surface-saturday/",
+      "source": "Sun Journal",
+      "published": "2026-12-12T22:02:26+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Officials searching for Vinalhaven scallop diver who failed to surface Saturday\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/12/officials-searching-for-vinalhaven-scallop-diver-who-failed-to-surface-saturday/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Another rainstorm to hit Maine in coming days with chance of snow next weekend",
+      "url": "https://www.sunjournal.com/2026/12/12/another-rainstorm-to-hit-maine-in-coming-days-with-chance-of-snow-next-weekend/",
+      "source": "Sun Journal",
+      "published": "2026-12-12T20:38:24+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Another rainstorm to hit Maine in coming days with chance of snow next weekend\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/12/another-rainstorm-to-hit-maine-in-coming-days-with-chance-of-snow-next-weekend/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Fetherston: Maine Has Become a State Where Failure Is Rewarded",
+      "url": "https://www.themainewire.com/2026/12/fetherston-maine-has-become-a-state-where-failure-is-rewarded/",
+      "source": "The Maine Wire",
+      "published": "2026-12-12T16:38:32+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Fetherston: Maine Has Become a State Where Failure Is Rewarded\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/fetherston-maine-has-become-a-state-where-failure-is-rewarded/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Senate Unanimously Approves Bipartisan Measure to Support Emergency Maternity Care in Rural Areas",
+      "url": "https://www.themainewire.com/2026/12/senate-unanimously-approves-bipartisan-measure-to-support-emergency-maternity-care-in-rural-areas/",
+      "source": "The Maine Wire",
+      "published": "2026-12-12T16:31:57+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Senate Unanimously Approves Bipartisan Measure to Support Emergency Maternity Care in Rural Areas\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/senate-unanimously-approves-bipartisan-measure-to-support-emergency-maternity-care-in-rural-areas/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "A CMP transmission line project is getting pushback in Greater Portland. Here’s what you need to know.",
+      "url": "https://www.pressherald.com/2026/12/10/a-cmp-transmission-line-project-is-getting-pushback-in-greater-portland-heres-what-you-need-to-know/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-10T09:00:00+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [
+        "CMP"
+      ],
+      "draft_post": "A CMP transmission line project is getting pushback in Greater Portland. Here’s what you need to know.\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/10/a-cmp-transmission-line-project-is-getting-pushback-in-greater-portland-heres-what-you-need-to-know/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
