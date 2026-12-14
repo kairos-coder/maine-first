@@ -1,72 +1,71 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-13/01-maine-dep-pitches-streamlined-permitting-for-sch.png",
-      "headline": "Maine DEP pitches 'streamlined' permitting for schools, housing, solar",
+      "file": "cards/2026-12-14/01-home-sales-in-portland-area-expected-to-slow-in.png",
+      "headline": "Home sales in Portland area expected to slow in 2027, while prices rise",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-10/maine-dep-pitches-streamlined-permitting-for-schools-housing-solar",
-      "towns": [],
-      "topics": [
-        "housing",
-        "solar"
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-13/home-sales-in-portland-area-expected-to-slow-in-2027-while-prices-rise",
+      "towns": [
+        "Portland"
       ],
-      "date": "2026-12-13",
+      "topics": [],
+      "date": "2026-12-14",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-13/02-ludlow-officials-tight-lipped-as-residents-seek.png",
-      "headline": "Ludlow officials tight-lipped as residents seek recall of entire select board",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/maine/2026-12-10/ludlow-officials-tight-lipped-as-residents-seek-recall-of-entire-select-board",
+      "file": "cards/2026-12-14/02-maine-maritime-academy-to-seek-more-state-fundin.png",
+      "headline": "Maine Maritime Academy to seek more state funding amid budget deficit",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/13/hancock/hancock-education/maine-maritime-academy-seeks-more-state-funding/",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "date": "2026-12-14",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-14/03-man-killed-suspect-flees-after-shooting-at-india.png",
+      "headline": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/13/nation/man-killed-suspect-flees-after-shooting-at-indiana-shopping-mall-prompts-university-lockdown/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-13/03-windham-officials-investigate-nearly-2m-in-finan.png",
-      "headline": "Windham officials investigate nearly $2M in financial errors dating back years",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/maine/2026-12-11/windham-officials-investigate-nearly-2m-in-financial-errors-dating-back-years",
-      "towns": [],
-      "topics": [
-        "wind"
-      ],
-      "date": "2026-12-13",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-13/04-mariners-make-it-two-straight-in-norfolk.png",
-      "headline": "Mariners make it two straight in Norfolk",
+      "file": "cards/2026-12-14/04-jayson-tatum-has-double-double-to-lead-celtics-p.png",
+      "headline": "Jayson Tatum has double-double to lead Celtics past Nets",
       "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/12/mariners-make-it-two-straight-in-norfolk/",
+      "url": "https://www.centralmaine.com/2026/12/13/jayson-tatum-has-double-double-to-lead-celtics-past-nets/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-13/05-bu-men-s-basketball-uses-strong-second-half-to-c.png",
-      "headline": "BU men\u2019s basketball uses strong second half to coast to victory over UMaine",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/12/sports/college-basketball/bu-mens-basketball-uses-strong-second-half-to-coast-to-victory-over-umaine/",
+      "file": "cards/2026-12-14/05-mariners-give-up-5-straight-goals-in-loss-to-adm.png",
+      "headline": "Mariners give up 5 straight goals in loss to Admirals",
+      "source": "Central Maine",
+      "url": "https://www.centralmaine.com/2026/12/13/mariners-give-up-5-straight-goals-in-loss-to-admirals/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-13/06-officials-searching-for-scallop-diver-who-failed.png",
-      "headline": "Officials searching for scallop diver who failed to surface near Vinalhaven",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/12/midcoast/midcoast-police-courts/search-missing-scallop-diver-vinalhaven/",
+      "file": "cards/2026-12-14/06-finances-on-thin-ice-how-to-find-some-winter-dea.png",
+      "headline": "Finances on thin ice? How to find some winter deals on gear, outdoor adventures in Maine.",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/13/heres-how-to-find-the-best-winter-deals-on-gear-outdoor-adventures/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-13.md"
+  "editorial_queue": "editorials/queue-2026-12-14.md"
 }

@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-14",
+  "generated": "2026-12-14T03:09:03+00:00",
+  "signals": {
+    "date": "2026-12-14",
+    "headlines_scanned": 28,
+    "town_hits": [
+      [
+        "Portland",
+        3
+      ]
+    ],
+    "topic_hits": [
+      [
+        "budget",
+        2
+      ],
+      [
+        "fraud",
+        1
+      ],
+      [
+        "immigration",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Home sales in Portland area expected to slow in 2027, while prices rise",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-13/home-sales-in-portland-area-expected-to-slow-in-2027-while-prices-rise",
+      "source": "Maine Public",
+      "published": "2026-12-13T11:00:00+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [],
+      "draft_post": "Home sales in Portland area expected to slow in 2027, while prices rise\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/business-and-economy/2026-12-13/home-sales-in-portland-area-expected-to-slow-in-2027-while-prices-rise",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Maritime Academy to seek more state funding amid budget deficit",
+      "url": "https://www.bangordailynews.com/2026/12/13/hancock/hancock-education/maine-maritime-academy-seeks-more-state-funding/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-13T15:55:00+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "Maine Maritime Academy to seek more state funding amid budget deficit\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/13/hancock/hancock-education/maine-maritime-academy-seeks-more-state-funding/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+      "url": "https://www.bangordailynews.com/2026/12/13/nation/man-killed-suspect-flees-after-shooting-at-indiana-shopping-mall-prompts-university-lockdown/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-13T23:00:57+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/13/nation/man-killed-suspect-flees-after-shooting-at-indiana-shopping-mall-prompts-university-lockdown/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Jayson Tatum has double-double to lead Celtics past Nets",
+      "url": "https://www.centralmaine.com/2026/12/13/jayson-tatum-has-double-double-to-lead-celtics-past-nets/",
+      "source": "Central Maine",
+      "published": "2026-12-13T23:12:38+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Jayson Tatum has double-double to lead Celtics past Nets\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/13/jayson-tatum-has-double-double-to-lead-celtics-past-nets/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Mariners give up 5 straight goals in loss to Admirals",
+      "url": "https://www.centralmaine.com/2026/12/13/mariners-give-up-5-straight-goals-in-loss-to-admirals/",
+      "source": "Central Maine",
+      "published": "2026-12-13T23:02:06+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Mariners give up 5 straight goals in loss to Admirals\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/13/mariners-give-up-5-straight-goals-in-loss-to-admirals/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Finances on thin ice? How to find some winter deals on gear, outdoor adventures in Maine.",
+      "url": "https://www.sunjournal.com/2026/12/13/heres-how-to-find-the-best-winter-deals-on-gear-outdoor-adventures/",
+      "source": "Sun Journal",
+      "published": "2026-12-13T20:59:52+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Finances on thin ice? How to find some winter deals on gear, outdoor adventures in Maine.\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/13/heres-how-to-find-the-best-winter-deals-on-gear-outdoor-adventures/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Congress Members Grill Trump’s Billionaire Ally, Accuse Him Of Fraud",
+      "url": "https://www.themainewire.com/2026/12/congress-members-grill-trumps-billionaire-ally-accuse-him-of-fraud/",
+      "source": "The Maine Wire",
+      "published": "2026-12-13T14:55:53+00:00",
+      "towns": [],
+      "topics": [
+        "fraud"
+      ],
+      "draft_post": "Congress Members Grill Trump’s Billionaire Ally, Accuse Him Of Fraud\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/congress-members-grill-trumps-billionaire-ally-accuse-him-of-fraud/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Low-budget Christmas decorations and a squirrel conspiracy | Column",
+      "url": "https://www.sunjournal.com/2026/12/13/low-budget-christmas-decorations-and-a-squirrel-conspiracy-column/",
+      "source": "Sun Journal",
+      "published": "2026-12-13T09:00:00+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "Low-budget Christmas decorations and a squirrel conspiracy | Column\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/13/low-budget-christmas-decorations-and-a-squirrel-conspiracy-column/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Jensen Huang Says Company Will Prioritize Stopping Chip Smuggling To China",
+      "url": "https://www.themainewire.com/2026/12/jensen-huang-says-company-will-prioritize-stopping-chip-smuggling-to-china/",
+      "source": "The Maine Wire",
+      "published": "2026-12-13T14:59:50+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Jensen Huang Says Company Will Prioritize Stopping Chip Smuggling To China\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/jensen-huang-says-company-will-prioritize-stopping-chip-smuggling-to-china/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Secretary of education talks Title IX, technical learning in visit to Biddeford school",
+      "url": "https://www.pressherald.com/2026/12/11/secretary-of-education-talks-title-ix-technical-learning-in-visit-to-biddeford-school/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-11T21:55:18+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Secretary of education talks Title IX, technical learning in visit to Biddeford school\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/11/secretary-of-education-talks-title-ix-technical-learning-in-visit-to-biddeford-school/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Windham investigates nearly $2 million in financial errors made over 8 years",
+      "url": "https://www.pressherald.com/2026/12/11/windham-investigates-financial-errors-overpayments/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-11T21:40:23+00:00",
+      "towns": [],
+      "topics": [
+        "wind",
+        "mill"
+      ],
+      "draft_post": "Windham investigates nearly $2 million in financial errors made over 8 years\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/11/windham-investigates-financial-errors-overpayments/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "East Machias voters approve data center moratorium at special town meeting",
+      "url": "https://themainemonitor.org/east-machias-approves-data-center-moratorium/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-11T20:16:21+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "East Machias voters approve data center moratorium at special town meeting\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/east-machias-approves-data-center-moratorium/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
