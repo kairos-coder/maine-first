@@ -1,36 +1,72 @@
 {
-  "built": "2026-12-14T20:36:50+00:00",
-  "status": "Wire updated 2026-12-14T20:36:50+00:00 · 25 events from 26 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 25,
-  "total_items": 26,
+  "built": "2026-12-15T15:19:20+00:00",
+  "status": "Wire updated 2026-12-15T15:19:20+00:00 · 28 events from 28 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 28,
+  "total_items": 28,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
     {
-      "dedupe_key": "f50b606b610a",
-      "title": "Welfare Fraud: Inside MaineCare’s $239 Million Autism Group Home Boom",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-14T19:49:34+00:00",
-      "url": "https://www.themainewire.com/2026/12/welfare-fraud-inside-mainecares-239-million-autism-group-home-boom/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0f7c5d1f4ba5",
-      "title": "California’s Supreme Court to weigh governor’s move to change hundreds of death sentences",
+      "dedupe_key": "03324c5e9101",
+      "title": "The Latest: Trump to press for more energy production and meet with Xi on Day 2 of G20 summit",
       "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-14T17:57:08+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/14/nation/californias-supreme-court-to-weigh-governors-move-to-change-hundreds-of-death-sentences/",
+      "section": "Energy",
+      "published": "2026-12-15T13:44:35+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/15/nation/the-latest-trump-to-press-for-more-energy-production-and-meet-with-xi-on-day-2-of-g20-summit/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4af73c2b20c1",
-      "title": "Washington County commissioners sign $15.4 million budget, blast state-mandated process",
+      "dedupe_key": "1d6691459ec3",
+      "title": "‘Please stop choking us’: Waldo County adopts $17.48 million budget despite taxpayer outrage",
       "source": "The Maine Monitor",
       "section": "Budget & Taxes",
-      "published": "2026-12-14T17:51:47+00:00",
-      "url": "https://themainemonitor.org/washington-county-signs-2027-budget/",
+      "published": "2026-12-15T14:36:35+00:00",
+      "url": "https://themainemonitor.org/waldo-county-adopts-budget-despite-outrage/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7f6e5282d644",
+      "title": "Defense seeks speedy trial for teen accused of killing Maine paddleboarder",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-15T15:05:22+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/15/midcoast/midcoast-police-courts/union-maine-crawford-pond-homicide-deven-young-speedy-trial-motion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ca6f80540d2d",
+      "title": "Man dies after falling into fire in Blue Hill",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-15T14:28:51+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/15/hancock/hancock-police-courts/blue-hill-maine-stover-road-fire-death-investigation/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0aeadcb475ab",
+      "title": "Gunfire and Rising Tax Rates Frame Lewiston’s Mayoral Runoff",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-15T13:46:16+00:00",
+      "url": "https://www.themainewire.com/2026/12/gunfire-and-rising-tax-rates-frame-lewistons-mayoral-runoff/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "26a5364745cf",
+      "title": "Will Harvard’s Newest Fellows Teach a Class on Taxpayer Fraud?",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-15T12:13:07+00:00",
+      "url": "https://www.themainewire.com/2026/12/will-harvards-newest-fellows-teach-a-class-on-taxpayer-fraud/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fbd0a9ef8ed9",
+      "title": "Top Senate Republican ranks Susan Collins alongside Iron Man and Lou Gehrig",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-15T13:58:36+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/15/politics/washington/maine-susan-collins-john-barrasso-tribute/",
       "also_covered_by": []
     },
     {
@@ -43,127 +79,165 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e877836cd78f",
-      "title": "Waldo County’s budget will go up nearly 17% despite cuts",
+      "dedupe_key": "402a9f5149f7",
+      "title": "Once a year, millions of marine worms rise from American Samoa’s reefs. Locals eat them like caviar",
       "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-15T13:15:09+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/15/nation/once-a-year-millions-of-marine-worms-rise-from-american-samoas-reefs-locals-eat-them-like-caviar/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "57829991c02f",
+      "title": "Lewiston school leader releases more details, 2 schools closed after Monday’s hold-in-place order",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-15T15:05:59+00:00",
+      "url": "https://www.sunjournal.com/2026/12/15/lewiston-school-leader-releases-more-details-2-schools-closed-after-mondays-hold-in-place-order/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "20c5bcb5d213",
+      "title": "Maine must move away from ‘tax and spend’ | Letter",
+      "source": "Central Maine",
       "section": "Budget & Taxes",
-      "published": "2026-12-14T13:23:46+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/14/midcoast/midcoast-government/maine-waldo-county-budget-hike-17-percent/",
+      "published": "2026-12-15T09:31:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/15/maine-must-move-away-from-tax-and-spend-letter/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "338bc562cb07",
-      "title": "Provost appointed to lead UMPI after president’s unexpected death",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-14T20:28:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/14/aroostook/aroostook-education/alana-margeson-umpi-interim-president/",
+      "dedupe_key": "1ef8516e0d94",
+      "title": "Seasonal home tax sounds good, but is it fair? | Letter",
+      "source": "Central Maine",
+      "section": "Budget & Taxes",
+      "published": "2026-12-15T09:22:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/15/seasonal-home-tax-sounds-good-but-is-it-fair-letter/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9086a36fad56",
-      "title": "As Maine debates the future of data centers, Jay residents weigh economic benefits",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-14T20:09:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/14/central-maine/central-maine-government/jay-maine-data-center-economic-benefits/",
+      "dedupe_key": "7f16e8a8d509",
+      "title": "Electric motorbikes are giving Maine’s e-bikes a bad name | Andrew Zarro",
+      "source": "Central Maine",
+      "section": "Energy",
+      "published": "2026-12-15T09:47:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/15/the-e-bike-in-the-headline-probably-wasnt-an-e-bike-opinion/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b08cfd42ed6c",
-      "title": "Lewiston voters to choose mayor Tuesday",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-14T19:59:42+00:00",
-      "url": "https://www.sunjournal.com/2026/12/14/lewiston-voters-to-choose-mayor-tuesday/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c5c4150a38c5",
-      "title": "Students safe as police investigate threat at Lewiston High School",
-      "source": "Bangor Daily News",
+      "dedupe_key": "f50b606b610a",
+      "title": "Welfare Fraud: Inside MaineCare’s $239 Million Autism Group Home Boom",
+      "source": "The Maine Wire",
       "section": "Courts & Crime",
-      "published": "2026-12-14T17:41:13+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/14/central-maine/central-maine-police-courts/lewiaston-maine-high-school-threat-investigation/",
+      "published": "2026-12-14T19:49:34+00:00",
+      "url": "https://www.themainewire.com/2026/12/welfare-fraud-inside-mainecares-239-million-autism-group-home-boom/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "71d8a7313597",
-      "title": "Chick-fil-A and Hannaford are hiring for Auburn, Lewiston locations",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-14T19:35:36+00:00",
-      "url": "https://www.sunjournal.com/2026/12/14/chick-fil-a-and-hannaford-are-hiring-for-auburn-lewiston-locations/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4718f6876dad",
-      "title": "Gorham investigating bus driver for violation of staff conduct policy",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-14T19:22:15+00:00",
-      "url": "https://www.sunjournal.com/2026/12/14/gorham-investigating-bus-driver-for-violation-of-staff-conduct-policy/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c490730eb714",
-      "title": "Man killed in Topsham crash",
+      "dedupe_key": "4908a2681b7f",
+      "title": "Gorham resident appeals state’s environmental approval of Amazon warehouse",
       "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-14T20:30:39+00:00",
-      "url": "https://www.pressherald.com/2026/12/14/man-killed-in-topsham-crash/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ad40faff4615",
-      "title": "Prioritize a plastic-free future | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-14T20:30:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/14/prioritize-a-plastic-free-future-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b81fc9daafe6",
-      "title": "Ideas for the perfect gift for the hunters and fishermen in your life",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-14T20:30:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/14/ideas-for-the-perfect-gift-for-the-hunters-fishermen-in-your-life/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "14de191d8451",
-      "title": "Standish turns recyclable bottles into funding to heat homes",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-14T20:29:30+00:00",
-      "url": "https://www.pressherald.com/2026/12/14/standish-turns-recyclable-bottles-into-funding-to-heat-homes/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "492478470330",
-      "title": "Spruce Mountain Primary School reports improved attendance, fewer behavioral incidents",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-14T18:08:18+00:00",
-      "url": "https://www.sunjournal.com/2026/12/14/spruce-mountain-primary-school-reports-improved-attendance-fewer-behavioral-incidents/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "Spruce Mountain Middle School in Jay reports 57% decline in suspensions",
-          "url": "https://www.centralmaine.com/2026/12/14/spruce-mountain-middle-school-in-jay-reports-57-decline-in-suspensions/",
-          "published": "2026-12-14T17:07:43+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "c62e53bc4c74",
-      "title": "Janet Mills to become Harvard fellow after leaving office",
-      "source": "Sun Journal",
       "section": "Legislature",
-      "published": "2026-12-14T17:31:29+00:00",
-      "url": "https://www.sunjournal.com/2026/12/14/janet-mills-to-become-harvard-fellow-after-leaving-office/",
+      "published": "2026-12-15T13:48:39+00:00",
+      "url": "https://www.pressherald.com/2026/12/15/gorham-resident-appeals-states-environmental-approval-of-amazon-warehouse/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ce330f690039",
+      "title": "Overturned french fry truck in Sidney to cause delays on I-95",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-15T13:01:10+00:00",
+      "url": "https://www.pressherald.com/2026/12/15/overturned-french-fry-truck-in-sidney-to-cause-delays-on-i-95/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a5f7a37d2ed6",
+      "title": "What Maine Googled in 2026 — and how Portland and Bangor compare",
+      "source": "Sun Journal",
+      "section": "Land & Sea",
+      "published": "2026-12-15T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/15/what-maine-googled-in-2026-and-how-portland-and-bangor-compare/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1a9d4b2bceb2",
+      "title": "Special school Christmas tree honored Turner kindergarten teacher and her belief in play",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-15T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/15/special-school-christmas-tree-honored-turner-kindergarten-teacher-and-her-belief-in-play/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "631f2d885594",
+      "title": "45th Holiday Concert is Wednesday in Auburn | Sun Spots",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-15T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/15/45th-holiday-concert-is-wednesday-in-auburn-sun-spots/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2b1cab0b31b4",
+      "title": "Livermore Falls to observe Homeless Persons’ Memorial Day on Dec. 21",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-15T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/15/livermore-falls-to-observe-homeless-persons-memorial-day-on-dec-21/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "322f7d76c3c3",
+      "title": "Public option for healthcare has significant drawbacks | Letter",
+      "source": "Central Maine",
+      "section": "Health",
+      "published": "2026-12-15T09:37:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/15/public-option-for-healthcare-has-significant-drawbacks-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6e252ffb916a",
+      "title": "Maine’s tribes brought a land claim. How did it come to be about jurisdiction? | Opinion",
+      "source": "Central Maine",
+      "section": "Land & Sea",
+      "published": "2026-12-15T09:23:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/15/maines-tribes-brought-a-land-claim-how-did-it-come-to-be-about-jurisdiction-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d48c3c718c2b",
+      "title": "Kittery’s reviving plans for a $1.4M shared-use path. Here’s what to expect.",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-15T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/15/kitterys-reviving-plans-for-a-1-4-million-shared-use-path-heres-what-to-expect/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7d2bae09e89c",
+      "title": "300-unit residential development proposed near Westbrook’s Rock Row",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-15T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/15/300-unit-residential-development-proposed-near-westbrooks-rock-row/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4af73c2b20c1",
+      "title": "Washington County commissioners sign $15.4 million budget, blast state-mandated process",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-14T17:51:47+00:00",
+      "url": "https://themainemonitor.org/washington-county-signs-2027-budget/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d11216919ad4",
+      "title": "Windham pet store draws protests, investigation after puppy deaths",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-14T21:17:45+00:00",
+      "url": "https://www.pressherald.com/2026/12/14/windham-pet-store-draws-protests-investigation-after-puppy-deaths/",
       "also_covered_by": []
     },
     {
@@ -176,66 +250,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0baf1d2b6667",
-      "title": "Portland partners with MaineHealth for warming shelter shuttle",
-      "source": "Portland Press Herald",
-      "section": "Health",
-      "published": "2026-12-14T18:09:27+00:00",
-      "url": "https://www.pressherald.com/2026/12/14/portland-partners-with-mainehealth-for-warming-shelter-shuttle/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "134faf09bc1e",
-      "title": "Meet Falmouth’s next police chief: ‘I take this as an immense responsibility’",
-      "source": "Portland Press Herald",
-      "section": "Courts & Crime",
-      "published": "2026-12-14T16:32:38+00:00",
-      "url": "https://www.pressherald.com/2026/12/14/meet-falmouths-next-police-chief-i-take-this-as-an-immense-responsibility/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "52fc88466534",
-      "title": "Here are some of the things every Mainer knows (or should)",
-      "source": "Portland Press Herald",
+      "dedupe_key": "1559c2dbbeda",
+      "title": "Maine let unlicensed group homes care for its most vulnerable adults for years",
+      "source": "The Maine Monitor",
       "section": "Maine",
-      "published": "2026-12-14T16:30:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/14/here-are-some-of-the-things-every-mainer-knows-or-should/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b88d59d6c590",
-      "title": "Lewiston should think twice about Krampus | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-14T15:00:51+00:00",
-      "url": "https://www.centralmaine.com/2026/12/14/lewiston-should-think-twice-about-krampus-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "59bc20f01e67",
-      "title": "McDonald’s Proves It’s A Real Party Pooper: Shrinks Portion Sizes, Reduces Fat And Sugar",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-14T17:01:08+00:00",
-      "url": "https://www.themainewire.com/2026/12/mcdonalds-proves-its-a-real-party-pooper-shrinks-portion-sizes-reduces-fat-and-sugar/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b2ff72a5cdd9",
-      "title": "Drug Activity Report at Old Orchard Beach Inn Leads to Brief Standoff, Two Arrests",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-14T16:42:31+00:00",
-      "url": "https://www.themainewire.com/2026/12/drug-activity-report-at-old-orchard-beach-inn-leads-to-brief-standoff-two-arrests/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "166f139efd4f",
-      "title": "Expecting a baby in Maine? Pack your bags — and emergency birth kit. | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-14T09:45:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/14/expecting-a-baby-in-maine-pack-your-bags-and-emergency-birth-kit-opinion/",
+      "published": "2026-12-14T06:00:00+00:00",
+      "url": "https://themainemonitor.org/unlicensed-group-homes-most-vulnerable-adults-care/",
       "also_covered_by": []
     }
   ]
