@@ -1,71 +1,80 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-14/01-home-sales-in-portland-area-expected-to-slow-in.png",
-      "headline": "Home sales in Portland area expected to slow in 2027, while prices rise",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-13/home-sales-in-portland-area-expected-to-slow-in-2027-while-prices-rise",
+      "file": "cards/2026-12-15/01-seasonal-home-tax-sounds-good-but-is-it-fair-let.png",
+      "headline": "Seasonal home tax sounds good, but is it fair? | Letter",
+      "source": "Central Maine",
+      "url": "https://www.centralmaine.com/2026/12/15/seasonal-home-tax-sounds-good-but-is-it-fair-letter/",
+      "towns": [],
+      "topics": [
+        "tax"
+      ],
+      "date": "2026-12-15",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-15/02-orono-and-veazie-look-to-share-fire-services-as.png",
+      "headline": "Orono and Veazie look to share fire services as county tax bills climb",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/14/bangor/bangor-government/orono-veazie-look-to-share-fire-services/",
       "towns": [
+        "Orono"
+      ],
+      "topics": [
+        "tax"
+      ],
+      "date": "2026-12-15",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-15/03-welfare-fraud-inside-mainecare-s-239-million-aut.png",
+      "headline": "Welfare Fraud: Inside MaineCare\u2019s $239 Million Autism Group Home Boom",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/welfare-fraud-inside-mainecares-239-million-autism-group-home-boom/",
+      "towns": [],
+      "topics": [
+        "MaineCare",
+        "fraud",
+        "mill"
+      ],
+      "date": "2026-12-15",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-15/04-what-maine-googled-in-2026-and-how-portland-and.png",
+      "headline": "What Maine Googled in 2026 \u2014 and how Portland and Bangor compare",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/15/what-maine-googled-in-2026-and-how-portland-and-bangor-compare/",
+      "towns": [
+        "Bangor",
         "Portland"
       ],
       "topics": [],
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-14/02-maine-maritime-academy-to-seek-more-state-fundin.png",
-      "headline": "Maine Maritime Academy to seek more state funding amid budget deficit",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/13/hancock/hancock-education/maine-maritime-academy-seeks-more-state-funding/",
-      "towns": [],
-      "topics": [
-        "budget"
-      ],
-      "date": "2026-12-14",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-14/03-man-killed-suspect-flees-after-shooting-at-india.png",
-      "headline": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/13/nation/man-killed-suspect-flees-after-shooting-at-indiana-shopping-mall-prompts-university-lockdown/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-14",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-14/04-jayson-tatum-has-double-double-to-lead-celtics-p.png",
-      "headline": "Jayson Tatum has double-double to lead Celtics past Nets",
-      "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/13/jayson-tatum-has-double-double-to-lead-celtics-past-nets/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-14",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-14/05-mariners-give-up-5-straight-goals-in-loss-to-adm.png",
-      "headline": "Mariners give up 5 straight goals in loss to Admirals",
-      "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/13/mariners-give-up-5-straight-goals-in-loss-to-admirals/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-14",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-14/06-finances-on-thin-ice-how-to-find-some-winter-dea.png",
-      "headline": "Finances on thin ice? How to find some winter deals on gear, outdoor adventures in Maine.",
+      "file": "cards/2026-12-15/05-special-school-christmas-tree-honored-turner-kin.png",
+      "headline": "Special school Christmas tree honored Turner kindergarten teacher and her belief in play",
       "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/13/heres-how-to-find-the-best-winter-deals-on-gear-outdoor-adventures/",
+      "url": "https://www.sunjournal.com/2026/12/15/special-school-christmas-tree-honored-turner-kindergarten-teacher-and-her-belief-in-play/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-14",
+      "date": "2026-12-15",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-15/06-maine-s-tribes-brought-a-land-claim-how-did-it-c.png",
+      "headline": "Maine\u2019s tribes brought a land claim. How did it come to be about jurisdiction? | Opinion",
+      "source": "Central Maine",
+      "url": "https://www.centralmaine.com/2026/12/15/maines-tribes-brought-a-land-claim-how-did-it-come-to-be-about-jurisdiction-opinion/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-15",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-14.md"
+  "editorial_queue": "editorials/queue-2026-12-15.md"
 }

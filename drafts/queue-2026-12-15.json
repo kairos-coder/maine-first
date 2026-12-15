@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-15T09:24:24+00:00",
+  "signals": {
+    "date": "2026-12-15",
+    "headlines_scanned": 27,
+    "town_hits": [
+      [
+        "Portland",
+        4
+      ],
+      [
+        "Bangor",
+        2
+      ],
+      [
+        "Orono",
+        1
+      ],
+      [
+        "Auburn",
+        1
+      ],
+      [
+        "Lewiston",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "tax",
+        2
+      ],
+      [
+        "MaineCare",
+        1
+      ],
+      [
+        "fraud",
+        1
+      ],
+      [
+        "homeless",
+        1
+      ],
+      [
+        "budget",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Seasonal home tax sounds good, but is it fair? | Letter",
+      "url": "https://www.centralmaine.com/2026/12/15/seasonal-home-tax-sounds-good-but-is-it-fair-letter/",
+      "source": "Central Maine",
+      "published": "2026-12-15T09:22:00+00:00",
+      "towns": [],
+      "topics": [
+        "tax"
+      ],
+      "draft_post": "Seasonal home tax sounds good, but is it fair? | Letter\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/15/seasonal-home-tax-sounds-good-but-is-it-fair-letter/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Orono and Veazie look to share fire services as county tax bills climb",
+      "url": "https://www.bangordailynews.com/2026/12/14/bangor/bangor-government/orono-veazie-look-to-share-fire-services/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-15T00:34:00+00:00",
+      "towns": [
+        "Orono"
+      ],
+      "topics": [
+        "tax"
+      ],
+      "draft_post": "Orono and Veazie look to share fire services as county tax bills climb\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/14/bangor/bangor-government/orono-veazie-look-to-share-fire-services/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Welfare Fraud: Inside MaineCare’s $239 Million Autism Group Home Boom",
+      "url": "https://www.themainewire.com/2026/12/welfare-fraud-inside-mainecares-239-million-autism-group-home-boom/",
+      "source": "The Maine Wire",
+      "published": "2026-12-14T19:49:34+00:00",
+      "towns": [],
+      "topics": [
+        "MaineCare",
+        "fraud",
+        "mill"
+      ],
+      "draft_post": "Welfare Fraud: Inside MaineCare’s $239 Million Autism Group Home Boom\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/welfare-fraud-inside-mainecares-239-million-autism-group-home-boom/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "What Maine Googled in 2026 — and how Portland and Bangor compare",
+      "url": "https://www.sunjournal.com/2026/12/15/what-maine-googled-in-2026-and-how-portland-and-bangor-compare/",
+      "source": "Sun Journal",
+      "published": "2026-12-15T09:00:00+00:00",
+      "towns": [
+        "Bangor",
+        "Portland"
+      ],
+      "topics": [],
+      "draft_post": "What Maine Googled in 2026 — and how Portland and Bangor compare\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/15/what-maine-googled-in-2026-and-how-portland-and-bangor-compare/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Special school Christmas tree honored Turner kindergarten teacher and her belief in play",
+      "url": "https://www.sunjournal.com/2026/12/15/special-school-christmas-tree-honored-turner-kindergarten-teacher-and-her-belief-in-play/",
+      "source": "Sun Journal",
+      "published": "2026-12-15T09:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Special school Christmas tree honored Turner kindergarten teacher and her belief in play\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/15/special-school-christmas-tree-honored-turner-kindergarten-teacher-and-her-belief-in-play/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine’s tribes brought a land claim. How did it come to be about jurisdiction? | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/15/maines-tribes-brought-a-land-claim-how-did-it-come-to-be-about-jurisdiction-opinion/",
+      "source": "Central Maine",
+      "published": "2026-12-15T09:23:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine’s tribes brought a land claim. How did it come to be about jurisdiction? | Opinion\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/15/maines-tribes-brought-a-land-claim-how-did-it-come-to-be-about-jurisdiction-opinion/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Letter: Medicare for All is start toward more equitable healthcare system",
+      "url": "https://www.bangordailynews.com/2026/12/15/opinion/letters/letter-medicare-for-all-is-start-toward-more-equitable-healthcare-system-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-15T06:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Letter: Medicare for All is start toward more equitable healthcare system\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/15/opinion/letters/letter-medicare-for-all-is-start-toward-more-equitable-healthcare-system-joam40zk0w/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Washington County commissioners sign $15.4 million budget, blast state-mandated process",
+      "url": "https://themainemonitor.org/washington-county-signs-2027-budget/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-14T17:51:47+00:00",
+      "towns": [],
+      "topics": [
+        "budget",
+        "mill"
+      ],
+      "draft_post": "Washington County commissioners sign $15.4 million budget, blast state-mandated process\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/washington-county-signs-2027-budget/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Windham pet store draws protests, investigation after puppy deaths",
+      "url": "https://www.pressherald.com/2026/12/14/windham-pet-store-draws-protests-investigation-after-puppy-deaths/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-14T21:17:45+00:00",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "draft_post": "Windham pet store draws protests, investigation after puppy deaths\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/14/windham-pet-store-draws-protests-investigation-after-puppy-deaths/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Portland church holds its 100th Pageant of the Nativity",
+      "url": "https://www.pressherald.com/2026/12/14/portland-church-holds-its-100th-pageant-of-the-nativity/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-14T21:17:13+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [],
+      "draft_post": "Portland church holds its 100th Pageant of the Nativity\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/14/portland-church-holds-its-100th-pageant-of-the-nativity/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Vermont, Once The New England Jewel Of Idyllic Living, Now A Dump For Vicious Immigrant Criminality",
+      "url": "https://www.themainewire.com/2026/12/vermont-once-the-new-england-jewel-of-idyllic-living-now-a-dump-for-vicious-immigrant-criminality/",
+      "source": "The Maine Wire",
+      "published": "2026-12-15T01:08:36+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Vermont, Once The New England Jewel Of Idyllic Living, Now A Dump For Vicious Immigrant Criminality\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/vermont-once-the-new-england-jewel-of-idyllic-living-now-a-dump-for-vicious-immigrant-criminality/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Fairfield Town Council backs study to add drug-sniffing dog to Police Department in late 2027",
+      "url": "https://themainemonitor.org/fairfield-backs-drug-sniffing-dog-study/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-14T18:09:48+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Fairfield Town Council backs study to add drug-sniffing dog to Police Department in late 2027\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/fairfield-backs-drug-sniffing-dog-study/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
