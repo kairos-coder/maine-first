@@ -1,80 +1,73 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-15/01-seasonal-home-tax-sounds-good-but-is-it-fair-let.png",
-      "headline": "Seasonal home tax sounds good, but is it fair? | Letter",
-      "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/15/seasonal-home-tax-sounds-good-but-is-it-fair-letter/",
+      "file": "cards/2026-12-16/01-gov-elect-pingree-nominates-emily-cain-to-lead-f.png",
+      "headline": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
       "towns": [],
-      "topics": [
-        "tax"
-      ],
-      "date": "2026-12-15",
+      "topics": [],
+      "date": "2026-12-16",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-15/02-orono-and-veazie-look-to-share-fire-services-as.png",
-      "headline": "Orono and Veazie look to share fire services as county tax bills climb",
+      "file": "cards/2026-12-16/02-praising-compromise-susan-collins-bids-farewell.png",
+      "headline": "Praising compromise, Susan Collins bids farewell to US Senate",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-16",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-16/03-maine-house-progressives-question-transfer-of-ef.png",
+      "headline": "Maine House progressives question transfer of efficiency funding to heating subsidies",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-16",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-16/04-hannah-pingree-taps-emily-cain-for-budget-commis.png",
+      "headline": "Hannah Pingree taps Emily Cain for budget commissioner",
       "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/14/bangor/bangor-government/orono-veazie-look-to-share-fire-services/",
-      "towns": [
-        "Orono"
-      ],
-      "topics": [
-        "tax"
-      ],
-      "date": "2026-12-15",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-15/03-welfare-fraud-inside-mainecare-s-239-million-aut.png",
-      "headline": "Welfare Fraud: Inside MaineCare\u2019s $239 Million Autism Group Home Boom",
-      "source": "The Maine Wire",
-      "url": "https://www.themainewire.com/2026/12/welfare-fraud-inside-mainecares-239-million-autism-group-home-boom/",
+      "url": "https://www.bangordailynews.com/2026/12/15/politics/state-politics/hannah-pingree-nominates-emily-cain-principal-fiscal-advisor/",
       "towns": [],
       "topics": [
-        "MaineCare",
-        "fraud",
-        "mill"
+        "budget"
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-15/04-what-maine-googled-in-2026-and-how-portland-and.png",
-      "headline": "What Maine Googled in 2026 \u2014 and how Portland and Bangor compare",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/15/what-maine-googled-in-2026-and-how-portland-and-bangor-compare/",
-      "towns": [
-        "Bangor",
-        "Portland"
+      "file": "cards/2026-12-16/05-supreme-court-declines-to-intervene-in-washingto.png",
+      "headline": "Supreme Court declines to intervene in Washington state girl\u2019s lawsuit over trans athlete rules",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/15/nation/supreme-court-declines-to-intervene-in-washington-state-girls-lawsuit-over-trans-athlete-rules/",
+      "towns": [],
+      "topics": [
+        "lawsuit"
       ],
-      "topics": [],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-15/05-special-school-christmas-tree-honored-turner-kin.png",
-      "headline": "Special school Christmas tree honored Turner kindergarten teacher and her belief in play",
+      "file": "cards/2026-12-16/06-new-filings-shed-light-on-federal-healthcare-fra.png",
+      "headline": "New filings shed light on federal healthcare fraud case against Maine provider",
       "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/15/special-school-christmas-tree-honored-turner-kindergarten-teacher-and-her-belief-in-play/",
+      "url": "https://www.sunjournal.com/2026/12/15/new-filings-shed-light-on-federal-healthcare-fraud-case-against-maine-provider/",
       "towns": [],
-      "topics": [],
-      "date": "2026-12-15",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-15/06-maine-s-tribes-brought-a-land-claim-how-did-it-c.png",
-      "headline": "Maine\u2019s tribes brought a land claim. How did it come to be about jurisdiction? | Opinion",
-      "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/15/maines-tribes-brought-a-land-claim-how-did-it-come-to-be-about-jurisdiction-opinion/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-15",
+      "topics": [
+        "fraud"
+      ],
+      "date": "2026-12-16",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-15.md"
+  "editorial_queue": "editorials/queue-2026-12-16.md"
 }

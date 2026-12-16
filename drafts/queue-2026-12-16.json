@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-16T05:31:01+00:00",
+  "signals": {
+    "date": "2026-12-16",
+    "headlines_scanned": 31,
+    "town_hits": [
+      [
+        "Portland",
+        4
+      ],
+      [
+        "Lewiston",
+        2
+      ],
+      [
+        "Bangor",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "budget",
+        4
+      ],
+      [
+        "fraud",
+        2
+      ],
+      [
+        "tax",
+        2
+      ],
+      [
+        "lawsuit",
+        1
+      ],
+      [
+        "governor",
+        1
+      ],
+      [
+        "school board",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
+      "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
+      "source": "Maine Public",
+      "published": "2026-12-15T23:30:18+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Gov.-elect Pingree nominates Emily Cain to lead finance agency\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Praising compromise, Susan Collins bids farewell to US Senate",
+      "url": "https://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
+      "source": "Maine Public",
+      "published": "2026-12-15T22:58:36+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Praising compromise, Susan Collins bids farewell to US Senate\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine House progressives question transfer of efficiency funding to heating subsidies",
+      "url": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
+      "source": "Maine Public",
+      "published": "2026-12-15T22:33:42+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine House progressives question transfer of efficiency funding to heating subsidies\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Hannah Pingree taps Emily Cain for budget commissioner",
+      "url": "https://www.bangordailynews.com/2026/12/15/politics/state-politics/hannah-pingree-nominates-emily-cain-principal-fiscal-advisor/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-15T21:35:00+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "Hannah Pingree taps Emily Cain for budget commissioner\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/15/politics/state-politics/hannah-pingree-nominates-emily-cain-principal-fiscal-advisor/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Supreme Court declines to intervene in Washington state girl’s lawsuit over trans athlete rules",
+      "url": "https://www.bangordailynews.com/2026/12/15/nation/supreme-court-declines-to-intervene-in-washington-state-girls-lawsuit-over-trans-athlete-rules/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-15T23:36:01+00:00",
+      "towns": [],
+      "topics": [
+        "lawsuit"
+      ],
+      "draft_post": "Supreme Court declines to intervene in Washington state girl’s lawsuit over trans athlete rules\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/15/nation/supreme-court-declines-to-intervene-in-washington-state-girls-lawsuit-over-trans-athlete-rules/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "New filings shed light on federal healthcare fraud case against Maine provider",
+      "url": "https://www.sunjournal.com/2026/12/15/new-filings-shed-light-on-federal-healthcare-fraud-case-against-maine-provider/",
+      "source": "Sun Journal",
+      "published": "2026-12-15T20:15:46+00:00",
+      "towns": [],
+      "topics": [
+        "fraud"
+      ],
+      "draft_post": "New filings shed light on federal healthcare fraud case against Maine provider\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/15/new-filings-shed-light-on-federal-healthcare-fraud-case-against-maine-provider/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Portland school board welcomes new members, chooses new vice chair",
+      "url": "https://www.pressherald.com/2026/12/15/portland-school-board-welcomes-new-members-choses-new-vice-chair/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-16T00:32:59+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [
+        "school board"
+      ],
+      "draft_post": "Portland school board welcomes new members, chooses new vice chair\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/15/portland-school-board-welcomes-new-members-choses-new-vice-chair/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Hannah Pingree nominates Emily Cain for top budget post",
+      "url": "https://www.sunjournal.com/2026/12/15/hannah-pingree-nominates-emily-cain-for-top-budget-post/",
+      "source": "Sun Journal",
+      "published": "2026-12-15T20:16:24+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "Hannah Pingree nominates Emily Cain for top budget post\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/15/hannah-pingree-nominates-emily-cain-for-top-budget-post/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Bruins rally in third, beat Panthers in overtime",
+      "url": "https://www.centralmaine.com/2026/12/15/bruins-rally-in-third-beat-panthers-in-overtime/",
+      "source": "Central Maine",
+      "published": "2026-12-16T04:26:47+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Bruins rally in third, beat Panthers in overtime\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/15/bruins-rally-in-third-beat-panthers-in-overtime/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Portland activists hold vigil in response to attack on Milwaukee mosque",
+      "url": "https://www.pressherald.com/2026/12/15/portland-activists-hold-vigil-in-response-to-milwaukee-attack-on-mosque/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-16T03:31:09+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [],
+      "draft_post": "Portland activists hold vigil in response to attack on Milwaukee mosque\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/15/portland-activists-hold-vigil-in-response-to-milwaukee-attack-on-mosque/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Erskine boys basketball tops MCI in battle of unbeatens",
+      "url": "https://www.centralmaine.com/2026/12/15/erskine-boys-basketball-tops-mci-in-battle-of-unbeatens/",
+      "source": "Central Maine",
+      "published": "2026-12-16T02:32:26+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Erskine boys basketball tops MCI in battle of unbeatens\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/15/erskine-boys-basketball-tops-mci-in-battle-of-unbeatens/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "‘Please stop choking us’: Waldo County adopts $17.48 million budget despite taxpayer outrage",
+      "url": "https://themainemonitor.org/waldo-county-adopts-budget-despite-outrage/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-15T14:36:35+00:00",
+      "towns": [],
+      "topics": [
+        "tax",
+        "budget",
+        "mill"
+      ],
+      "draft_post": "‘Please stop choking us’: Waldo County adopts $17.48 million budget despite taxpayer outrage\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/waldo-county-adopts-budget-despite-outrage/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
