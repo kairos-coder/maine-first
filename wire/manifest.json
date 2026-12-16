@@ -1,11 +1,29 @@
 {
-  "built": "2026-12-16T07:26:50+00:00",
-  "status": "Wire updated 2026-12-16T07:26:50+00:00 · 28 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 28,
+  "built": "2026-12-16T18:15:48+00:00",
+  "status": "Wire updated 2026-12-16T18:15:48+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 31,
   "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "ae065e364c9b",
+      "title": "Poland Spring permit renewed amid drought concerns",
+      "source": "Maine Public",
+      "section": "Land & Sea",
+      "published": "2026-12-16T16:18:50+00:00",
+      "url": "https://www.mainepublic.org/climate/2026-12-16/poland-spring-permit-renewed-amid-drought-concerns",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fed0adfac5cc",
+      "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti’s death turns himself in",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-16T17:13:28+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in/",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "3aec9ce6fdac",
       "title": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
@@ -13,14 +31,7 @@
       "section": "Legislature",
       "published": "2026-12-15T23:30:18+00:00",
       "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
-      "also_covered_by": [
-        {
-          "source": "Sun Journal",
-          "title": "Hannah Pingree nominates Emily Cain for top budget post",
-          "url": "https://www.sunjournal.com/2026/12/15/hannah-pingree-nominates-emily-cain-for-top-budget-post/",
-          "published": "2026-12-15T20:16:24+00:00"
-        }
-      ]
+      "also_covered_by": []
     },
     {
       "dedupe_key": "65dc2d0e9379",
@@ -29,14 +40,7 @@
       "section": "Legislature",
       "published": "2026-12-15T22:58:36+00:00",
       "url": "https://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
-      "also_covered_by": [
-        {
-          "source": "Sun Journal",
-          "title": "Susan Collins gives sentimental farewell speech on Senate floor",
-          "url": "https://www.sunjournal.com/2026/12/15/susan-collins-gives-sentimental-farewell-speech-on-senate-floor/",
-          "published": "2026-12-15T21:49:28+00:00"
-        }
-      ]
+      "also_covered_by": []
     },
     {
       "dedupe_key": "ccf4012d7f7e",
@@ -48,136 +52,219 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "16bd9313e0cb",
-      "title": "Maine cannot balance its budget by borrowing against its public health",
-      "source": "Bangor Daily News",
+      "dedupe_key": "df239a18824b",
+      "title": "Jay Select Board selects new members for town Planning Board, Budget Committee",
+      "source": "The Maine Monitor",
       "section": "Budget & Taxes",
-      "published": "2026-12-16T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/opinion/opinion-contributor/maine-cannot-balance-its-budget-by-borrowing-against-its-public-health-joam40zk0w/",
+      "published": "2026-12-16T17:51:23+00:00",
+      "url": "https://themainemonitor.org/jay-new-members-planning-board-budget-committee/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "09640bfbe273",
-      "title": "Republicans must offer solutions, not just complaints, starting with education",
+      "dedupe_key": "521375a85aa8",
+      "title": "Schenck High School quarter 1 honor roll",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-16T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/opinion/opinion-contributor/republicans-must-offer-solutions-not-just-complaints-starting-with-education-joam40zk0w/",
+      "published": "2026-12-16T18:02:59+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/bdn-maine/schenck-high-school-quarter-1-honor-roll-3/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9b95cbbb4ae3",
-      "title": "Maine’s Bohemian waxwings are back. Here’s what makes these birds so unusual.",
+      "dedupe_key": "460e76ac1edf",
+      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-16T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/outdoors/outdoors-contributors/bohemian-waxwings-maine-joam40zk0w/",
+      "published": "2026-12-16T17:56:36+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/nation/venezuelan-delivery-driver-shot-by-ice-officer-in-texas-pleads-guilty-to-assault/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e55725b6226f",
-      "title": "Belfast’s Colonial Theatre reopens as for-profit company under new ownership",
+      "dedupe_key": "d86f2c0beda4",
+      "title": "Man killed in Topsham collision has been identified",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-16T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/midcoast/midcoast-business/colonial-theatre-belfast-new-owner-joam40zk0w/",
+      "published": "2026-12-16T17:31:28+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/midcoast/midcoast-police-courts/topsham-maine-route-196-collision-fatal-crash-clem-tome/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "28bca14d5b0e",
-      "title": "An Orono plant shop is swapping its shelves for pottery wheels and a lounge",
+      "dedupe_key": "063c64258dae",
+      "title": "4 takeaways from reporting on Maine’s oversight of homes for people with disabilities",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-16T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/bangor/bangor-business/mainely-succulents-orono-clay-studio-joam40zk0w/",
+      "published": "2026-12-16T17:20:27+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/mainefocus/mainefocus-health/maine-group-home-oversight-investigation-takeaways/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c376acb04387",
-      "title": "Home sales in Portland area expected to slow in 2027, while prices rise",
-      "source": "Maine Public",
-      "section": "Land & Sea",
-      "published": "2026-12-13T11:00:00+00:00",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-13/home-sales-in-portland-area-expected-to-slow-in-2027-while-prices-rise",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "73c241202571",
-      "title": "New filings shed light on federal healthcare fraud case against Maine provider",
+      "dedupe_key": "970cb53c53ee",
+      "title": "Cyberattack throws Maine unemployment system offline for several days",
       "source": "Sun Journal",
-      "section": "Courts & Crime",
-      "published": "2026-12-15T20:15:46+00:00",
-      "url": "https://www.sunjournal.com/2026/12/15/new-filings-shed-light-on-federal-healthcare-fraud-case-against-maine-provider/",
+      "section": "Maine",
+      "published": "2026-12-16T17:37:07+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/cyberattack-throws-maine-unemployment-system-offline-for-several-days-2/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a4caac16296c",
-      "title": "Portland school board welcomes new members, chooses new vice chair",
+      "dedupe_key": "4953a9e6ee2e",
+      "title": "2 Mainers on shortlist for Oscar nominations",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-16T17:17:33+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/2-mainers-on-shortlist-for-oscar-nominations/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "54f47a40a29a",
+      "title": "Lewiston school committee to hold emergency meeting Thursday",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-16T17:10:34+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/mondays-emergency-at-lewiston-high-school-topic-of-committee-meeting-thursday/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e825636a7858",
+      "title": "Topsham police identify drivers in fatal crash",
+      "source": "Central Maine",
+      "section": "Courts & Crime",
+      "published": "2026-12-16T17:50:10+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/topsham-police-identify-drivers-in-fatal-crash/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1687b10292f8",
+      "title": "Solve our WordroW puzzle to reveal the holiday word",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-16T15:55:57+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/solve-our-wordrow-puzzle-to-reveal-the-holiday-word/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c074f01f0c23",
+      "title": "Oxford rescue dogs get the gift of heat pumps this winter",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-16T15:40:08+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/oxford-rescue-dogs-get-the-gift-of-heat-pumps-this-winter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3bf0318270fd",
+      "title": "Lay Day Roasters in Portland purchased by Another Round owner, manager",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-16T16:53:49+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/lay-day-roasters-in-portland-purchased-by-another-round-owner-manager/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "820298431098",
+      "title": "Tell us more about the closure of Kents Hill | Letter",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-16T16:52:33+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/tell-us-more-about-the-closure-of-kents-hill-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "be6108f0c262",
+      "title": "Children in Maine and other states have Trump Accounts. It’s unclear how many are using them.",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-16T16:49:47+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/children-in-maine-and-other-states-have-trump-accounts-its-unclear-how-many-are-using-them/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "93279f63f245",
+      "title": "Portland’s municipal organist gives his final concert on the Kotzschmar Organ",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-16T16:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/portlands-municipal-organist-gives-his-final-concert-on-the-kotzschmar-organ/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3b714dfceaee",
+      "title": "Children should be shielded from stigma about weight gain | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-16T15:20:43+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/children-should-be-shielded-from-stigma-about-weight-gain-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "13be4f848e8e",
+      "title": "Our part-time, shortchanged Legislature is bad for Maine | Steve Collins",
+      "source": "Central Maine",
+      "section": "Legislature",
+      "published": "2026-12-16T09:43:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/our-part-time-shortchanged-legislature-is-bad-for-maine-steve-collins/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6726eb3ef760",
+      "title": "In search of holiday light displays? Look to Bath’s ‘glow map’",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-16T14:32:49+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/in-search-of-holiday-light-displays-look-to-baths-glow-map/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d424496b3060",
+      "title": "Lincolnville board advances competing food sovereignty measures to annual town meeting",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-16T14:15:49+00:00",
+      "url": "https://themainemonitor.org/lincolnville-advances-competing-food-sovereignty-measures/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "bffec4297d32",
+      "title": "Maine Employment Falls 0.6% as Weekly Wages Rise 5%, Federal Report Shows",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-16T16:52:10+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-employment-falls-0-6-as-weekly-wages-rise-5-federal-report-shows/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2da5e973526b",
+      "title": "Fire Marshals Confirm Six Dead Following Acton Fire",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-16T16:44:04+00:00",
+      "url": "https://www.themainewire.com/2026/12/fire-marshals-confirm-six-dead-following-acton-fire/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "63f06b9dae27",
+      "title": "Maine’s Famous TV Celeb In A Fit Of Jealous, Raging Resentment Over Wife’s Secret Suitor",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-16T16:36:28+00:00",
+      "url": "https://www.themainewire.com/2026/12/maines-famous-tv-celeb-in-a-fit-of-jealous-raging-resentment-over-wifes-secret-suitor/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "22960351d696",
+      "title": "Biddeford City Council moves ahead with plan to adjust harbormaster hiring standards",
       "source": "Portland Press Herald",
       "section": "Towns",
-      "published": "2026-12-16T00:32:59+00:00",
-      "url": "https://www.pressherald.com/2026/12/15/portland-school-board-welcomes-new-members-choses-new-vice-chair/",
+      "published": "2026-12-16T11:25:37+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/biddeford-city-council-could-approve-emergency-harbormaster-ordinance-amendment/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0784efd570a3",
-      "title": "Death Notice: Ann (Nazarchyk) Mathieu",
+      "dedupe_key": "78268086f182",
+      "title": "Somerset County is ‘StormReady.’ Here’s what that means",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-16T06:01:01+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/obituaryann-nazarchyk-mathieu/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9aef5e7b9b8f",
-      "title": "Death Notice: Leslie C. Ackley Jr.",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-16T06:01:01+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/obituary-leslie-c-ackley-jr/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a7b116f84441",
-      "title": "Death Notice: Evelyn Ruth Robbins",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-16T06:01:01+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/obituaryevelyn-ruth-robbins/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8463db3c4ff8",
-      "title": "Death Notice: Edward “Eddie Bowdeen” Beaudoin",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-16T06:01:01+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/obituaryedward-eddie-bowdeen-beaudoin/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "Death Notice: Edward J. Ronco",
-          "url": "https://www.centralmaine.com/2026/12/16/obituary-edward-j-ronco/",
-          "published": "2026-12-16T06:01:01+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "7d3dda9960e2",
-      "title": "Portland activists hold vigil in response to attack on Milwaukee mosque",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-16T03:31:09+00:00",
-      "url": "https://www.pressherald.com/2026/12/15/portland-activists-hold-vigil-in-response-to-milwaukee-attack-on-mosque/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5a1eedd3a795",
-      "title": "South Portland police find body of woman in Long Creek",
-      "source": "Portland Press Herald",
-      "section": "Courts & Crime",
-      "published": "2026-12-16T02:15:04+00:00",
-      "url": "https://www.pressherald.com/2026/12/15/south-portland-finds-body-of-drowned-woman-in-long-creek/",
+      "published": "2026-12-16T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/somerset-county-is-stormready-heres-what-that-means/",
       "also_covered_by": []
     },
     {
@@ -190,93 +277,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "cf622039b8bb",
-      "title": "Before 3 deaths and a disease outbreak, Down East wreath farm had a history of health and safety violations",
-      "source": "Sun Journal",
-      "section": "Health",
-      "published": "2026-12-15T22:28:44+00:00",
-      "url": "https://www.sunjournal.com/2026/12/15/before-3-deaths-and-a-disease-outbreak-down-east-wreath-farm-had-a-history-of-health-and-safety-violations/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "764f254d60e0",
-      "title": "MaineHealth had options to keep Lincoln Hospital birthing center open, report finds",
-      "source": "Sun Journal",
-      "section": "Health",
-      "published": "2026-12-15T21:40:38+00:00",
-      "url": "https://www.sunjournal.com/2026/12/15/mainehealth-had-options-to-keep-lincoln-hospital-birthing-center-open-report-finds/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "26a5364745cf",
-      "title": "Will Harvard’s Newest Fellows Teach a Class on Taxpayer Fraud?",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-15T12:13:07+00:00",
-      "url": "https://www.themainewire.com/2026/12/will-harvards-newest-fellows-teach-a-class-on-taxpayer-fraud/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0aeadcb475ab",
-      "title": "Gunfire and Rising Tax Rates Frame Lewiston’s Mayoral Runoff",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-15T13:46:16+00:00",
-      "url": "https://www.themainewire.com/2026/12/gunfire-and-rising-tax-rates-frame-lewistons-mayoral-runoff/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e8e183e5e710",
-      "title": "At Kate Furbish Elementary in Brunswick, teaching is a family affair | Column",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-15T21:22:16+00:00",
-      "url": "https://www.pressherald.com/2026/12/15/at-kate-furbish-elementary-in-brunswick-teaching-is-a-family-affair-column/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ec00f86057f8",
-      "title": "Bangor recovery home closes as Wabanaki health organization grapples with funding challenges",
-      "source": "The Maine Monitor",
-      "section": "Health",
-      "published": "2026-12-15T21:06:49+00:00",
-      "url": "https://themainemonitor.org/wabanaki-public-health-funding-challenges/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "376808417eb9",
-      "title": "Out of Reach: The quiet struggle for transgender healthcare in Maine",
-      "source": "Portland Press Herald",
-      "section": "Health",
-      "published": "2026-12-15T20:03:21+00:00",
-      "url": "https://www.pressherald.com/2026/12/15/out-of-reach-the-quiet-struggle-for-transgender-healthcare-in-maine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "bea2a7e9c9a6",
-      "title": "RSU 73 board hears update on suspensions, school discipline issues",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-15T20:03:05+00:00",
-      "url": "https://themainemonitor.org/rsu73-hears-update-school-discipline/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "4af73c2b20c1",
       "title": "Washington County commissioners sign $15.4 million budget, blast state-mandated process",
       "source": "The Maine Monitor",
       "section": "Budget & Taxes",
       "published": "2026-12-14T17:51:47+00:00",
       "url": "https://themainemonitor.org/washington-county-signs-2027-budget/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a8cd917d13d8",
-      "title": "Major Errors in Windham’s Employee Systems Costs the Town Nearly $2 Million",
-      "source": "The Maine Wire",
-      "section": "Towns",
-      "published": "2026-12-15T20:56:22+00:00",
-      "url": "https://www.themainewire.com/2026/12/major-errors-in-windhams-employee-systems-costs-the-town-nearly-2-million/",
       "also_covered_by": []
     }
   ]
