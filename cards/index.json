@@ -3,67 +3,67 @@
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-16/01-gov-elect-pingree-nominates-emily-cain-to-lead-f.png",
-      "headline": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
+      "file": "cards/2026-12-16/01-poland-spring-permit-renewed-amid-drought-concer.png",
+      "headline": "Poland Spring permit renewed amid drought concerns",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
+      "url": "https://www.mainepublic.org/climate/2026-12-16/poland-spring-permit-renewed-amid-drought-concerns",
       "towns": [],
       "topics": [],
       "date": "2026-12-16",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-16/02-praising-compromise-susan-collins-bids-farewell.png",
-      "headline": "Praising compromise, Susan Collins bids farewell to US Senate",
+      "file": "cards/2026-12-16/02-portland-police-department-rolls-out-new-bodycam.png",
+      "headline": "Portland Police Department rolls out new bodycam translation technology",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
+      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-16/portland-police-department-rolls-out-new-bodycam-translation-technology",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [],
+      "date": "2026-12-16",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-16/03-maine-s-unemployment-system-temporarily-offline.png",
+      "headline": "Maine's unemployment system temporarily offline due to cyberattack",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/maine/2026-12-16/maines-unemployment-system-temporarily-offline-due-to-cyberattack",
       "towns": [],
       "topics": [],
       "date": "2026-12-16",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-16/03-maine-house-progressives-question-transfer-of-ef.png",
-      "headline": "Maine House progressives question transfer of efficiency funding to heating subsidies",
+      "file": "cards/2026-12-16/04-gov-elect-hannah-pingree-taps-longtime-public-he.png",
+      "headline": "Gov.-elect Hannah Pingree taps longtime public health official to lead Maine DHHS",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
+      "url": "https://www.mainepublic.org/health/2026-12-16/gov-elect-hannah-pingree-taps-longtime-public-health-official-to-lead-maine-dhhs",
       "towns": [],
       "topics": [],
       "date": "2026-12-16",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-16/04-hannah-pingree-taps-emily-cain-for-budget-commis.png",
-      "headline": "Hannah Pingree taps Emily Cain for budget commissioner",
+      "file": "cards/2026-12-16/05-minnesota-waits-to-see-if-the-immigration-office.png",
+      "headline": "Minnesota waits to see if the immigration officer charged in Alex Pretti\u2019s death turns himself in",
       "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/15/politics/state-politics/hannah-pingree-nominates-emily-cain-principal-fiscal-advisor/",
+      "url": "https://www.bangordailynews.com/2026/12/16/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in/",
+      "towns": [],
+      "topics": [
+        "immigration"
+      ],
+      "date": "2026-12-16",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-16/06-jay-select-board-selects-new-members-for-town-pl.png",
+      "headline": "Jay Select Board selects new members for town Planning Board, Budget Committee",
+      "source": "The Maine Monitor",
+      "url": "https://themainemonitor.org/jay-new-members-planning-board-budget-committee/",
       "towns": [],
       "topics": [
         "budget"
-      ],
-      "date": "2026-12-16",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-16/05-supreme-court-declines-to-intervene-in-washingto.png",
-      "headline": "Supreme Court declines to intervene in Washington state girl\u2019s lawsuit over trans athlete rules",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/15/nation/supreme-court-declines-to-intervene-in-washington-state-girls-lawsuit-over-trans-athlete-rules/",
-      "towns": [],
-      "topics": [
-        "lawsuit"
-      ],
-      "date": "2026-12-16",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-16/06-new-filings-shed-light-on-federal-healthcare-fra.png",
-      "headline": "New filings shed light on federal healthcare fraud case against Maine provider",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/15/new-filings-shed-light-on-federal-healthcare-fraud-case-against-maine-provider/",
-      "towns": [],
-      "topics": [
-        "fraud"
       ],
       "date": "2026-12-16",
       "status": "awaiting_tap"

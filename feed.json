@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:15:48+00:00",
+  "updated": "2026-12-16T20:43:42+00:00",
   "splash": {
     "title": "Poland Spring permit renewed amid drought concerns",
     "url": "https://www.mainepublic.org/climate/2026-12-16/poland-spring-permit-renewed-amid-drought-concerns",
@@ -7,6 +7,24 @@
     "published": "2026-12-16T16:18:50+00:00"
   },
   "items": [
+    {
+      "title": "Portland Police Department rolls out new bodycam translation technology",
+      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-16/portland-police-department-rolls-out-new-bodycam-translation-technology",
+      "source": "Maine Public",
+      "published": "2026-12-16T20:01:48+00:00"
+    },
+    {
+      "title": "Maine's unemployment system temporarily offline due to cyberattack",
+      "url": "https://www.mainepublic.org/maine/2026-12-16/maines-unemployment-system-temporarily-offline-due-to-cyberattack",
+      "source": "Maine Public",
+      "published": "2026-12-16T18:43:58+00:00"
+    },
+    {
+      "title": "Gov.-elect Hannah Pingree taps longtime public health official to lead Maine DHHS",
+      "url": "https://www.mainepublic.org/health/2026-12-16/gov-elect-hannah-pingree-taps-longtime-public-health-official-to-lead-maine-dhhs",
+      "source": "Maine Public",
+      "published": "2026-12-16T18:36:21+00:00"
+    },
     {
       "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti’s death turns himself in",
       "url": "https://www.bangordailynews.com/2026/12/16/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in/",
@@ -38,28 +56,88 @@
       "published": "2026-12-16T17:51:23+00:00"
     },
     {
-      "title": "Schenck High School quarter 1 honor roll",
-      "url": "https://www.bangordailynews.com/2026/12/16/bdn-maine/schenck-high-school-quarter-1-honor-roll-3/",
+      "title": "Aluminum fragments in bread from Lewiston bakery trigger a recall in 12 states",
+      "url": "https://www.bangordailynews.com/2026/12/16/state/state-health/aluminum-fragments-lewiston-bakery-recall/",
       "source": "Bangor Daily News",
-      "published": "2026-12-16T18:02:59+00:00"
+      "published": "2026-12-16T20:23:00+00:00"
     },
     {
-      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault",
-      "url": "https://www.bangordailynews.com/2026/12/16/nation/venezuelan-delivery-driver-shot-by-ice-officer-in-texas-pleads-guilty-to-assault/",
+      "title": "FBI says it’s investigating officer who shocked a 70-year-old woman with a Taser",
+      "url": "https://www.bangordailynews.com/2026/12/16/nation/fbi-says-its-investigating-officer-who-shocked-a-70-year-old-woman-with-a-taser/",
       "source": "Bangor Daily News",
-      "published": "2026-12-16T17:56:36+00:00"
+      "published": "2026-12-16T20:05:33+00:00"
     },
     {
-      "title": "Man killed in Topsham collision has been identified",
-      "url": "https://www.bangordailynews.com/2026/12/16/midcoast/midcoast-police-courts/topsham-maine-route-196-collision-fatal-crash-clem-tome/",
+      "title": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report",
+      "url": "https://www.bangordailynews.com/2026/12/16/nation/learjet-turned-to-avoid-bad-weather-before-fatal-florida-crash-but-flew-into-turbulence-report/",
       "source": "Bangor Daily News",
-      "published": "2026-12-16T17:31:28+00:00"
+      "published": "2026-12-16T20:00:02+00:00"
     },
     {
-      "title": "4 takeaways from reporting on Maine’s oversight of homes for people with disabilities",
-      "url": "https://www.bangordailynews.com/2026/12/16/mainefocus/mainefocus-health/maine-group-home-oversight-investigation-takeaways/",
+      "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+      "url": "https://www.bangordailynews.com/2026/12/16/nation/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/",
       "source": "Bangor Daily News",
-      "published": "2026-12-16T17:20:27+00:00"
+      "published": "2026-12-16T19:59:17+00:00"
+    },
+    {
+      "title": "How Maine Democrats are working to give Hannah Pingree a day 1 win on heating assistance",
+      "url": "https://www.sunjournal.com/2026/12/16/how-maine-democrats-are-working-to-give-hannah-pingree-a-day-1-win-on-heating-assistance/",
+      "source": "Sun Journal",
+      "published": "2026-12-16T20:32:51+00:00"
+    },
+    {
+      "title": "Lewiston pediatric therapy clinic to close under financial pressures",
+      "url": "https://www.sunjournal.com/2026/12/16/lewiston-pediatric-therapy-clinic-to-close-under-financial-pressures/",
+      "source": "Sun Journal",
+      "published": "2026-12-16T20:09:33+00:00"
+    },
+    {
+      "title": "11 winter solstice celebrations in Maine",
+      "url": "https://www.sunjournal.com/2026/12/16/11-winter-solstice-celebrations-in-maine/",
+      "source": "Sun Journal",
+      "published": "2026-12-16T19:55:12+00:00"
+    },
+    {
+      "title": "Franklin County sending letter of support to Gov.-elect Hannah Pingree for Jay data center",
+      "url": "https://www.sunjournal.com/2026/12/16/franklin-county-sending-letter-of-support-to-gov-elect-hannah-pingree-for-jay-data-center/",
+      "source": "Sun Journal",
+      "published": "2026-12-16T19:29:54+00:00"
+    },
+    {
+      "title": "Washington County 2024 audit echoes years of financial mismanagement, highlights recent improvements",
+      "url": "https://themainemonitor.org/washington-county-2024-audit-financial-mismanagement/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-16T20:36:44+00:00"
+    },
+    {
+      "title": "Mainers should search for themselves online for fun or to dig | Column",
+      "url": "https://www.pressherald.com/2026/12/16/mainers-should-search-for-themselves-online-for-fun-or-to-dig-column/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-16T19:46:16+00:00"
+    },
+    {
+      "title": "Here’s what will be open on Christmas Day in southern Maine",
+      "url": "https://www.pressherald.com/2026/12/16/heres-what-will-be-open-on-christmas-day-in-southern-maine/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-16T19:41:42+00:00"
+    },
+    {
+      "title": "Mainers can choose sustainable gift wrap to keep the holidays green | Column",
+      "url": "https://www.pressherald.com/2026/12/16/mainers-can-choose-sustainable-gift-wrap-to-keep-the-holidays-green-column/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-16T19:30:07+00:00"
+    },
+    {
+      "title": "South Portland assistant superintendent steps down",
+      "url": "https://www.pressherald.com/2026/12/16/south-portland-assistant-superintendent-steps-down/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-16T19:18:30+00:00"
+    },
+    {
+      "title": "Rome man sentenced to 30 years for elevated aggravated assault, sexual assault on a child",
+      "url": "https://www.centralmaine.com/2026/12/16/rome-man-sentenced-to-30-years-for-elevated-aggravated-assault-sexual-assault-on-a-child/",
+      "source": "Central Maine",
+      "published": "2026-12-16T19:13:39+00:00"
     },
     {
       "title": "Cyberattack throws Maine unemployment system offline for several days",
@@ -68,16 +146,16 @@
       "published": "2026-12-16T17:37:07+00:00"
     },
     {
-      "title": "2 Mainers on shortlist for Oscar nominations",
-      "url": "https://www.sunjournal.com/2026/12/16/2-mainers-on-shortlist-for-oscar-nominations/",
-      "source": "Sun Journal",
-      "published": "2026-12-16T17:17:33+00:00"
+      "title": "Portland landlords seek changes to rent control audits: ‘Coercive and misleading’",
+      "url": "https://www.pressherald.com/2026/12/16/portland-landlords-seek-changes-to-rent-control-audits-coercive-and-misleading/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-16T18:00:00+00:00"
     },
     {
-      "title": "Lewiston school committee to hold emergency meeting Thursday",
-      "url": "https://www.sunjournal.com/2026/12/16/mondays-emergency-at-lewiston-high-school-topic-of-committee-meeting-thursday/",
-      "source": "Sun Journal",
-      "published": "2026-12-16T17:10:34+00:00"
+      "title": "Supreme Court Takes Up Trump Administration’s Bid to Toss E. Jean Carroll’s $83.3 Million Judgment",
+      "url": "https://www.themainewire.com/2026/12/supreme-court-takes-up-trump-administrations-bid-to-toss-e-jean-carrolls-83-3-million-judgment/",
+      "source": "The Maine Wire",
+      "published": "2026-12-16T20:26:47+00:00"
     },
     {
       "title": "Topsham police identify drivers in fatal crash",
@@ -86,40 +164,22 @@
       "published": "2026-12-16T17:50:10+00:00"
     },
     {
-      "title": "Solve our WordroW puzzle to reveal the holiday word",
-      "url": "https://www.sunjournal.com/2026/12/16/solve-our-wordrow-puzzle-to-reveal-the-holiday-word/",
-      "source": "Sun Journal",
-      "published": "2026-12-16T15:55:57+00:00"
+      "title": "‘1984-Style Surveillance Society’: Dario Amodei Warns What Dictators Could Do If China Wins AI Race",
+      "url": "https://www.themainewire.com/2026/12/1984-style-surveillance-society-dario-amodei-warns-what-dictators-could-do-if-china-wins-ai-race/",
+      "source": "The Maine Wire",
+      "published": "2026-12-16T20:09:30+00:00"
     },
     {
-      "title": "Oxford rescue dogs get the gift of heat pumps this winter",
-      "url": "https://www.sunjournal.com/2026/12/16/oxford-rescue-dogs-get-the-gift-of-heat-pumps-this-winter/",
-      "source": "Sun Journal",
-      "published": "2026-12-16T15:40:08+00:00"
-    },
-    {
-      "title": "Lay Day Roasters in Portland purchased by Another Round owner, manager",
-      "url": "https://www.pressherald.com/2026/12/16/lay-day-roasters-in-portland-purchased-by-another-round-owner-manager/",
-      "source": "Portland Press Herald",
-      "published": "2026-12-16T16:53:49+00:00"
-    },
-    {
-      "title": "Tell us more about the closure of Kents Hill | Letter",
-      "url": "https://www.pressherald.com/2026/12/16/tell-us-more-about-the-closure-of-kents-hill-letter/",
-      "source": "Portland Press Herald",
-      "published": "2026-12-16T16:52:33+00:00"
+      "title": "Massachusetts Supreme Court Puts Kibosh On Kalshi Sports Betting",
+      "url": "https://www.themainewire.com/2026/12/massachusetts-supreme-court-puts-kibosh-on-kalshi-sports-betting/",
+      "source": "The Maine Wire",
+      "published": "2026-12-16T20:03:25+00:00"
     },
     {
       "title": "Children in Maine and other states have Trump Accounts. It’s unclear how many are using them.",
       "url": "https://www.centralmaine.com/2026/12/16/children-in-maine-and-other-states-have-trump-accounts-its-unclear-how-many-are-using-them/",
       "source": "Central Maine",
       "published": "2026-12-16T16:49:47+00:00"
-    },
-    {
-      "title": "Portland’s municipal organist gives his final concert on the Kotzschmar Organ",
-      "url": "https://www.pressherald.com/2026/12/16/portlands-municipal-organist-gives-his-final-concert-on-the-kotzschmar-organ/",
-      "source": "Portland Press Herald",
-      "published": "2026-12-16T16:00:00+00:00"
     },
     {
       "title": "Children should be shielded from stigma about weight gain | Opinion",
@@ -134,58 +194,16 @@
       "published": "2026-12-16T09:43:00+00:00"
     },
     {
-      "title": "In search of holiday light displays? Look to Bath’s ‘glow map’",
-      "url": "https://www.pressherald.com/2026/12/16/in-search-of-holiday-light-displays-look-to-baths-glow-map/",
-      "source": "Portland Press Herald",
-      "published": "2026-12-16T14:32:49+00:00"
-    },
-    {
       "title": "Lincolnville board advances competing food sovereignty measures to annual town meeting",
       "url": "https://themainemonitor.org/lincolnville-advances-competing-food-sovereignty-measures/",
       "source": "The Maine Monitor",
       "published": "2026-12-16T14:15:49+00:00"
     },
     {
-      "title": "Maine Employment Falls 0.6% as Weekly Wages Rise 5%, Federal Report Shows",
-      "url": "https://www.themainewire.com/2026/12/maine-employment-falls-0-6-as-weekly-wages-rise-5-federal-report-shows/",
-      "source": "The Maine Wire",
-      "published": "2026-12-16T16:52:10+00:00"
-    },
-    {
-      "title": "Fire Marshals Confirm Six Dead Following Acton Fire",
-      "url": "https://www.themainewire.com/2026/12/fire-marshals-confirm-six-dead-following-acton-fire/",
-      "source": "The Maine Wire",
-      "published": "2026-12-16T16:44:04+00:00"
-    },
-    {
-      "title": "Maine’s Famous TV Celeb In A Fit Of Jealous, Raging Resentment Over Wife’s Secret Suitor",
-      "url": "https://www.themainewire.com/2026/12/maines-famous-tv-celeb-in-a-fit-of-jealous-raging-resentment-over-wifes-secret-suitor/",
-      "source": "The Maine Wire",
-      "published": "2026-12-16T16:36:28+00:00"
-    },
-    {
-      "title": "Biddeford City Council moves ahead with plan to adjust harbormaster hiring standards",
-      "url": "https://www.pressherald.com/2026/12/16/biddeford-city-council-could-approve-emergency-harbormaster-ordinance-amendment/",
-      "source": "Portland Press Herald",
-      "published": "2026-12-16T11:25:37+00:00"
-    },
-    {
-      "title": "Somerset County is ‘StormReady.’ Here’s what that means",
-      "url": "https://www.centralmaine.com/2026/12/16/somerset-county-is-stormready-heres-what-that-means/",
-      "source": "Central Maine",
-      "published": "2026-12-16T09:00:00+00:00"
-    },
-    {
       "title": "‘Please stop choking us’: Waldo County adopts $17.48 million budget despite taxpayer outrage",
       "url": "https://themainemonitor.org/waldo-county-adopts-budget-despite-outrage/",
       "source": "The Maine Monitor",
       "published": "2026-12-15T14:36:35+00:00"
-    },
-    {
-      "title": "Washington County commissioners sign $15.4 million budget, blast state-mandated process",
-      "url": "https://themainemonitor.org/washington-county-signs-2027-budget/",
-      "source": "The Maine Monitor",
-      "published": "2026-12-14T17:51:47+00:00"
     }
   ]
 }
