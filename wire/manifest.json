@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-17T00:30:59+00:00",
-  "status": "Wire updated 2026-12-17T00:30:59+00:00 · 32 events from 33 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-17T06:55:23+00:00",
+  "status": "Wire updated 2026-12-17T06:55:23+00:00 · 32 events from 33 items · 0 pending link check · curated by hand and by rule",
   "total_events": 32,
   "total_items": 33,
   "pending": 0,
@@ -41,6 +41,15 @@
       ]
     },
     {
+      "dedupe_key": "ab6b5714bb65",
+      "title": "Letter: MaineCare needs better accountability",
+      "source": "Bangor Daily News",
+      "section": "Health",
+      "published": "2026-12-17T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/opinion/letters/letter-mainecare-needs-better-accountability/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "65dc2d0e9379",
       "title": "Praising compromise, Susan Collins bids farewell to US Senate",
       "source": "Maine Public",
@@ -59,12 +68,39 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c823b45324c3",
-      "title": "Fort Fairfield angles for state economic development pilot program",
+      "dedupe_key": "12d9e1dade5b",
+      "title": "Presque Isle’s new airport terminal is 9 months behind schedule",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-17T00:18:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/aroostook/aroostook-government/fort-fairfield-apply-economic-development-pilot-program/",
+      "published": "2026-12-17T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/aroostook/aroostook-government/presque-isle-airport-terminal-construction-delay-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9e098d046e25",
+      "title": "A $1.18M Bangor home shows how much it now costs to build a house",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-17T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/business/business-housing/bangor-luxury-home-for-sale-construction-costs-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6c508ecdbe68",
+      "title": "A proven program for children with disabilities is threatened by Maine labor regulations",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-17T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/opinion/opinion-contributor/program-for-children-with-disabilities-threatened-by-maine-labor-regulations-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c7ca59cc21b1",
+      "title": "These mushroom farmers want to add value to Maine’s forests, but the state has concerns",
+      "source": "Bangor Daily News",
+      "section": "Land & Sea",
+      "published": "2026-12-17T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/homestead/gardening/maine-chaga-farm-joam40zk0w/",
       "also_covered_by": []
     },
     {
@@ -77,30 +113,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e43e21f8b260",
-      "title": "Penobscot County sheriff says 22 trips to Augusta haven’t fixed jail funding",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-16T22:35:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/penobscot/penobscot-government/penobscot-county-sheriff-trips-to-augusta-havent-fixed-jail-funding/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e70a760edd3c",
-      "title": "Aroostook County narrows potential jail sites to 5",
-      "source": "Bangor Daily News",
+      "dedupe_key": "f7fa2dd2866b",
+      "title": "Short-handed Celtics extend winning streak to 8",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-16T22:25:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/aroostook/aroostook-government/aroostook-county-potential-jail-sites/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8836e99f7e49",
-      "title": "Presque Isle man gets 22 years for propositioning minors on social media",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-16T22:06:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/aroostook/aroostook-police-courts/joseph-maile-presque-isle-sentenced-attempted-child-sex-trafficking/",
+      "published": "2026-12-17T03:22:42+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/short-handed-celtics-extend-winning-streak-to-8/",
       "also_covered_by": []
     },
     {
@@ -113,19 +131,37 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b9208a6774b0",
-      "title": "US man accused of planting bomb at Florida air base pleads not guilty after China kicks him out",
-      "source": "Bangor Daily News",
+      "dedupe_key": "2f1c3c2271c3",
+      "title": "Maine Celtics secure spot in Winter Showcase",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-16T21:03:55+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/nation/us-man-accused-of-planting-bomb-at-florida-air-base-pleads-not-guilty-after-china-kicks-him-out/",
+      "published": "2026-12-17T02:42:38+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/maine-celtics-secure-spot-in-winter-showcase/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "92c21086e878",
-      "title": "Winter storm warning issued for northern Maine, snow could reach coast",
-      "source": "Sun Journal",
+      "dedupe_key": "f69f1ead018b",
+      "title": "Winslow girls hockey co-op gets back on track against Lewiston co-op",
+      "source": "Central Maine",
       "section": "Maine",
+      "published": "2026-12-17T02:41:13+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/winslow-girls-hockey-co-op-gets-back-on-track-against-lewiston-co-op/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3e8d717afa62",
+      "title": "High schools Wednesday: Gardiner boys basketball surges past Nokomis",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-17T01:51:40+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/high-schools-wednesday-gardiner-boys-basketball-surges-past-nokomis/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "adeeec3b62d8",
+      "title": "Over 34,000 without power as winter storm lashes western and northern Maine",
+      "source": "Sun Journal",
+      "section": "Energy",
       "published": "2026-12-16T22:41:57+00:00",
       "url": "https://www.sunjournal.com/2026/12/16/winter-storm-warning-issued-for-northern-maine-snow-could-reach-coast/",
       "also_covered_by": []
@@ -248,24 +284,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "88e485c5b858",
-      "title": "Rome man sentenced to 30 years for elevated aggravated assault, sexual assault on a child",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-16T19:13:39+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/rome-man-sentenced-to-30-years-for-elevated-aggravated-assault-sexual-assault-on-a-child/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e825636a7858",
-      "title": "Topsham police identify drivers in fatal crash",
-      "source": "Central Maine",
-      "section": "Courts & Crime",
-      "published": "2026-12-16T17:50:10+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/topsham-police-identify-drivers-in-fatal-crash/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "cff6adba6dc4",
       "title": "Supreme Court Takes Up Trump Administration’s Bid to Toss E. Jean Carroll’s $83.3 Million Judgment",
       "source": "The Maine Wire",
@@ -281,24 +299,6 @@
       "section": "Maine",
       "published": "2026-12-16T20:09:30+00:00",
       "url": "https://www.themainewire.com/2026/12/1984-style-surveillance-society-dario-amodei-warns-what-dictators-could-do-if-china-wins-ai-race/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "be6108f0c262",
-      "title": "Children in Maine and other states have Trump Accounts. It’s unclear how many are using them.",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-16T16:49:47+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/children-in-maine-and-other-states-have-trump-accounts-its-unclear-how-many-are-using-them/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "13be4f848e8e",
-      "title": "Our part-time, shortchanged Legislature is bad for Maine | Steve Collins",
-      "source": "Central Maine",
-      "section": "Legislature",
-      "published": "2026-12-16T09:43:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/our-part-time-shortchanged-legislature-is-bad-for-maine-steve-collins/",
       "also_covered_by": []
     }
   ]
