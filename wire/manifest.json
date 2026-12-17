@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-16T18:15:48+00:00",
-  "status": "Wire updated 2026-12-16T18:15:48+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 31,
-  "total_items": 31,
+  "built": "2026-12-17T00:30:59+00:00",
+  "status": "Wire updated 2026-12-17T00:30:59+00:00 · 32 events from 33 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 32,
+  "total_items": 33,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -16,22 +16,29 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "fed0adfac5cc",
-      "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti’s death turns himself in",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-16T17:13:28+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in/",
+      "dedupe_key": "d28dc108985d",
+      "title": "Portland Police Department rolls out new bodycam translation technology",
+      "source": "Maine Public",
+      "section": "Courts & Crime",
+      "published": "2026-12-16T20:01:48+00:00",
+      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-16/portland-police-department-rolls-out-new-bodycam-translation-technology",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "3aec9ce6fdac",
-      "title": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
+      "dedupe_key": "ccf311d558aa",
+      "title": "Gov.-elect Hannah Pingree taps longtime public health official to lead Maine DHHS",
       "source": "Maine Public",
       "section": "Legislature",
-      "published": "2026-12-15T23:30:18+00:00",
-      "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
-      "also_covered_by": []
+      "published": "2026-12-16T18:36:21+00:00",
+      "url": "https://www.mainepublic.org/health/2026-12-16/gov-elect-hannah-pingree-taps-longtime-public-health-official-to-lead-maine-dhhs",
+      "also_covered_by": [
+        {
+          "source": "Maine Public",
+          "title": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
+          "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
+          "published": "2026-12-15T23:30:18+00:00"
+        }
+      ]
     },
     {
       "dedupe_key": "65dc2d0e9379",
@@ -52,6 +59,51 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "c823b45324c3",
+      "title": "Fort Fairfield angles for state economic development pilot program",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-17T00:18:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/aroostook/aroostook-government/fort-fairfield-apply-economic-development-pilot-program/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1e1c5e3d2baa",
+      "title": "New FX/Hula Crime Drama: Maine Lobster Smuggling Feature Coming To A Dock Near You",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-16T20:56:24+00:00",
+      "url": "https://www.themainewire.com/2026/12/new-fx-hula-crime-drama-maine-lobster-smuggling-feature-coming-to-a-dock-near-you/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e43e21f8b260",
+      "title": "Penobscot County sheriff says 22 trips to Augusta haven’t fixed jail funding",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-16T22:35:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/penobscot/penobscot-government/penobscot-county-sheriff-trips-to-augusta-havent-fixed-jail-funding/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e70a760edd3c",
+      "title": "Aroostook County narrows potential jail sites to 5",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-16T22:25:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/aroostook/aroostook-government/aroostook-county-potential-jail-sites/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8836e99f7e49",
+      "title": "Presque Isle man gets 22 years for propositioning minors on social media",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-16T22:06:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/aroostook/aroostook-police-courts/joseph-maile-presque-isle-sentenced-attempted-child-sex-trafficking/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "df239a18824b",
       "title": "Jay Select Board selects new members for town Planning Board, Budget Committee",
       "source": "The Maine Monitor",
@@ -61,66 +113,147 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "521375a85aa8",
-      "title": "Schenck High School quarter 1 honor roll",
+      "dedupe_key": "b9208a6774b0",
+      "title": "US man accused of planting bomb at Florida air base pleads not guilty after China kicks him out",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-16T18:02:59+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/bdn-maine/schenck-high-school-quarter-1-honor-roll-3/",
+      "published": "2026-12-16T21:03:55+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/16/nation/us-man-accused-of-planting-bomb-at-florida-air-base-pleads-not-guilty-after-china-kicks-him-out/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "460e76ac1edf",
-      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-16T17:56:36+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/nation/venezuelan-delivery-driver-shot-by-ice-officer-in-texas-pleads-guilty-to-assault/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d86f2c0beda4",
-      "title": "Man killed in Topsham collision has been identified",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-16T17:31:28+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/midcoast/midcoast-police-courts/topsham-maine-route-196-collision-fatal-crash-clem-tome/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "063c64258dae",
-      "title": "4 takeaways from reporting on Maine’s oversight of homes for people with disabilities",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-16T17:20:27+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/16/mainefocus/mainefocus-health/maine-group-home-oversight-investigation-takeaways/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "970cb53c53ee",
-      "title": "Cyberattack throws Maine unemployment system offline for several days",
+      "dedupe_key": "92c21086e878",
+      "title": "Winter storm warning issued for northern Maine, snow could reach coast",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-16T17:37:07+00:00",
-      "url": "https://www.sunjournal.com/2026/12/16/cyberattack-throws-maine-unemployment-system-offline-for-several-days-2/",
+      "published": "2026-12-16T22:41:57+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/winter-storm-warning-issued-for-northern-maine-snow-could-reach-coast/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4953a9e6ee2e",
-      "title": "2 Mainers on shortlist for Oscar nominations",
+      "dedupe_key": "b129798fe97c",
+      "title": "Acton community rallies support after Maine’s deadliest fire in years claims 6 lives",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-16T17:17:33+00:00",
-      "url": "https://www.sunjournal.com/2026/12/16/2-mainers-on-shortlist-for-oscar-nominations/",
+      "published": "2026-12-16T22:33:28+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/acton-community-rallies-support-after-maines-deadliest-fire-in-years-claims-6-lives/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "54f47a40a29a",
-      "title": "Lewiston school committee to hold emergency meeting Thursday",
+      "dedupe_key": "abbc77a55f43",
+      "title": "Computer problem, call button issues have given Lewiston parkers early Christmas gift",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-16T17:10:34+00:00",
-      "url": "https://www.sunjournal.com/2026/12/16/mondays-emergency-at-lewiston-high-school-topic-of-committee-meeting-thursday/",
+      "published": "2026-12-16T22:07:09+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/computer-problem-call-button-issues-have-given-lewiston-parkers-early-christmas-gift/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "69a0baca7aaf",
+      "title": "Here’s what it would take to return hemp products to shelves in Maine",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-16T21:12:57+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/heres-what-it-would-take-to-return-hemp-products-to-shelves-in-maine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b0fbcaf507f2",
+      "title": "Top Maine Democrat proposes 2-year moratorium on birthing center closures",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-16T20:58:07+00:00",
+      "url": "https://www.sunjournal.com/2026/12/16/top-maine-democrat-proposes-two-year-moratorium-on-birthing-center-closures/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "eb99ded856bc",
+      "title": "Martha Ballard sculpture highlights Augusta’s Mill Park | Photos",
+      "source": "Central Maine",
+      "section": "Legislature",
+      "published": "2026-12-16T21:33:28+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/martha-ballard-sculpture-highlights-augustas-mill-park-photos/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a57f37a53de1",
+      "title": "Paris officials push off decision evaluating structural repairs of fire station",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-16T21:29:58+00:00",
+      "url": "https://themainemonitor.org/paris-postpones-evaluating-fire-station-repairs/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f783b650ea44",
+      "title": "Nina June in Rockport makes New York Times best dishes list",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-16T21:25:55+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/nina-june-in-rockport-makes-new-york-times-best-dishes-list/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "21d5f789939b",
+      "title": "RSU 9 board talks declining enrollment, budgetary challenges of reduced per-student state aid",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-16T20:56:26+00:00",
+      "url": "https://themainemonitor.org/rsu9-declining-enrollment-budgetary-challenges/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9bb1192dab13",
+      "title": "Washington County 2024 audit echoes years of financial mismanagement, highlights recent improvements",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-16T20:36:44+00:00",
+      "url": "https://themainemonitor.org/washington-county-2024-audit-financial-mismanagement/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b3e3961883f7",
+      "title": "Mainers should search for themselves online for fun or to dig | Column",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-16T19:46:16+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/mainers-should-search-for-themselves-online-for-fun-or-to-dig-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f2bf0dcdf7cf",
+      "title": "Here’s what will be open on Christmas Day in southern Maine",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-16T19:41:42+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/heres-what-will-be-open-on-christmas-day-in-southern-maine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9ef5178229ce",
+      "title": "Mainers can choose sustainable gift wrap to keep the holidays green | Column",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-16T19:30:07+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/mainers-can-choose-sustainable-gift-wrap-to-keep-the-holidays-green-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e93415ded98b",
+      "title": "South Portland assistant superintendent steps down",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-16T19:18:30+00:00",
+      "url": "https://www.pressherald.com/2026/12/16/south-portland-assistant-superintendent-steps-down/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "88e485c5b858",
+      "title": "Rome man sentenced to 30 years for elevated aggravated assault, sexual assault on a child",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-16T19:13:39+00:00",
+      "url": "https://www.centralmaine.com/2026/12/16/rome-man-sentenced-to-30-years-for-elevated-aggravated-assault-sexual-assault-on-a-child/",
       "also_covered_by": []
     },
     {
@@ -133,39 +266,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "1687b10292f8",
-      "title": "Solve our WordroW puzzle to reveal the holiday word",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-16T15:55:57+00:00",
-      "url": "https://www.sunjournal.com/2026/12/16/solve-our-wordrow-puzzle-to-reveal-the-holiday-word/",
+      "dedupe_key": "cff6adba6dc4",
+      "title": "Supreme Court Takes Up Trump Administration’s Bid to Toss E. Jean Carroll’s $83.3 Million Judgment",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-16T20:26:47+00:00",
+      "url": "https://www.themainewire.com/2026/12/supreme-court-takes-up-trump-administrations-bid-to-toss-e-jean-carrolls-83-3-million-judgment/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c074f01f0c23",
-      "title": "Oxford rescue dogs get the gift of heat pumps this winter",
-      "source": "Sun Journal",
+      "dedupe_key": "ecfe5d377229",
+      "title": "‘1984-Style Surveillance Society’: Dario Amodei Warns What Dictators Could Do If China Wins AI Race",
+      "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-16T15:40:08+00:00",
-      "url": "https://www.sunjournal.com/2026/12/16/oxford-rescue-dogs-get-the-gift-of-heat-pumps-this-winter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3bf0318270fd",
-      "title": "Lay Day Roasters in Portland purchased by Another Round owner, manager",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-16T16:53:49+00:00",
-      "url": "https://www.pressherald.com/2026/12/16/lay-day-roasters-in-portland-purchased-by-another-round-owner-manager/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "820298431098",
-      "title": "Tell us more about the closure of Kents Hill | Letter",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-16T16:52:33+00:00",
-      "url": "https://www.pressherald.com/2026/12/16/tell-us-more-about-the-closure-of-kents-hill-letter/",
+      "published": "2026-12-16T20:09:30+00:00",
+      "url": "https://www.themainewire.com/2026/12/1984-style-surveillance-society-dario-amodei-warns-what-dictators-could-do-if-china-wins-ai-race/",
       "also_covered_by": []
     },
     {
@@ -178,111 +293,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "93279f63f245",
-      "title": "Portland’s municipal organist gives his final concert on the Kotzschmar Organ",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-16T16:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/16/portlands-municipal-organist-gives-his-final-concert-on-the-kotzschmar-organ/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3b714dfceaee",
-      "title": "Children should be shielded from stigma about weight gain | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-16T15:20:43+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/children-should-be-shielded-from-stigma-about-weight-gain-opinion/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "13be4f848e8e",
       "title": "Our part-time, shortchanged Legislature is bad for Maine | Steve Collins",
       "source": "Central Maine",
       "section": "Legislature",
       "published": "2026-12-16T09:43:00+00:00",
       "url": "https://www.centralmaine.com/2026/12/16/our-part-time-shortchanged-legislature-is-bad-for-maine-steve-collins/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6726eb3ef760",
-      "title": "In search of holiday light displays? Look to Bath’s ‘glow map’",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-16T14:32:49+00:00",
-      "url": "https://www.pressherald.com/2026/12/16/in-search-of-holiday-light-displays-look-to-baths-glow-map/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d424496b3060",
-      "title": "Lincolnville board advances competing food sovereignty measures to annual town meeting",
-      "source": "The Maine Monitor",
-      "section": "Towns",
-      "published": "2026-12-16T14:15:49+00:00",
-      "url": "https://themainemonitor.org/lincolnville-advances-competing-food-sovereignty-measures/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "bffec4297d32",
-      "title": "Maine Employment Falls 0.6% as Weekly Wages Rise 5%, Federal Report Shows",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-16T16:52:10+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-employment-falls-0-6-as-weekly-wages-rise-5-federal-report-shows/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2da5e973526b",
-      "title": "Fire Marshals Confirm Six Dead Following Acton Fire",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-16T16:44:04+00:00",
-      "url": "https://www.themainewire.com/2026/12/fire-marshals-confirm-six-dead-following-acton-fire/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "63f06b9dae27",
-      "title": "Maine’s Famous TV Celeb In A Fit Of Jealous, Raging Resentment Over Wife’s Secret Suitor",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-16T16:36:28+00:00",
-      "url": "https://www.themainewire.com/2026/12/maines-famous-tv-celeb-in-a-fit-of-jealous-raging-resentment-over-wifes-secret-suitor/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "22960351d696",
-      "title": "Biddeford City Council moves ahead with plan to adjust harbormaster hiring standards",
-      "source": "Portland Press Herald",
-      "section": "Towns",
-      "published": "2026-12-16T11:25:37+00:00",
-      "url": "https://www.pressherald.com/2026/12/16/biddeford-city-council-could-approve-emergency-harbormaster-ordinance-amendment/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "78268086f182",
-      "title": "Somerset County is ‘StormReady.’ Here’s what that means",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-16T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/16/somerset-county-is-stormready-heres-what-that-means/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1d6691459ec3",
-      "title": "‘Please stop choking us’: Waldo County adopts $17.48 million budget despite taxpayer outrage",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-15T14:36:35+00:00",
-      "url": "https://themainemonitor.org/waldo-county-adopts-budget-despite-outrage/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4af73c2b20c1",
-      "title": "Washington County commissioners sign $15.4 million budget, blast state-mandated process",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-14T17:51:47+00:00",
-      "url": "https://themainemonitor.org/washington-county-signs-2027-budget/",
       "also_covered_by": []
     }
   ]
