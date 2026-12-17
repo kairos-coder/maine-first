@@ -1,26 +1,19 @@
 {
-  "built": "2026-12-17T19:13:07+00:00",
-  "status": "Wire updated 2026-12-17T19:13:07+00:00 · 32 events from 34 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 32,
+  "built": "2026-12-17T22:58:14+00:00",
+  "status": "Wire updated 2026-12-17T22:58:14+00:00 · 33 events from 34 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 33,
   "total_items": 34,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
     {
-      "dedupe_key": "f2f16678db0c",
-      "title": "Device found on UMaine campus amid bomb threat",
+      "dedupe_key": "324da6fd04a7",
+      "title": "Maine panel offers regulations for new Maine data centers",
       "source": "Maine Public",
       "section": "Maine",
-      "published": "2026-12-17T14:25:19+00:00",
-      "url": "https://www.mainepublic.org/2026-12-17/device-found-on-umaine-campus-amid-bomb-threat",
-      "also_covered_by": [
-        {
-          "source": "Bangor Daily News",
-          "title": "What we know about the device that shut down UMaine’s Orono campus",
-          "url": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/orono-maine-umaine-device-bomb-threat-explainer/",
-          "published": "2026-12-17T18:21:24+00:00"
-        }
-      ]
+      "published": "2026-12-17T22:40:57+00:00",
+      "url": "https://www.mainepublic.org/climate/2026-12-17/maine-panel-offers-regulations-for-new-maine-data-centers",
+      "also_covered_by": []
     },
     {
       "dedupe_key": "ae065e364c9b",
@@ -32,21 +25,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "fb976a702739",
-      "title": "A Minnesota prosecutor charged an immigration agent with murder. Could the same happen in Maine?",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-17T17:38:56+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/a-minnesota-prosecutor-charged-an-immigration-agent-with-murder-could-the-same-happen-in-maine/",
+      "dedupe_key": "67c85f8e3e0d",
+      "title": "School districts and school boards sue to block rules for federal school choice tax credit",
+      "source": "Bangor Daily News",
+      "section": "Budget & Taxes",
+      "published": "2026-12-17T20:30:59+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/nation/school-districts-and-school-boards-sue-to-block-rules-for-federal-school-choice-tax-credit/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8331a469873f",
-      "title": "New charges filed in fraud case against Maine healthcare provider",
-      "source": "Sun Journal",
-      "section": "Courts & Crime",
-      "published": "2026-12-17T16:02:46+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider/",
+      "dedupe_key": "55d26efec62c",
+      "title": "More people left the US than moved into it amid Trump’s immigration crackdown, census data show",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-17T18:48:31+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/nation/more-people-left-the-us-than-moved-into-it-amid-trumps-immigration-crackdown-census-data-show/",
       "also_covered_by": []
     },
     {
@@ -75,21 +68,57 @@
       ]
     },
     {
-      "dedupe_key": "24b50f89f219",
-      "title": "Speedway 95 becomes Maine’s only NASCAR-sanctioned track",
-      "source": "Bangor Daily News",
+      "dedupe_key": "fb976a702739",
+      "title": "A Minnesota prosecutor charged an immigration agent with murder. Could the same happen in Maine?",
+      "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-17T19:11:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/sports/auto-racing-sports/speedway-95-maines-only-nascar-track/",
+      "published": "2026-12-17T17:38:56+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/a-minnesota-prosecutor-charged-an-immigration-agent-with-murder-could-the-same-happen-in-maine/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "78f380683c78",
-      "title": "IRS files more liens on midcoast school district",
+      "dedupe_key": "50b027cfafd0",
+      "title": "Federal agents join the hunt for whoever left a dynamite-like device at UMaine",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-17T18:29:30+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/midcoast/midcoast-government/rockland-maine-rsu-13-tax-liens/",
+      "published": "2026-12-17T22:52:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/federal-agents-join-the-hunt-for-whoever-left-a-dynamite-like-device-at-umaine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0fb932b54871",
+      "title": "Pingree’s Pick to Lead Maine DHHS Pledges to Root Out Fraud and Waste",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-17T20:44:07+00:00",
+      "url": "https://www.themainewire.com/2026/12/pingrees-pick-to-lead-maine-dhhs-pledges-to-root-out-fraud-and-waste/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8331a469873f",
+      "title": "New charges filed in fraud case against Maine healthcare provider",
+      "source": "Sun Journal",
+      "section": "Courts & Crime",
+      "published": "2026-12-17T16:02:46+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider-2/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7d3048219cb6",
+      "title": "People can now bring guns into public buildings at Acadia National Park",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-17T22:15:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/hancock/hancock-culture/guns-now-allowed-public-buildings-acadia-national-park/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8472e76661ae",
+      "title": "FedEx pilots said the brakes didn’t seem to slow plane before it overran a Miami runway last month",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-17T21:43:14+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/nation/fedex-pilots-said-the-brakes-didnt-seem-to-slow-plane-before-it-overran-a-miami-runway-last-month/",
       "also_covered_by": []
     },
     {
@@ -111,57 +140,48 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "075380737028",
-      "title": "NH Police Searching for Missing Plane Believe Pilot, Previously Convicted of Passport Fraud, is No Longer in the U.S.",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-17T14:58:02+00:00",
-      "url": "https://www.themainewire.com/2026/12/nh-police-searching-for-missing-plane-believe-pilot-previously-convicted-of-passport-fraud-is-no-longer-in-the-u-s/",
+      "dedupe_key": "376808417eb9",
+      "title": "Out of Reach: The quiet struggle for transgender healthcare in Maine",
+      "source": "Sun Journal",
+      "section": "Health",
+      "published": "2026-12-17T22:12:32+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/out-of-reach-the-quiet-struggle-for-transgender-healthcare-in-maine-3/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "df89bb718ed9",
-      "title": "In a final act, Susan Collins pushes override on Donald Trump’s Epstein veto",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-17T16:39:05+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/politics/washington/maine-susan-collins-jeffrey-epstein-veto-override/",
+      "dedupe_key": "ee8cd6b47c87",
+      "title": "Pingree nominee would be 1st woman to lead MDOT",
+      "source": "Sun Journal",
+      "section": "Legislature",
+      "published": "2026-12-17T21:33:14+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/pingree-nominee-would-be-1st-woman-to-lead-mdot/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "3873c6c5a577",
-      "title": "UMaine Extension 4-H offers virtual dog training workshops for teens",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-17T16:20:42+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/bdn-maine/umaine-extension-4-h-offers-virtual-dog-training-workshops-for-teens/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c0a5942fb8ed",
-      "title": "How Angus King plans to chip away at AI cyberattacks",
+      "dedupe_key": "1b66a996c742",
+      "title": "After record warmth, western Maine ski resorts, communities celebrate snowstorm’s ‘big boost’",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-17T18:07:06+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/how-angus-king-plans-to-chip-away-at-ai-cyberattacks/",
+      "published": "2026-12-17T21:31:33+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/after-record-warmth-western-maine-ski-resorts-communities-celebrate-snowstorms-big-boost/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "7737d788d3f2",
-      "title": "Blasting begins in Winslow as Sunset Heights sewer and storm drain work gets underway",
-      "source": "The Maine Monitor",
+      "dedupe_key": "b66b51c7a20c",
+      "title": "Watch: Lewiston basketball is the Varsity Maine girls team of the week",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-17T19:01:06+00:00",
-      "url": "https://themainemonitor.org/winslow-sunset-heights-blasting-begins/",
+      "published": "2026-12-17T22:33:13+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/watch-lewiston-basketball-is-the-varsity-maine-girls-team-of-the-week/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "75d5523fa801",
-      "title": "Much of Maine broke high temperature records before Wednesday night’s snow",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-17T17:46:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/much-of-maine-broke-high-temperature-records-before-wednesday-nights-snow/",
+      "dedupe_key": "699c5e19670d",
+      "title": "Portland police embed AI-powered translation tool into officers’ body cameras",
+      "source": "Portland Press Herald",
+      "section": "Energy",
+      "published": "2026-12-17T21:22:11+00:00",
+      "url": "https://www.pressherald.com/2026/12/17/portland-police-to-embed-ai-powered-translation-tool-into-officers-body-cameras/",
       "also_covered_by": []
     },
     {
@@ -174,12 +194,39 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "57ded4dc60d7",
-      "title": "How much snow fell in Maine overnight? Check out our interactive map",
-      "source": "Sun Journal",
+      "dedupe_key": "3633457e13cb",
+      "title": "Celtics draft pick Dillon Mitchell embracing patience at start of career",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-17T17:02:28+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/how-much-snow-fell-in-maine-overnight-check-out-our-interactive-map/",
+      "published": "2026-12-17T19:58:10+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/celtics-draft-pick-dillon-mitchell-embracing-patience-at-start-of-career/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "efa2c7f576ff",
+      "title": "Waterville police chief to correct error that limited Augusta’s access to shared federal grant",
+      "source": "The Maine Monitor",
+      "section": "Legislature",
+      "published": "2026-12-17T19:57:03+00:00",
+      "url": "https://themainemonitor.org/waterville-police-chief-correcting-grant-error/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7737d788d3f2",
+      "title": "Blasting begins in Winslow as Sunset Heights sewer and storm drain work gets underway",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-17T19:01:06+00:00",
+      "url": "https://themainemonitor.org/winslow-sunset-heights-blasting-begins/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9b5815e6d9ec",
+      "title": "Vermont Gang Rape Suspect Released to a St. Michael’s Dorm Housing Students With Disabilities",
+      "source": "The Maine Wire",
+      "section": "Land & Sea",
+      "published": "2026-12-17T21:15:00+00:00",
+      "url": "https://www.themainewire.com/2026/12/vermont-gang-rape-suspect-released-to-a-st-michaels-dorm-housing-students-with-disabilities/",
       "also_covered_by": []
     },
     {
@@ -192,8 +239,17 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "fbac24788753",
+      "title": "H&R Block to Pay $5 Million in Multi-State Settlement Over Advertising Practices",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-17T20:47:34+00:00",
+      "url": "https://www.themainewire.com/2026/12/hr-block-to-pay-5-million-in-multi-state-settlement-over-advertising-practices/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "a53d0fe4f677",
-      "title": "Celtics give president of basketball operations Brad Stevens extension",
+      "title": "Celtics give president of basketball operations Brad Stevens an extension",
       "source": "Central Maine",
       "section": "Maine",
       "published": "2026-12-17T17:52:11+00:00",
@@ -210,21 +266,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0225dceaa07d",
-      "title": "Thomas College announces women’s flag football program",
+      "dedupe_key": "ae2fa5ea81aa",
+      "title": "Thomas College announces plan to start women’s flag football program",
       "source": "Central Maine",
       "section": "Maine",
       "published": "2026-12-17T17:27:12+00:00",
       "url": "https://www.centralmaine.com/2026/12/17/thomas-college-announces-womens-flag-football-program/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "27c8070073fc",
-      "title": "Gen Z wants to call Maine home. So call us home. | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-17T17:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/gen-z-wants-to-call-maine-home-so-call-us-home-opinion/",
       "also_covered_by": []
     },
     {
@@ -246,15 +293,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d11b44a5f9e1",
-      "title": "Young actors prepare to stage ‘A Charlie Brown Christmas’ in Skowhegan | Photos",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-17T16:16:12+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/young-actors-prepare-to-stage-a-charlie-brown-christmas-in-skowhegan-photos/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "f83914939a89",
       "title": "Leaked records: Feds investigating UMaine after woman allegedly billed for work with dead Mainers",
       "source": "The Maine Monitor",
@@ -270,42 +308,6 @@
       "section": "Maine",
       "published": "2026-12-17T14:12:03+00:00",
       "url": "https://www.pressherald.com/2026/12/17/mainers-need-a-mary-bailey-society-in-the-modern-age-column/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b62f2b4691f8",
-      "title": "Bangor Fears HIV More Than Dead Bodies: The 1980s Panic Is Still Running Maine’s Needle Policy",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-17T15:41:08+00:00",
-      "url": "https://www.themainewire.com/2026/12/bangor-fears-hiv-more-than-dead-bodies-the-1980s-panic-is-still-running-maines-needle-policy/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3d139293950e",
-      "title": "Two Arrested After California Freeway Chase Leads to $200 Million in Stolen Nvidia Chips",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-17T15:27:33+00:00",
-      "url": "https://www.themainewire.com/2026/12/two-arrested-after-california-freeway-chase-leads-to-200-million-in-stolen-nvidia-chips/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "df239a18824b",
-      "title": "Jay Select Board selects new members for town Planning Board, Budget Committee",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-16T17:51:23+00:00",
-      "url": "https://themainemonitor.org/jay-new-members-planning-board-budget-committee/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1feb6f87bd41",
-      "title": "‘Buy America’ act is delaying 2 Biddeford housing projects and could hurt others, developers say",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-17T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/17/buy-america-act-is-delaying-2-biddeford-housing-projects-and-could-hurt-others-developers-say/",
       "also_covered_by": []
     }
   ]
