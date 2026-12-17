@@ -1,73 +1,71 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-16/01-poland-spring-permit-renewed-amid-drought-concer.png",
-      "headline": "Poland Spring permit renewed amid drought concerns",
+      "file": "cards/2026-12-17/01-device-found-on-umaine-campus-amid-bomb-threat.png",
+      "headline": "Device found on UMaine campus amid bomb threat",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/climate/2026-12-16/poland-spring-permit-renewed-amid-drought-concerns",
+      "url": "https://www.mainepublic.org/2026-12-17/device-found-on-umaine-campus-amid-bomb-threat",
       "towns": [],
       "topics": [],
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-16/02-portland-police-department-rolls-out-new-bodycam.png",
-      "headline": "Portland Police Department rolls out new bodycam translation technology",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-16/portland-police-department-rolls-out-new-bodycam-translation-technology",
-      "towns": [
-        "Portland"
-      ],
-      "topics": [],
-      "date": "2026-12-16",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-16/03-maine-s-unemployment-system-temporarily-offline.png",
-      "headline": "Maine's unemployment system temporarily offline due to cyberattack",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/maine/2026-12-16/maines-unemployment-system-temporarily-offline-due-to-cyberattack",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-16",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-16/04-gov-elect-hannah-pingree-taps-longtime-public-he.png",
-      "headline": "Gov.-elect Hannah Pingree taps longtime public health official to lead Maine DHHS",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/health/2026-12-16/gov-elect-hannah-pingree-taps-longtime-public-health-official-to-lead-maine-dhhs",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-16",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-16/05-minnesota-waits-to-see-if-the-immigration-office.png",
-      "headline": "Minnesota waits to see if the immigration officer charged in Alex Pretti\u2019s death turns himself in",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/16/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in/",
+      "file": "cards/2026-12-17/02-new-charges-filed-in-fraud-case-against-maine-he.png",
+      "headline": "New charges filed in fraud case against Maine healthcare provider",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider/",
       "towns": [],
       "topics": [
-        "immigration"
+        "fraud"
       ],
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-16/06-jay-select-board-selects-new-members-for-town-pl.png",
-      "headline": "Jay Select Board selects new members for town Planning Board, Budget Committee",
-      "source": "The Maine Monitor",
-      "url": "https://themainemonitor.org/jay-new-members-planning-board-budget-committee/",
+      "file": "cards/2026-12-17/03-nh-police-searching-for-missing-plane-believe-pi.png",
+      "headline": "NH Police Searching for Missing Plane Believe Pilot, Previously Convicted of Passport Fraud, is No Longer in the U.S.",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/nh-police-searching-for-missing-plane-believe-pilot-previously-convicted-of-passport-fraud-is-no-longer-in-the-u-s/",
       "towns": [],
       "topics": [
-        "budget"
+        "fraud"
       ],
-      "date": "2026-12-16",
+      "date": "2026-12-17",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-17/04-gov-elect-pingree-nominates-emily-cain-to-lead-f.png",
+      "headline": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-17",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-17/05-praising-compromise-susan-collins-bids-farewell.png",
+      "headline": "Praising compromise, Susan Collins bids farewell to US Senate",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-17",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-17/06-maine-house-progressives-question-transfer-of-ef.png",
+      "headline": "Maine House progressives question transfer of efficiency funding to heating subsidies",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-17",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-16.md"
+  "editorial_queue": "editorials/queue-2026-12-17.md"
 }
