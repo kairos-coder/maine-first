@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-17T22:58:14+00:00",
-  "status": "Wire updated 2026-12-17T22:58:14+00:00 · 33 events from 34 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 33,
+  "built": "2026-12-18T02:03:45+00:00",
+  "status": "Wire updated 2026-12-18T02:03:45+00:00 · 32 events from 34 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 32,
   "total_items": 34,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -34,21 +34,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "55d26efec62c",
-      "title": "More people left the US than moved into it amid Trump’s immigration crackdown, census data show",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-17T18:48:31+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/nation/more-people-left-the-us-than-moved-into-it-amid-trumps-immigration-crackdown-census-data-show/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "d28dc108985d",
       "title": "Portland Police Department rolls out new bodycam translation technology",
       "source": "Maine Public",
       "section": "Courts & Crime",
       "published": "2026-12-16T20:01:48+00:00",
       "url": "https://www.mainepublic.org/courts-and-crime/2026-12-16/portland-police-department-rolls-out-new-bodycam-translation-technology",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c237c28de8b4",
+      "title": "Voters in midcoast town approve $30K for cell phone tower lawsuit",
+      "source": "Bangor Daily News",
+      "section": "Towns",
+      "published": "2026-12-17T23:01:34+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/midcoast/midcoast-government/voters-in-midcoast-town-approve-30k-for-cell-phone-tower-lawsuit/",
       "also_covered_by": []
     },
     {
@@ -68,57 +68,30 @@
       ]
     },
     {
-      "dedupe_key": "fb976a702739",
-      "title": "A Minnesota prosecutor charged an immigration agent with murder. Could the same happen in Maine?",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-17T17:38:56+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/a-minnesota-prosecutor-charged-an-immigration-agent-with-murder-could-the-same-happen-in-maine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "50b027cfafd0",
-      "title": "Federal agents join the hunt for whoever left a dynamite-like device at UMaine",
+      "dedupe_key": "5d781336d1ff",
+      "title": "UMaine will be open again Friday after bomb scare",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-17T22:52:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/federal-agents-join-the-hunt-for-whoever-left-a-dynamite-like-device-at-umaine/",
+      "published": "2026-12-18T01:20:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/umaine-to-reopen-after-bomb-scare/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0fb932b54871",
-      "title": "Pingree’s Pick to Lead Maine DHHS Pledges to Root Out Fraud and Waste",
-      "source": "The Maine Wire",
-      "section": "Legislature",
-      "published": "2026-12-17T20:44:07+00:00",
-      "url": "https://www.themainewire.com/2026/12/pingrees-pick-to-lead-maine-dhhs-pledges-to-root-out-fraud-and-waste/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8331a469873f",
-      "title": "New charges filed in fraud case against Maine healthcare provider",
-      "source": "Sun Journal",
-      "section": "Courts & Crime",
-      "published": "2026-12-17T16:02:46+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider-2/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7d3048219cb6",
-      "title": "People can now bring guns into public buildings at Acadia National Park",
+      "dedupe_key": "297f0499b775",
+      "title": "AP source: 2 LaGuardia controllers were suspended rather, not fired, for leaving early before crash",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-17T22:15:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/hancock/hancock-culture/guns-now-allowed-public-buildings-acadia-national-park/",
+      "published": "2026-12-18T01:03:04+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/nation/ap-source-2-laguardia-controllers-were-suspended-rather-not-fired-for-leaving-early-before-crash/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8472e76661ae",
-      "title": "FedEx pilots said the brakes didn’t seem to slow plane before it overran a Miami runway last month",
+      "dedupe_key": "aab6f9deb8a9",
+      "title": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment",
       "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-17T21:43:14+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/nation/fedex-pilots-said-the-brakes-didnt-seem-to-slow-plane-before-it-overran-a-miami-runway-last-month/",
+      "section": "Towns",
+      "published": "2026-12-18T00:58:15+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/17/nation/judicial-council-reprimands-texas-federal-judge-and-says-her-conduct-may-warrant-impeachment/",
       "also_covered_by": []
     },
     {
@@ -140,13 +113,74 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "376808417eb9",
-      "title": "Out of Reach: The quiet struggle for transgender healthcare in Maine",
+      "dedupe_key": "fb976a702739",
+      "title": "A Minnesota prosecutor charged an immigration agent with murder. Could the same happen in Maine?",
       "source": "Sun Journal",
-      "section": "Health",
-      "published": "2026-12-17T22:12:32+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/out-of-reach-the-quiet-struggle-for-transgender-healthcare-in-maine-3/",
+      "section": "Maine",
+      "published": "2026-12-17T17:38:56+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/a-minnesota-prosecutor-charged-an-immigration-agent-with-murder-could-the-same-happen-in-maine/",
       "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8331a469873f",
+      "title": "New charges filed in fraud case against Maine healthcare provider",
+      "source": "Sun Journal",
+      "section": "Courts & Crime",
+      "published": "2026-12-17T16:02:46+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider-2/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7a2e0778e262",
+      "title": "‘It felt 100% real,’ Lewiston superintendent says about hoax call",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-18T01:01:28+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/it-felt-100-real-lewiston-superintendent-says-about-hoax-call/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0fb932b54871",
+      "title": "Pingree’s Pick to Lead Maine DHHS Pledges to Root Out Fraud and Waste",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-17T20:44:07+00:00",
+      "url": "https://www.themainewire.com/2026/12/pingrees-pick-to-lead-maine-dhhs-pledges-to-root-out-fraud-and-waste/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6928bf6b93c0",
+      "title": "Augusta Popeyes to make property improvements following permit violations",
+      "source": "Central Maine",
+      "section": "Legislature",
+      "published": "2026-12-18T01:14:36+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/augusta-popeyes-to-make-property-improvements-following-permit-violations/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "86c4480974d4",
+      "title": "Driver collides with school bus carrying 2 students in Standish",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-18T00:23:45+00:00",
+      "url": "https://www.pressherald.com/2026/12/17/driver-collides-with-school-bus-carrying-2-students-in-standish/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "15a69cf216df",
+      "title": "Watch: Cape Elizabeth basketball is the Varsity Maine boys team of the week",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-17T23:04:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/watch-cape-elizabeth-basketball-is-the-varsity-maine-boys-team-of-the-week/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "Watch: Lewiston basketball is the Varsity Maine girls team of the week",
+          "url": "https://www.centralmaine.com/2026/12/17/watch-lewiston-basketball-is-the-varsity-maine-girls-team-of-the-week/",
+          "published": "2026-12-17T22:33:13+00:00"
+        }
+      ]
     },
     {
       "dedupe_key": "ee8cd6b47c87",
@@ -167,21 +201,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b66b51c7a20c",
-      "title": "Watch: Lewiston basketball is the Varsity Maine girls team of the week",
+      "dedupe_key": "376808417eb9",
+      "title": "Out of Reach: The quiet struggle for transgender healthcare in Maine",
       "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-17T22:33:13+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/watch-lewiston-basketball-is-the-varsity-maine-girls-team-of-the-week/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "699c5e19670d",
-      "title": "Portland police embed AI-powered translation tool into officers’ body cameras",
-      "source": "Portland Press Herald",
-      "section": "Energy",
-      "published": "2026-12-17T21:22:11+00:00",
-      "url": "https://www.pressherald.com/2026/12/17/portland-police-to-embed-ai-powered-translation-tool-into-officers-body-cameras/",
+      "section": "Health",
+      "published": "2026-12-17T22:12:32+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/out-of-reach-the-quiet-struggle-for-transgender-healthcare-in-maine-3/",
       "also_covered_by": []
     },
     {
@@ -194,12 +219,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "3633457e13cb",
-      "title": "Celtics draft pick Dillon Mitchell embracing patience at start of career",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-17T19:58:10+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/celtics-draft-pick-dillon-mitchell-embracing-patience-at-start-of-career/",
+      "dedupe_key": "699c5e19670d",
+      "title": "Portland police embed AI-powered translation tool into officers’ body cameras",
+      "source": "Portland Press Herald",
+      "section": "Energy",
+      "published": "2026-12-17T21:22:11+00:00",
+      "url": "https://www.pressherald.com/2026/12/17/portland-police-to-embed-ai-powered-translation-tool-into-officers-body-cameras/",
       "also_covered_by": []
     },
     {
@@ -221,15 +246,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9b5815e6d9ec",
-      "title": "Vermont Gang Rape Suspect Released to a St. Michael’s Dorm Housing Students With Disabilities",
-      "source": "The Maine Wire",
-      "section": "Land & Sea",
-      "published": "2026-12-17T21:15:00+00:00",
-      "url": "https://www.themainewire.com/2026/12/vermont-gang-rape-suspect-released-to-a-st-michaels-dorm-housing-students-with-disabilities/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "b488a10f3e8b",
       "title": "Unity officials review new contract for emergency medical services ahead of likely renewal",
       "source": "The Maine Monitor",
@@ -239,21 +255,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "fbac24788753",
-      "title": "H&R Block to Pay $5 Million in Multi-State Settlement Over Advertising Practices",
+      "dedupe_key": "9b5815e6d9ec",
+      "title": "Vermont Gang Rape Suspect Released to a St. Michael’s Dorm Housing Students With Disabilities",
       "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-17T20:47:34+00:00",
-      "url": "https://www.themainewire.com/2026/12/hr-block-to-pay-5-million-in-multi-state-settlement-over-advertising-practices/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a53d0fe4f677",
-      "title": "Celtics give president of basketball operations Brad Stevens an extension",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-17T17:52:11+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/celtics-give-president-of-basketball-operations-brad-stevens-extension/",
+      "section": "Land & Sea",
+      "published": "2026-12-17T21:15:00+00:00",
+      "url": "https://www.themainewire.com/2026/12/vermont-gang-rape-suspect-released-to-a-st-michaels-dorm-housing-students-with-disabilities/",
       "also_covered_by": []
     },
     {
@@ -266,12 +273,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ae2fa5ea81aa",
-      "title": "Thomas College announces plan to start women’s flag football program",
-      "source": "Central Maine",
+      "dedupe_key": "fbac24788753",
+      "title": "H&R Block to Pay $5 Million in Multi-State Settlement Over Advertising Practices",
+      "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-17T17:27:12+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/thomas-college-announces-womens-flag-football-program/",
+      "published": "2026-12-17T20:47:34+00:00",
+      "url": "https://www.themainewire.com/2026/12/hr-block-to-pay-5-million-in-multi-state-settlement-over-advertising-practices/",
       "also_covered_by": []
     },
     {
@@ -299,15 +306,6 @@
       "section": "Legislature",
       "published": "2026-12-17T15:56:07+00:00",
       "url": "https://themainemonitor.org/feds-investigating-umaine-billed-work-dead-mainers/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "84621c0fecc5",
-      "title": "Mainers need a Mary Bailey Society in the modern age | Column",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-17T14:12:03+00:00",
-      "url": "https://www.pressherald.com/2026/12/17/mainers-need-a-mary-bailey-society-in-the-modern-age-column/",
       "also_covered_by": []
     }
   ]
