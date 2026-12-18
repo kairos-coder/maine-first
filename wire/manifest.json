@@ -1,11 +1,29 @@
 {
-  "built": "2026-12-18T20:22:11+00:00",
-  "status": "Wire updated 2026-12-18T20:22:11+00:00 · 33 events from 34 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-18T23:49:45+00:00",
+  "status": "Wire updated 2026-12-18T23:49:45+00:00 · 33 events from 33 items · 0 pending link check · curated by hand and by rule",
   "total_events": 33,
-  "total_items": 34,
+  "total_items": 33,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "11c501d7db8b",
+      "title": "Swanville residents create new board game about lobstering in Penobscot Bay",
+      "source": "Maine Public",
+      "section": "Land & Sea",
+      "published": "2026-12-18T23:00:32+00:00",
+      "url": "https://www.mainepublic.org/arts-and-culture/2026-12-18/swanville-residents-create-new-board-game-about-lobstering-in-penobscot-bay",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f4892f12d22f",
+      "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
+      "source": "Maine Public",
+      "section": "Legislature",
+      "published": "2026-12-18T21:03:04+00:00",
+      "url": "https://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "ae065e364c9b",
       "title": "Poland Spring permit renewed amid drought concerns",
@@ -13,6 +31,15 @@
       "section": "Land & Sea",
       "published": "2026-12-16T16:18:50+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-16/poland-spring-permit-renewed-amid-drought-concerns",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f74c8a61ca26",
+      "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-18T21:26:29+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/nation/what-to-know-about-elizabeth-holmes-and-her-fight-to-get-her-fraud-conviction-thrown-out/",
       "also_covered_by": []
     },
     {
@@ -34,6 +61,15 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "4953a9e6ee2e",
+      "title": "2 Mainers on shortlist for Oscar nominations",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T23:28:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/state/state-culture/mainers-oscar-nomination-shortlist/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "b2ef946b4689",
       "title": "Walz, in last speech as governor, says an ‘authoritarian in the White House’ won’t break Minnesota",
       "source": "Bangor Daily News",
@@ -52,39 +88,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "de8da020ee23",
-      "title": "Search resumes for Maine scallop diver who never resurfaced",
+      "dedupe_key": "8118191d69c4",
+      "title": "UMaine won’t say where dynamite-like device was found or what it was made of",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-18T19:59:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/midcoast/midcoast-police-courts/search-resumes-maine-scallop-diver/",
+      "published": "2026-12-18T23:01:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/bangor/bangor-police-courts/umaine-dynamite-like-device/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8d65b882d22d",
-      "title": "Orono’s Moritz Wutzler hails from Germany. Through sports he’s getting used to life in Maine.",
+      "dedupe_key": "22225d043afd",
+      "title": "Houlton hospital aims to build new $210M facility",
       "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T19:44:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/sports/high-school-basketball/orono-basketball-moritz-wutzler/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "38ac6b5e252b",
-      "title": "51st case reported in Penobscot County HIV outbreak",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T19:35:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/penobscot/penobscot-health/51st-case-penobscot-county-hiv-outbreak/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d39704f51201",
-      "title": "Oklahoma’s Richard Glossip tells AP his case shows the risk of executing ‘somebody innocent’",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T19:17:19+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/nation/oklahomas-richard-glossip-tells-ap-his-case-shows-the-risk-of-executing-somebody-innocent/",
+      "section": "Health",
+      "published": "2026-12-18T22:55:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/aroostook/aroostook-health/new-houlton-hospital-plan/",
       "also_covered_by": []
     },
     {
@@ -103,14 +121,34 @@
       "section": "Legislature",
       "published": "2026-12-16T18:36:21+00:00",
       "url": "https://www.mainepublic.org/health/2026-12-16/gov-elect-hannah-pingree-taps-longtime-public-health-official-to-lead-maine-dhhs",
-      "also_covered_by": [
-        {
-          "source": "Maine Public",
-          "title": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
-          "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
-          "published": "2026-12-15T23:30:18+00:00"
-        }
-      ]
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "13852a2fdcef",
+      "title": "Maine’s ACA enrollment for next year down by 14%",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-18T22:59:34+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/maines-aca-enrollment-for-next-year-down-by-14/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "43a6c5774ecc",
+      "title": "Paris Planning Board, residents scrutinize middle school construction project",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-18T22:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/paris-planning-board-residents-scrutinize-middle-school-construction-project/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7c673864cb4a",
+      "title": "What to do if you’re stuck on the road in a Maine winter storm",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-18T21:52:15+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/what-to-do-if-youre-stuck-on-the-road-in-a-maine-winter-storm/",
+      "also_covered_by": []
     },
     {
       "dedupe_key": "ad60d6458cf6",
@@ -122,66 +160,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "65dc2d0e9379",
-      "title": "Praising compromise, Susan Collins bids farewell to US Senate",
-      "source": "Maine Public",
-      "section": "Legislature",
-      "published": "2026-12-15T22:58:36+00:00",
-      "url": "https://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ccf4012d7f7e",
-      "title": "Maine House progressives question transfer of efficiency funding to heating subsidies",
-      "source": "Maine Public",
-      "section": "Legislature",
-      "published": "2026-12-15T22:33:42+00:00",
-      "url": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ec6ce1609da1",
-      "title": "Emergency shelter in Rumford to be open again Friday night",
+      "dedupe_key": "f3e93de14990",
+      "title": "Norway man indicted after shooting wife in the leg",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-18T19:57:32+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/emergency-shelter-in-rumford-to-be-open-again-friday-night/",
+      "published": "2026-12-18T21:04:06+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/norway-man-indicted-after-shooting-wife-in-the-leg/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "265306f0ec4c",
-      "title": "Driver killed in 2-car crash in Jonesboro",
-      "source": "Sun Journal",
+      "dedupe_key": "1080b088668e",
+      "title": "Biddeford receives $14K from federal government for expenses after ICE shooting",
+      "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-18T19:52:55+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/driver-killed-in-2-car-crash-in-jonesboro/",
+      "published": "2026-12-18T21:02:41+00:00",
+      "url": "https://www.pressherald.com/2026/12/18/biddeford-receives-14k-from-federal-government-for-expenses-after-ice-shooting/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "69ca24f95e5e",
-      "title": "Maine soccer player sees his son for the first time after nearly 16 months in ICE detention",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-18T19:16:19+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/maine-soccer-player-sees-his-son-for-the-first-time-after-nearly-16-months-in-ice-detention/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "26559e31d58f",
-      "title": "Rising tensions within Wilton Select Board reach boiling point",
-      "source": "The Maine Monitor",
-      "section": "Towns",
-      "published": "2026-12-18T20:18:25+00:00",
-      "url": "https://themainemonitor.org/wilton-rising-tensions-reach-boiling-point/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "951a0961fa3d",
-      "title": "Gardiner officials grant licenses to cannabis operations that broke rules by starting to grow before approval",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-18T19:59:38+00:00",
-      "url": "https://themainemonitor.org/gardiner-grants-cannabis-licenses-despite-broken-rules/",
+      "dedupe_key": "057f35ae7258",
+      "title": "Windham police respond to River Road after firearm discharges, injuring 1",
+      "source": "Portland Press Herald",
+      "section": "Courts & Crime",
+      "published": "2026-12-18T21:00:45+00:00",
+      "url": "https://www.pressherald.com/2026/12/18/windham-police-responding-to-crime-scene-on-river-road-2/",
       "also_covered_by": []
     },
     {
@@ -194,21 +196,48 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9260c9c9f262",
-      "title": "Oxford Select Board renews medical cannabis, junkyard licenses",
+      "dedupe_key": "19f245ab94b7",
+      "title": "As another maternity unit closes, Maine officials evaluate lessons learned",
       "source": "The Maine Monitor",
-      "section": "Towns",
-      "published": "2026-12-18T19:44:16+00:00",
-      "url": "https://themainemonitor.org/oxford-renews-medical-cannabis-junkyard-licenses/",
+      "section": "Maine",
+      "published": "2026-12-18T20:55:36+00:00",
+      "url": "https://themainemonitor.org/maternity-unit-closures-lessons-learned/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "3fb89f25459d",
-      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he’ll sign it",
-      "source": "Sun Journal",
-      "section": "Legislature",
-      "published": "2026-12-18T18:24:29+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-and-trump-says-hell-sign-it/",
+      "dedupe_key": "26559e31d58f",
+      "title": "Rising tensions within Wilton Select Board reach boiling point",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-18T20:18:25+00:00",
+      "url": "https://themainemonitor.org/wilton-rising-tensions-reach-boiling-point/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1be195ba8273",
+      "title": "Lutnick Says Treasury Secretary ‘Was Wrong’ About Chip Firm Accused Of Smuggling To China",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-18T22:40:41+00:00",
+      "url": "https://www.themainewire.com/2026/12/lutnick-says-treasury-secretary-was-wrong-about-chip-firm-accused-of-smuggling-to-china/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "951a0961fa3d",
+      "title": "Gardiner officials grant licenses to cannabis operations that broke rules by starting to grow before approval",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-18T19:59:38+00:00",
+      "url": "https://themainemonitor.org/gardiner-grants-cannabis-licenses-despite-broken-rules/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "75b5bfdad673",
+      "title": "Hearts of Pine add veteran midfielder Andre Lewis for 2027 season",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-18T19:45:47+00:00",
+      "url": "https://www.centralmaine.com/2026/12/18/hearts-of-pine-add-veteran-midfielder-andre-lewis-for-2027-season/",
       "also_covered_by": []
     },
     {
@@ -266,48 +295,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "07aa14735821",
-      "title": "LeBron James on Cooper Flagg: ‘He’s so great for the game’",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-18T15:17:02+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/cooper-flagg-impresses-lebron-james-hes-so-great-for-the-game/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "601aacb13e22",
-      "title": "Lewiston Parents Demand Metal Detectors at High School Following Gun Threat and Lockdown",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-18T14:27:16+00:00",
-      "url": "https://www.themainewire.com/2026/12/lewiston-parents-demand-metal-detectors-at-high-school-following-gun-threat-and-lockdown/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "fcec116214bc",
       "title": "What are those M symbols on Portland sidewalks?",
       "source": "Portland Press Herald",
       "section": "Land & Sea",
       "published": "2026-12-18T09:00:00+00:00",
       "url": "https://www.pressherald.com/2026/12/18/what-are-those-m-symbols-on-portland-sidewalks/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "86c4480974d4",
-      "title": "Driver collides with school bus carrying 2 students in Standish",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-18T00:23:45+00:00",
-      "url": "https://www.pressherald.com/2026/12/17/driver-collides-with-school-bus-carrying-2-students-in-standish/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "699c5e19670d",
-      "title": "Portland police embed AI-powered translation tool into officers’ body cameras",
-      "source": "Portland Press Herald",
-      "section": "Energy",
-      "published": "2026-12-17T21:22:11+00:00",
-      "url": "https://www.pressherald.com/2026/12/17/portland-police-to-embed-ai-powered-translation-tool-into-officers-body-cameras/",
       "also_covered_by": []
     }
   ]
