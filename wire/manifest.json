@@ -1,20 +1,11 @@
 {
-  "built": "2026-12-18T02:03:45+00:00",
-  "status": "Wire updated 2026-12-18T02:03:45+00:00 · 32 events from 34 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 32,
+  "built": "2026-12-18T08:38:57+00:00",
+  "status": "Wire updated 2026-12-18T08:38:57+00:00 · 33 events from 34 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 33,
   "total_items": 34,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
-    {
-      "dedupe_key": "324da6fd04a7",
-      "title": "Maine panel offers regulations for new Maine data centers",
-      "source": "Maine Public",
-      "section": "Maine",
-      "published": "2026-12-17T22:40:57+00:00",
-      "url": "https://www.mainepublic.org/climate/2026-12-17/maine-panel-offers-regulations-for-new-maine-data-centers",
-      "also_covered_by": []
-    },
     {
       "dedupe_key": "ae065e364c9b",
       "title": "Poland Spring permit renewed amid drought concerns",
@@ -25,12 +16,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "67c85f8e3e0d",
-      "title": "School districts and school boards sue to block rules for federal school choice tax credit",
-      "source": "Bangor Daily News",
-      "section": "Budget & Taxes",
-      "published": "2026-12-17T20:30:59+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/nation/school-districts-and-school-boards-sue-to-block-rules-for-federal-school-choice-tax-credit/",
+      "dedupe_key": "324da6fd04a7",
+      "title": "Maine panel offers regulations for new Maine data centers",
+      "source": "Maine Public",
+      "section": "Maine",
+      "published": "2026-12-17T22:40:57+00:00",
+      "url": "https://www.mainepublic.org/climate/2026-12-17/maine-panel-offers-regulations-for-new-maine-data-centers",
       "also_covered_by": []
     },
     {
@@ -40,15 +31,6 @@
       "section": "Courts & Crime",
       "published": "2026-12-16T20:01:48+00:00",
       "url": "https://www.mainepublic.org/courts-and-crime/2026-12-16/portland-police-department-rolls-out-new-bodycam-translation-technology",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c237c28de8b4",
-      "title": "Voters in midcoast town approve $30K for cell phone tower lawsuit",
-      "source": "Bangor Daily News",
-      "section": "Towns",
-      "published": "2026-12-17T23:01:34+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/midcoast/midcoast-government/voters-in-midcoast-town-approve-30k-for-cell-phone-tower-lawsuit/",
       "also_covered_by": []
     },
     {
@@ -68,33 +50,6 @@
       ]
     },
     {
-      "dedupe_key": "5d781336d1ff",
-      "title": "UMaine will be open again Friday after bomb scare",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T01:20:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/bangor/bangor-police-courts/umaine-to-reopen-after-bomb-scare/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "297f0499b775",
-      "title": "AP source: 2 LaGuardia controllers were suspended rather, not fired, for leaving early before crash",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T01:03:04+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/nation/ap-source-2-laguardia-controllers-were-suspended-rather-not-fired-for-leaving-early-before-crash/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "aab6f9deb8a9",
-      "title": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment",
-      "source": "Bangor Daily News",
-      "section": "Towns",
-      "published": "2026-12-18T00:58:15+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/17/nation/judicial-council-reprimands-texas-federal-judge-and-says-her-conduct-may-warrant-impeachment/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "65dc2d0e9379",
       "title": "Praising compromise, Susan Collins bids farewell to US Senate",
       "source": "Maine Public",
@@ -110,6 +65,51 @@
       "section": "Legislature",
       "published": "2026-12-15T22:33:42+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1ad639eaa89a",
+      "title": "Turning the page on chaos and cruelty: My plan to deliver affordability and accountability",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/opinion/opinion-contributor/chellie-pingree-my-plan-to-deliver-affordability-and-accountability-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e2cd94791f7d",
+      "title": "Belfast to clean up decades-old lead contamination at local nature preserve",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/midcoast/midcoast-environment/belfast-to-clean-up-lead-contamination-at-nature-preserve-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d5fa2329183f",
+      "title": "5 Bangor starter homes you can buy right now for under $250K",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/business/business-housing/bangor-starter-homes-for-sale-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cb90a52979fe",
+      "title": "Building a stronger community is real small town loyalty",
+      "source": "Bangor Daily News",
+      "section": "Towns",
+      "published": "2026-12-18T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/opinion/opinion-contributor/building-stronger-community-small-town-loyalty-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "506c52e97af1",
+      "title": "For this Orono man, Bangor’s reborn Arby’s holds memories of his late wife",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/bangor/bangor-business/bangor-arbys-memories-of-his-late-wife-joam40zk0w/",
       "also_covered_by": []
     },
     {
@@ -131,15 +131,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "7a2e0778e262",
-      "title": "‘It felt 100% real,’ Lewiston superintendent says about hoax call",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-18T01:01:28+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/it-felt-100-real-lewiston-superintendent-says-about-hoax-call/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "0fb932b54871",
       "title": "Pingree’s Pick to Lead Maine DHHS Pledges to Root Out Fraud and Waste",
       "source": "The Maine Wire",
@@ -149,12 +140,57 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6928bf6b93c0",
-      "title": "Augusta Popeyes to make property improvements following permit violations",
+      "dedupe_key": "bb1116d47280",
+      "title": "Cony boys basketball tops Camden Hills in 2OT battle",
       "source": "Central Maine",
-      "section": "Legislature",
-      "published": "2026-12-18T01:14:36+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/augusta-popeyes-to-make-property-improvements-following-permit-violations/",
+      "section": "Maine",
+      "published": "2026-12-18T02:59:22+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/cony-boys-basketball-tops-camden-hills-in-2ot-battle/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3b3b4a7bb0c5",
+      "title": "Cooper Flagg records 1st triple-double of his career in Mavs’ loss to 76ers",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-18T02:50:56+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/cooper-flagg-records-1st-triple-double-of-his-career-in-mavs-loss-to-76ers/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7a2e0778e262",
+      "title": "‘It felt 100% real,’ Lewiston superintendent says about hoax call",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-18T01:01:28+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/it-felt-100-real-lewiston-superintendent-says-about-hoax-call/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "08fedd924a20",
+      "title": "High schools Thursday: Oak Hill girls basketball conquers Lisbon",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-18T02:34:39+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/high-schools-thursday-oak-hill-girls-basketball-conquers-lisbon/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0ad5bcb41589",
+      "title": "Bruins fall flat against Blues",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-18T02:30:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/bruins-fall-flat-against-blues/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e81096067cb4",
+      "title": "Liberal bias obscures the truth about immigration | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-17T09:21:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/17/liberal-bias-obscures-the-truth-about-immigration-letter/",
       "also_covered_by": []
     },
     {
@@ -165,22 +201,6 @@
       "published": "2026-12-18T00:23:45+00:00",
       "url": "https://www.pressherald.com/2026/12/17/driver-collides-with-school-bus-carrying-2-students-in-standish/",
       "also_covered_by": []
-    },
-    {
-      "dedupe_key": "15a69cf216df",
-      "title": "Watch: Cape Elizabeth basketball is the Varsity Maine boys team of the week",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-17T23:04:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/watch-cape-elizabeth-basketball-is-the-varsity-maine-boys-team-of-the-week/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "Watch: Lewiston basketball is the Varsity Maine girls team of the week",
-          "url": "https://www.centralmaine.com/2026/12/17/watch-lewiston-basketball-is-the-varsity-maine-girls-team-of-the-week/",
-          "published": "2026-12-17T22:33:13+00:00"
-        }
-      ]
     },
     {
       "dedupe_key": "ee8cd6b47c87",
@@ -198,24 +218,6 @@
       "section": "Maine",
       "published": "2026-12-17T21:31:33+00:00",
       "url": "https://www.sunjournal.com/2026/12/17/after-record-warmth-western-maine-ski-resorts-communities-celebrate-snowstorms-big-boost/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "376808417eb9",
-      "title": "Out of Reach: The quiet struggle for transgender healthcare in Maine",
-      "source": "Central Maine",
-      "section": "Health",
-      "published": "2026-12-17T22:12:32+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/out-of-reach-the-quiet-struggle-for-transgender-healthcare-in-maine-3/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e81096067cb4",
-      "title": "Liberal bias obscures the truth about immigration | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-17T09:21:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/17/liberal-bias-obscures-the-truth-about-immigration-letter/",
       "also_covered_by": []
     },
     {
@@ -246,6 +248,15 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "df239a18824b",
+      "title": "Jay Select Board selects new members for town Planning Board, Budget Committee",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-16T17:51:23+00:00",
+      "url": "https://themainemonitor.org/jay-new-members-planning-board-budget-committee/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "b488a10f3e8b",
       "title": "Unity officials review new contract for emergency medical services ahead of likely renewal",
       "source": "The Maine Monitor",
@@ -255,30 +266,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9b5815e6d9ec",
-      "title": "Vermont Gang Rape Suspect Released to a St. Michael’s Dorm Housing Students With Disabilities",
-      "source": "The Maine Wire",
-      "section": "Land & Sea",
-      "published": "2026-12-17T21:15:00+00:00",
-      "url": "https://www.themainewire.com/2026/12/vermont-gang-rape-suspect-released-to-a-st-michaels-dorm-housing-students-with-disabilities/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "1700f259eefb",
       "title": "Harpswell and contractor close to settlement in $190K cyberfraud case",
       "source": "Portland Press Herald",
       "section": "Courts & Crime",
       "published": "2026-12-17T17:35:15+00:00",
       "url": "https://www.pressherald.com/2026/12/17/harpswell-and-contractor-close-to-settlement-in-190k-cyber-fraud-case/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "fbac24788753",
-      "title": "H&R Block to Pay $5 Million in Multi-State Settlement Over Advertising Practices",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-17T20:47:34+00:00",
-      "url": "https://www.themainewire.com/2026/12/hr-block-to-pay-5-million-in-multi-state-settlement-over-advertising-practices/",
       "also_covered_by": []
     },
     {
@@ -300,12 +293,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f83914939a89",
-      "title": "Leaked records: Feds investigating UMaine after woman allegedly billed for work with dead Mainers",
-      "source": "The Maine Monitor",
-      "section": "Legislature",
-      "published": "2026-12-17T15:56:07+00:00",
-      "url": "https://themainemonitor.org/feds-investigating-umaine-billed-work-dead-mainers/",
+      "dedupe_key": "9b5815e6d9ec",
+      "title": "Vermont Gang Rape Suspect Released to a St. Michael’s Dorm Housing Students With Disabilities",
+      "source": "The Maine Wire",
+      "section": "Land & Sea",
+      "published": "2026-12-17T21:15:00+00:00",
+      "url": "https://www.themainewire.com/2026/12/vermont-gang-rape-suspect-released-to-a-st-michaels-dorm-housing-students-with-disabilities/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fbac24788753",
+      "title": "H&R Block to Pay $5 Million in Multi-State Settlement Over Advertising Practices",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-17T20:47:34+00:00",
+      "url": "https://www.themainewire.com/2026/12/hr-block-to-pay-5-million-in-multi-state-settlement-over-advertising-practices/",
       "also_covered_by": []
     }
   ]
