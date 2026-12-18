@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-18T15:38:30+00:00",
-  "status": "Wire updated 2026-12-18T15:38:30+00:00 · 33 events from 34 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-18T20:22:11+00:00",
+  "status": "Wire updated 2026-12-18T20:22:11+00:00 · 33 events from 34 items · 0 pending link check · curated by hand and by rule",
   "total_events": 33,
   "total_items": 34,
   "pending": 0,
@@ -16,6 +16,15 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "df340fd4745e",
+      "title": "Federal MaineCare Fraud Case Expands Against Provider That Collected Nearly $48 Million Following Maine Wire Investigation",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-18T16:52:03+00:00",
+      "url": "https://www.themainewire.com/2026/12/federal-mainecare-fraud-case-expands-against-provider-that-collected-nearly-48-million-following-maine-wire-investigation/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "324da6fd04a7",
       "title": "Maine panel offers regulations for new Maine data centers",
       "source": "Maine Public",
@@ -25,48 +34,57 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ad60d6458cf6",
-      "title": "Monmouth committee rejects tax break for Route 202 apartment building",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-18T15:07:48+00:00",
-      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d39691c5b8dd",
-      "title": "New York Woman Pleads Guilty After Identity Fraud at Aroostook County Banks",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-18T14:28:27+00:00",
-      "url": "https://www.themainewire.com/2026/12/new-york-woman-pleads-guilty-after-identity-fraud-at-aroostook-county-banks/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c184c2180aff",
-      "title": "UMaine won’t let the bomb scare hurt students’ final grades",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T15:25:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/bangor/bangor-education/orono-maine-umaine-bomb-scare-student-grades/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d2f4f7962817",
-      "title": "Senate nearing passage of 5-year farm bill to bolster food and agriculture support",
+      "dedupe_key": "b2ef946b4689",
+      "title": "Walz, in last speech as governor, says an ‘authoritarian in the White House’ won’t break Minnesota",
       "source": "Bangor Daily News",
       "section": "Legislature",
-      "published": "2026-12-18T15:14:27+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/nation/senate-nearing-passage-of-5-year-farm-bill-to-bolster-food-and-agriculture-support/",
+      "published": "2026-12-18T19:21:02+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/nation/walz-in-last-speech-as-governor-says-an-authoritarian-in-the-white-house-wont-break-minnesota/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "196120c3c1f2",
-      "title": "Bucksport could lose 44 cruise ship visits from repeated dock upgrade delays",
+      "dedupe_key": "0740ee7895b4",
+      "title": "Power to be restored to most Maine customers today, CMP says",
+      "source": "Sun Journal",
+      "section": "Energy",
+      "published": "2026-12-18T18:27:44+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "de8da020ee23",
+      "title": "Search resumes for Maine scallop diver who never resurfaced",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-18T14:57:26+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/hancock/hancock-government/bucksport-maine-cruise-ships-dock-upgrade-delays/",
+      "published": "2026-12-18T19:59:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/midcoast/midcoast-police-courts/search-resumes-maine-scallop-diver/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8d65b882d22d",
+      "title": "Orono’s Moritz Wutzler hails from Germany. Through sports he’s getting used to life in Maine.",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T19:44:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/sports/high-school-basketball/orono-basketball-moritz-wutzler/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "38ac6b5e252b",
+      "title": "51st case reported in Penobscot County HIV outbreak",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T19:35:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/penobscot/penobscot-health/51st-case-penobscot-county-hiv-outbreak/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d39704f51201",
+      "title": "Oklahoma’s Richard Glossip tells AP his case shows the risk of executing ‘somebody innocent’",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T19:17:19+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/nation/oklahomas-richard-glossip-tells-ap-his-case-shows-the-risk-of-executing-somebody-innocent/",
       "also_covered_by": []
     },
     {
@@ -95,21 +113,12 @@
       ]
     },
     {
-      "dedupe_key": "c598630403ca",
-      "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-      "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-18T14:02:05+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/nation/floating-data-center-will-operate-off-norway-to-show-how-offshore-wind-could-power-ai/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8db8cf13412a",
-      "title": "As tribes fight prediction markets in court, a handful see a business opportunity",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-18T14:01:38+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/nation/as-tribes-fight-prediction-markets-in-court-a-handful-see-a-business-opportunity/",
+      "dedupe_key": "ad60d6458cf6",
+      "title": "Monmouth committee rejects tax break for Route 202 apartment building",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-18T15:07:48+00:00",
+      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
       "also_covered_by": []
     },
     {
@@ -131,6 +140,132 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "ec6ce1609da1",
+      "title": "Emergency shelter in Rumford to be open again Friday night",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-18T19:57:32+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/emergency-shelter-in-rumford-to-be-open-again-friday-night/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "265306f0ec4c",
+      "title": "Driver killed in 2-car crash in Jonesboro",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-18T19:52:55+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/driver-killed-in-2-car-crash-in-jonesboro/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "69ca24f95e5e",
+      "title": "Maine soccer player sees his son for the first time after nearly 16 months in ICE detention",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-18T19:16:19+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/maine-soccer-player-sees-his-son-for-the-first-time-after-nearly-16-months-in-ice-detention/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "26559e31d58f",
+      "title": "Rising tensions within Wilton Select Board reach boiling point",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-18T20:18:25+00:00",
+      "url": "https://themainemonitor.org/wilton-rising-tensions-reach-boiling-point/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "951a0961fa3d",
+      "title": "Gardiner officials grant licenses to cannabis operations that broke rules by starting to grow before approval",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-18T19:59:38+00:00",
+      "url": "https://themainemonitor.org/gardiner-grants-cannabis-licenses-despite-broken-rules/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d39691c5b8dd",
+      "title": "New York Woman Pleads Guilty After Identity Fraud at Aroostook County Banks",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-18T14:28:27+00:00",
+      "url": "https://www.themainewire.com/2026/12/new-york-woman-pleads-guilty-after-identity-fraud-at-aroostook-county-banks/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9260c9c9f262",
+      "title": "Oxford Select Board renews medical cannabis, junkyard licenses",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-18T19:44:16+00:00",
+      "url": "https://themainemonitor.org/oxford-renews-medical-cannabis-junkyard-licenses/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3fb89f25459d",
+      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he’ll sign it",
+      "source": "Sun Journal",
+      "section": "Legislature",
+      "published": "2026-12-18T18:24:29+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-and-trump-says-hell-sign-it/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d18d5cfe6c68",
+      "title": "Christmas cupcakes make a perfect holiday treat",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-18T19:10:38+00:00",
+      "url": "https://www.centralmaine.com/2026/12/18/christmas-cupcakes-make-a-perfect-holiday-treat/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a2d045becf81",
+      "title": "2026 Central Maine Athlete of the Week: Winter Week 1",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-18T17:46:29+00:00",
+      "url": "https://www.centralmaine.com/2026/12/18/2026-central-maine-athlete-of-the-week-winter-week-1/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "70d8abe8dbf8",
+      "title": "School safety doesn’t stop when hold-in-place is lifted | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-18T17:30:04+00:00",
+      "url": "https://www.centralmaine.com/2026/12/18/school-safety-doesnt-stop-when-hold-in-place-is-lifted-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "dff369cd6275",
+      "title": "Skowhegan police officer cleared in fatal February shooting",
+      "source": "Central Maine",
+      "section": "Courts & Crime",
+      "published": "2026-12-18T16:35:18+00:00",
+      "url": "https://www.centralmaine.com/2026/12/18/skowhegan-police-officer-cleared-in-fatal-february-shooting/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "078f52c91cb9",
+      "title": "Windham deals with fallout from financial errors",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-18T15:58:44+00:00",
+      "url": "https://www.pressherald.com/2026/12/18/windham-deals-with-fallout-from-financial-errors/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "93f6050334cb",
+      "title": "Former Dike-Newell site is likely spot for new Bath elementary school",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-18T15:37:45+00:00",
+      "url": "https://www.pressherald.com/2026/12/18/former-dike-newell-site-is-likely-spot-for-new-bath-elementary-school/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "07aa14735821",
       "title": "LeBron James on Cooper Flagg: ‘He’s so great for the game’",
       "source": "Central Maine",
@@ -149,102 +284,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "dfd07ae13e3f",
-      "title": "Maine’s $50 Million Heating Relief Proposal: Will the Money Reach Those Who Need It Most?",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-18T13:46:52+00:00",
-      "url": "https://www.themainewire.com/2026/12/maines-50-million-heating-relief-proposal-will-the-money-reach-those-who-need-it-most/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9c28796da0ae",
-      "title": "More and more Maine families without stable homes are requesting Press Herald Toy Fund aid",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-18T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/more-and-more-maine-families-without-stable-homes-are-requesting-press-herald-toy-fund-aid/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0b62779783e3",
-      "title": "Tips for bringing more light to a Maine winter ? | Sun Spots",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-18T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/tips-for-bringing-more-light-to-a-maine-winter-sun-spots/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1efbdda7efee",
-      "title": "A Portland woman found her Spotify ‘twin’ in France",
-      "source": "Sun Journal",
-      "section": "Land & Sea",
-      "published": "2026-12-18T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/spotify-users-in-maine-and-worldwide-seek-connection-with-audio-twins/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0f21be026f41",
-      "title": "Lewiston Salvation Army helps Santa this year with gifts to 800 kids and 376 families",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-18T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/lewiston-salvation-army-helps-santa-this-year-with-gifts-to-800-kids-and-376-families/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "744704ec530b",
-      "title": "A 9-year-old Auburn boy wanted to fight hunger. The community stepped up.",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-18T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/a-9-year-old-auburn-boy-wanted-to-fight-hunger-the-community-stepped-up/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d801e815bb26",
-      "title": "Washington is MIA on AI. Maine can take up the slack. | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-18T09:55:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/washington-is-mia-on-ai-maine-can-take-up-the-slack-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "671e9cd0681a",
-      "title": "Dental care in Maine is unaffordable, inaccessible | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-18T09:19:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/dental-care-in-maine-is-unaffordable-inaccessible-opinion/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "fcec116214bc",
       "title": "What are those M symbols on Portland sidewalks?",
       "source": "Portland Press Herald",
       "section": "Land & Sea",
       "published": "2026-12-18T09:00:00+00:00",
       "url": "https://www.pressherald.com/2026/12/18/what-are-those-m-symbols-on-portland-sidewalks/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f932b766501b",
-      "title": "Helping women stay strong as they age is good for Maine | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-18T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/helping-women-stay-strong-as-they-age-is-good-for-maine-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a3b89aa773c2",
-      "title": "Maine’s towns and organizations need to tighten up | Letter",
-      "source": "Central Maine",
-      "section": "Towns",
-      "published": "2026-12-18T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/maines-towns-and-organizations-need-to-tighten-up-letter/",
       "also_covered_by": []
     },
     {
@@ -257,57 +302,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "df239a18824b",
-      "title": "Jay Select Board selects new members for town Planning Board, Budget Committee",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-16T17:51:23+00:00",
-      "url": "https://themainemonitor.org/jay-new-members-planning-board-budget-committee/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "699c5e19670d",
       "title": "Portland police embed AI-powered translation tool into officers’ body cameras",
       "source": "Portland Press Herald",
       "section": "Energy",
       "published": "2026-12-17T21:22:11+00:00",
       "url": "https://www.pressherald.com/2026/12/17/portland-police-to-embed-ai-powered-translation-tool-into-officers-body-cameras/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "efa2c7f576ff",
-      "title": "Waterville police chief to correct error that limited Augusta’s access to shared federal grant",
-      "source": "The Maine Monitor",
-      "section": "Legislature",
-      "published": "2026-12-17T19:57:03+00:00",
-      "url": "https://themainemonitor.org/waterville-police-chief-correcting-grant-error/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7737d788d3f2",
-      "title": "Blasting begins in Winslow as Sunset Heights sewer and storm drain work gets underway",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-17T19:01:06+00:00",
-      "url": "https://themainemonitor.org/winslow-sunset-heights-blasting-begins/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1700f259eefb",
-      "title": "Harpswell and contractor close to settlement in $190K cyberfraud case",
-      "source": "Portland Press Herald",
-      "section": "Courts & Crime",
-      "published": "2026-12-17T17:35:15+00:00",
-      "url": "https://www.pressherald.com/2026/12/17/harpswell-and-contractor-close-to-settlement-in-190k-cyber-fraud-case/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4b344686cb50",
-      "title": "Gray Town Council lays out process for filling vacant seat following resignation",
-      "source": "Portland Press Herald",
-      "section": "Towns",
-      "published": "2026-12-17T16:36:25+00:00",
-      "url": "https://www.pressherald.com/2026/12/17/gray-town-council-lays-out-process-for-filling-vacant-seat-following-resignation/",
       "also_covered_by": []
     }
   ]
