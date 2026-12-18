@@ -1,71 +1,75 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-17/01-device-found-on-umaine-campus-amid-bomb-threat.png",
-      "headline": "Device found on UMaine campus amid bomb threat",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/2026-12-17/device-found-on-umaine-campus-amid-bomb-threat",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-17",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-17/02-new-charges-filed-in-fraud-case-against-maine-he.png",
-      "headline": "New charges filed in fraud case against Maine healthcare provider",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider/",
-      "towns": [],
-      "topics": [
-        "fraud"
-      ],
-      "date": "2026-12-17",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-17/03-nh-police-searching-for-missing-plane-believe-pi.png",
-      "headline": "NH Police Searching for Missing Plane Believe Pilot, Previously Convicted of Passport Fraud, is No Longer in the U.S.",
+      "file": "cards/2026-12-18/01-federal-mainecare-fraud-case-expands-against-pro.png",
+      "headline": "Federal MaineCare Fraud Case Expands Against Provider That Collected Nearly $48 Million Following Maine Wire Investigation",
       "source": "The Maine Wire",
-      "url": "https://www.themainewire.com/2026/12/nh-police-searching-for-missing-plane-believe-pilot-previously-convicted-of-passport-fraud-is-no-longer-in-the-u-s/",
+      "url": "https://www.themainewire.com/2026/12/federal-mainecare-fraud-case-expands-against-provider-that-collected-nearly-48-million-following-maine-wire-investigation/",
+      "towns": [],
+      "topics": [
+        "MaineCare",
+        "fraud",
+        "mill"
+      ],
+      "date": "2026-12-18",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-18/02-maine-panel-offers-regulations-for-new-maine-dat.png",
+      "headline": "Maine panel offers regulations for new Maine data centers",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/climate/2026-12-17/maine-panel-offers-regulations-for-new-maine-data-centers",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-18",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-18/03-monmouth-committee-rejects-tax-break-for-route-2.png",
+      "headline": "Monmouth committee rejects tax break for Route 202 apartment building",
+      "source": "The Maine Monitor",
+      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
+      "towns": [],
+      "topics": [
+        "tax"
+      ],
+      "date": "2026-12-18",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-18/04-cooper-flagg-gets-his-1st-career-triple-double-a.png",
+      "headline": "Cooper Flagg gets his 1st career triple-double at age 19 and impresses even LeBron James",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/18/sports/professional-basketball/maine-cooper-flagg-triple-double-lebron-james/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-18",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-18/05-hannah-pingree-wants-to-keep-diane-dunn-as-leade.png",
+      "headline": "Hannah Pingree wants to keep Diane Dunn as leader of Maine National Guard",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/18/politics/state-politics/maine-hannah-pingree-diane-dunn-national-guard-defense-ema-commissioner/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-18",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-18/06-new-york-woman-pleads-guilty-after-identity-frau.png",
+      "headline": "New York Woman Pleads Guilty After Identity Fraud at Aroostook County Banks",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/new-york-woman-pleads-guilty-after-identity-fraud-at-aroostook-county-banks/",
       "towns": [],
       "topics": [
         "fraud"
       ],
-      "date": "2026-12-17",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-17/04-gov-elect-pingree-nominates-emily-cain-to-lead-f.png",
-      "headline": "Gov.-elect Pingree nominates Emily Cain to lead finance agency",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/politics/2026-12-15/gov-elect-pingree-nominates-emily-cain-to-lead-finance-agency",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-17",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-17/05-praising-compromise-susan-collins-bids-farewell.png",
-      "headline": "Praising compromise, Susan Collins bids farewell to US Senate",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/politics/2026-12-15/praising-compromise-susan-collins-bids-farewell-to-us-senate",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-17",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-17/06-maine-house-progressives-question-transfer-of-ef.png",
-      "headline": "Maine House progressives question transfer of efficiency funding to heating subsidies",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/climate/2026-12-15/maine-house-progressives-question-transfer-of-efficiency-funding-to-heating-subsidies",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-17.md"
+  "editorial_queue": "editorials/queue-2026-12-18.md"
 }
