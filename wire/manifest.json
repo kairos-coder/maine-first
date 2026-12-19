@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-19T19:35:41+00:00",
-  "status": "Wire updated 2026-12-19T19:35:41+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 30,
-  "total_items": 31,
+  "built": "2026-12-19T22:50:19+00:00",
+  "status": "Wire updated 2026-12-19T22:50:19+00:00 · 29 events from 30 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 29,
+  "total_items": 30,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -52,6 +52,49 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "d6a51982213e",
+      "title": "High schools Saturday: Ice Cats boys hockey cruises past Houlton co-op",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-19T22:30:54+00:00",
+      "url": "https://www.sunjournal.com/2026/12/19/high-schools-saturday-ice-cats-boys-hockey-cruises-past-houlton-co-op/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "High schools Saturday: Richmond boys basketball cruises against North Haven",
+          "url": "https://www.centralmaine.com/2026/12/19/high-schools-saturday-richmond-boys-basketball-cruises-against-north-haven/",
+          "published": "2026-12-19T22:38:37+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "cb1222cf10a9",
+      "title": "The last Saturday before Christmas means it’s time for millions of people to go shopping",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-19T19:46:51+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/19/nation/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "492d17d1a68a",
+      "title": "Maine Celtics advance to Winter Showcase semifinals",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-19T22:15:10+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/maine-celtics-advance-to-winter-showcase-semifinals/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "59d4ee53a0ab",
+      "title": "Maine to see impacts of large rainstorm ahead of Christmas",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-19T20:29:44+00:00",
+      "url": "https://www.sunjournal.com/2026/12/19/maine-to-see-impacts-of-large-rainstorm-ahead-of-christmas/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "b886e597ab25",
       "title": "Someone cut down a Christmas tree on a Maine island’s town dock",
       "source": "Bangor Daily News",
@@ -70,12 +113,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d28dc108985d",
-      "title": "Portland Police Department rolls out new bodycam translation technology",
-      "source": "Maine Public",
-      "section": "Courts & Crime",
-      "published": "2026-12-16T20:01:48+00:00",
-      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-16/portland-police-department-rolls-out-new-bodycam-translation-technology",
+      "dedupe_key": "6e1ed83b40f3",
+      "title": "Devils extend Bruins’ slump",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-19T20:33:50+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/devils-extend-bruins-slump/",
       "also_covered_by": []
     },
     {
@@ -106,24 +149,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8c4712738e2f",
-      "title": "Make an effort to stay politically engaged | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-19T16:43:20+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/make-an-effort-to-stay-politically-engaged-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "430d4e20054f",
-      "title": "Trump’s Christmas Carol",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-19T11:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/opinion/danby-ink/trumps-christmas-carol/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "fe1479bf20fb",
       "title": "Power restored to most Maine customers, CMP says",
       "source": "Sun Journal",
@@ -142,6 +167,24 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "fb976a702739",
+      "title": "A Minnesota prosecutor charged an immigration agent with murder. Could the same happen in Maine?",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-17T17:38:56+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/a-minnesota-prosecutor-charged-an-immigration-agent-with-murder-could-the-same-happen-in-maine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ad60d6458cf6",
+      "title": "Monmouth committee rejects tax break for Route 202 apartment building",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-18T15:07:48+00:00",
+      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "716739765bd0",
       "title": "These top Maine officials don’t have to file financial disclosures. That could change next year",
       "source": "The Maine Wire",
@@ -157,58 +200,6 @@
       "section": "Courts & Crime",
       "published": "2026-12-19T14:21:34+00:00",
       "url": "https://www.themainewire.com/2026/12/maine-high-court-disbars-former-lawyer-george-royle-v-in-child-pornography-case/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2b9e32c9d7d2",
-      "title": "New stadium would enhance Portland’s waterfront, not hurt it | Opinion",
-      "source": "Central Maine",
-      "section": "Land & Sea",
-      "published": "2026-12-19T09:31:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/new-stadium-would-enhance-portlands-waterfront-not-hurt-it-opinion/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "Portland’s working waterfront is under attack again | Opinion",
-          "url": "https://www.centralmaine.com/2026/12/19/portlands-working-waterfront-is-under-attack-again-opinion/",
-          "published": "2026-12-19T09:20:00+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "ad60d6458cf6",
-      "title": "Monmouth committee rejects tax break for Route 202 apartment building",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-18T15:07:48+00:00",
-      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "fb976a702739",
-      "title": "A Minnesota prosecutor charged an immigration agent with murder. Could the same happen in Maine?",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-17T17:38:56+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/a-minnesota-prosecutor-charged-an-immigration-agent-with-murder-could-the-same-happen-in-maine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8331a469873f",
-      "title": "New charges filed in fraud case against Maine healthcare provider",
-      "source": "Sun Journal",
-      "section": "Courts & Crime",
-      "published": "2026-12-17T16:02:46+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider-2/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "95ec301158da",
-      "title": "‘When one family hurts, we all hurt’: Acton community gathers to mourn 6 killed in blaze",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-19T01:01:17+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/when-one-family-hurts-we-all-hurt/",
       "also_covered_by": []
     },
     {
