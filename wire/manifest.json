@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-18T23:49:45+00:00",
-  "status": "Wire updated 2026-12-18T23:49:45+00:00 · 33 events from 33 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 33,
+  "built": "2026-12-19T04:16:24+00:00",
+  "status": "Wire updated 2026-12-19T04:16:24+00:00 · 32 events from 33 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 32,
   "total_items": 33,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -43,15 +43,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "df340fd4745e",
-      "title": "Federal MaineCare Fraud Case Expands Against Provider That Collected Nearly $48 Million Following Maine Wire Investigation",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-18T16:52:03+00:00",
-      "url": "https://www.themainewire.com/2026/12/federal-mainecare-fraud-case-expands-against-provider-that-collected-nearly-48-million-following-maine-wire-investigation/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "324da6fd04a7",
       "title": "Maine panel offers regulations for new Maine data centers",
       "source": "Maine Public",
@@ -61,48 +52,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4953a9e6ee2e",
-      "title": "2 Mainers on shortlist for Oscar nominations",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T23:28:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/state/state-culture/mainers-oscar-nomination-shortlist/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b2ef946b4689",
-      "title": "Walz, in last speech as governor, says an ‘authoritarian in the White House’ won’t break Minnesota",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-18T19:21:02+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/nation/walz-in-last-speech-as-governor-says-an-authoritarian-in-the-white-house-wont-break-minnesota/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0740ee7895b4",
-      "title": "Power to be restored to most Maine customers today, CMP says",
-      "source": "Sun Journal",
-      "section": "Energy",
-      "published": "2026-12-18T18:27:44+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8118191d69c4",
-      "title": "UMaine won’t say where dynamite-like device was found or what it was made of",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T23:01:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/bangor/bangor-police-courts/umaine-dynamite-like-device/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "22225d043afd",
-      "title": "Houlton hospital aims to build new $210M facility",
-      "source": "Bangor Daily News",
-      "section": "Health",
-      "published": "2026-12-18T22:55:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/aroostook/aroostook-health/new-houlton-hospital-plan/",
+      "dedupe_key": "df340fd4745e",
+      "title": "Federal MaineCare Fraud Case Expands Against Provider That Collected Nearly $48 Million Following Maine Wire Investigation",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-18T16:52:03+00:00",
+      "url": "https://www.themainewire.com/2026/12/federal-mainecare-fraud-case-expands-against-provider-that-collected-nearly-48-million-following-maine-wire-investigation/",
       "also_covered_by": []
     },
     {
@@ -124,12 +79,109 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "2cbebf4f48b9",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-19T01:56:07+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/nation/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fe1479bf20fb",
+      "title": "Power restored to most Maine customers, CMP says",
+      "source": "Sun Journal",
+      "section": "Energy",
+      "published": "2026-12-18T18:27:44+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b2ef946b4689",
+      "title": "Walz, in last speech as governor, says an ‘authoritarian in the White House’ won’t break Minnesota",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-18T19:21:02+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/nation/walz-in-last-speech-as-governor-says-an-authoritarian-in-the-white-house-wont-break-minnesota/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c4aa689a5da6",
+      "title": "Lewiston girls basketball ekes out win over Messalonskee",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-19T03:28:41+00:00",
+      "url": "https://www.centralmaine.com/2026/12/18/lewiston-girls-basketball-ekes-out-win-over-messalonskee/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "High schools Friday: Waterville girls basketball nabs 1st win",
+          "url": "https://www.centralmaine.com/2026/12/18/high-schools-friday-waterville-girls-basketball-nabs-1st-win/",
+          "published": "2026-12-19T00:46:51+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "543f0df6a9f5",
+      "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T23:54:12+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/nation/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-dc-projects/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "736693cbb8a1",
+      "title": "Jayson Tatum leads Celtics to 8th straight win",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-19T03:15:26+00:00",
+      "url": "https://www.centralmaine.com/2026/12/18/jayson-tatum-leads-celtics-to-8th-straight-win/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4953a9e6ee2e",
+      "title": "2 Mainers on shortlist for Oscar nominations",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-18T23:28:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/state/state-culture/mainers-oscar-nomination-shortlist/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0ba4f97bb2ae",
+      "title": "Spruce Mountain boys basketball dominates 2nd half to top Maranacook",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-19T02:53:44+00:00",
+      "url": "https://www.centralmaine.com/2026/12/18/spruce-mountain-boys-basketball-dominates-2nd-half-to-top-maranacook/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "95ec301158da",
+      "title": "‘When one family hurts, we all hurt’: Acton community gathers to mourn 6 killed in blaze",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-19T01:01:17+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/when-one-family-hurts-we-all-hurt/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "13852a2fdcef",
       "title": "Maine’s ACA enrollment for next year down by 14%",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-18T22:59:34+00:00",
       "url": "https://www.sunjournal.com/2026/12/18/maines-aca-enrollment-for-next-year-down-by-14/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ad60d6458cf6",
+      "title": "Monmouth committee rejects tax break for Route 202 apartment building",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-18T15:07:48+00:00",
+      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
       "also_covered_by": []
     },
     {
@@ -151,21 +203,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ad60d6458cf6",
-      "title": "Monmouth committee rejects tax break for Route 202 apartment building",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-18T15:07:48+00:00",
-      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f3e93de14990",
-      "title": "Norway man indicted after shooting wife in the leg",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-18T21:04:06+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/norway-man-indicted-after-shooting-wife-in-the-leg/",
+      "dedupe_key": "d39691c5b8dd",
+      "title": "New York Woman Pleads Guilty After Identity Fraud at Aroostook County Banks",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-18T14:28:27+00:00",
+      "url": "https://www.themainewire.com/2026/12/new-york-woman-pleads-guilty-after-identity-fraud-at-aroostook-county-banks/",
       "also_covered_by": []
     },
     {
@@ -187,15 +230,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d39691c5b8dd",
-      "title": "New York Woman Pleads Guilty After Identity Fraud at Aroostook County Banks",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-18T14:28:27+00:00",
-      "url": "https://www.themainewire.com/2026/12/new-york-woman-pleads-guilty-after-identity-fraud-at-aroostook-county-banks/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "19f245ab94b7",
       "title": "As another maternity unit closes, Maine officials evaluate lessons learned",
       "source": "The Maine Monitor",
@@ -211,15 +245,6 @@
       "section": "Towns",
       "published": "2026-12-18T20:18:25+00:00",
       "url": "https://themainemonitor.org/wilton-rising-tensions-reach-boiling-point/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1be195ba8273",
-      "title": "Lutnick Says Treasury Secretary ‘Was Wrong’ About Chip Firm Accused Of Smuggling To China",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-18T22:40:41+00:00",
-      "url": "https://www.themainewire.com/2026/12/lutnick-says-treasury-secretary-was-wrong-about-chip-firm-accused-of-smuggling-to-china/",
       "also_covered_by": []
     },
     {
@@ -241,39 +266,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d18d5cfe6c68",
-      "title": "Christmas cupcakes make a perfect holiday treat",
-      "source": "Central Maine",
+      "dedupe_key": "1be195ba8273",
+      "title": "Lutnick Says Treasury Secretary ‘Was Wrong’ About Chip Firm Accused Of Smuggling To China",
+      "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-18T19:10:38+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/christmas-cupcakes-make-a-perfect-holiday-treat/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a2d045becf81",
-      "title": "2026 Central Maine Athlete of the Week: Winter Week 1",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-18T17:46:29+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/2026-central-maine-athlete-of-the-week-winter-week-1/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "70d8abe8dbf8",
-      "title": "School safety doesn’t stop when hold-in-place is lifted | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-18T17:30:04+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/school-safety-doesnt-stop-when-hold-in-place-is-lifted-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "dff369cd6275",
-      "title": "Skowhegan police officer cleared in fatal February shooting",
-      "source": "Central Maine",
-      "section": "Courts & Crime",
-      "published": "2026-12-18T16:35:18+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/skowhegan-police-officer-cleared-in-fatal-february-shooting/",
+      "published": "2026-12-18T22:40:41+00:00",
+      "url": "https://www.themainewire.com/2026/12/lutnick-says-treasury-secretary-was-wrong-about-chip-firm-accused-of-smuggling-to-china/",
       "also_covered_by": []
     },
     {
