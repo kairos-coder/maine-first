@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-19",
+  "generated": "2026-12-19T16:28:03+00:00",
+  "signals": {
+    "date": "2026-12-19",
+    "headlines_scanned": 32,
+    "town_hits": [
+      [
+        "Portland",
+        4
+      ],
+      [
+        "Penobscot",
+        1
+      ],
+      [
+        "Augusta",
+        1
+      ],
+      [
+        "Lewiston",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "fraud",
+        2
+      ],
+      [
+        "budget",
+        1
+      ],
+      [
+        "MaineCare",
+        1
+      ],
+      [
+        "CMP",
+        1
+      ],
+      [
+        "tax",
+        1
+      ],
+      [
+        "immigration",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Pingree Builds Her Inner Circle as Maine Faces Budget Pressure, MaineCare Fraud and a Day-One Heating Relief Push",
+      "url": "https://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
+      "source": "The Maine Wire",
+      "published": "2026-12-19T14:07:05+00:00",
+      "towns": [],
+      "topics": [
+        "budget",
+        "MaineCare",
+        "fraud"
+      ],
+      "draft_post": "Pingree Builds Her Inner Circle as Maine Faces Budget Pressure, MaineCare Fraud and a Day-One Heating Relief Push\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Swanville residents create new board game about lobstering in Penobscot Bay",
+      "url": "https://www.mainepublic.org/arts-and-culture/2026-12-18/swanville-residents-create-new-board-game-about-lobstering-in-penobscot-bay",
+      "source": "Maine Public",
+      "published": "2026-12-18T23:00:32+00:00",
+      "towns": [
+        "Penobscot"
+      ],
+      "topics": [
+        "lobster"
+      ],
+      "draft_post": "Swanville residents create new board game about lobstering in Penobscot Bay\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/arts-and-culture/2026-12-18/swanville-residents-create-new-board-game-about-lobstering-in-penobscot-bay",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "King bill seeks to hold AI developers liable if models used in cyberattacks",
+      "url": "https://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks",
+      "source": "Maine Public",
+      "published": "2026-12-18T21:03:04+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "King bill seeks to hold AI developers liable if models used in cyberattacks\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water",
+      "url": "https://www.bangordailynews.com/2026/12/19/nation/scallops-are-in-sharks-are-out-why-trump-cant-stop-talking-about-the-water/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-19T13:24:42+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/19/nation/scallops-are-in-sharks-are-out-why-trump-cant-stop-talking-about-the-water/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Trump’s DC National Guard mission is poised to rely on fewer Republican-run states for troops",
+      "url": "https://www.bangordailynews.com/2026/12/19/nation/trumps-dc-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-19T13:12:25+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Trump’s DC National Guard mission is poised to rely on fewer Republican-run states for troops\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/19/nation/trumps-dc-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "These top Maine officials don’t have to file financial disclosures. That could change next year",
+      "url": "https://www.themainewire.com/2026/12/these-top-maine-officials-dont-have-to-file-financial-disclosures-that-could-change-next-year/",
+      "source": "The Maine Wire",
+      "published": "2026-12-19T14:23:32+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "These top Maine officials don’t have to file financial disclosures. That could change next year\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/these-top-maine-officials-dont-have-to-file-financial-disclosures-that-could-change-next-year/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Rising child care costs lead Maine parents to ask Press Herald Toy Fund for help",
+      "url": "https://www.sunjournal.com/2026/12/19/rising-child-care-costs-lead-maine-parents-to-ask-press-herald-toy-fund-for-help/",
+      "source": "Sun Journal",
+      "published": "2026-12-19T09:00:00+00:00",
+      "towns": [],
+      "topics": [
+        "rent"
+      ],
+      "draft_post": "Rising child care costs lead Maine parents to ask Press Herald Toy Fund for help\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/19/rising-child-care-costs-lead-maine-parents-to-ask-press-herald-toy-fund-for-help/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Power restored to most Maine customers, CMP says",
+      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
+      "source": "Sun Journal",
+      "published": "2026-12-18T18:27:44+00:00",
+      "towns": [],
+      "topics": [
+        "CMP"
+      ],
+      "draft_post": "Power restored to most Maine customers, CMP says\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "New stadium would enhance Portland’s waterfront, not hurt it | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/19/new-stadium-would-enhance-portlands-waterfront-not-hurt-it-opinion/",
+      "source": "Central Maine",
+      "published": "2026-12-19T09:31:00+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [],
+      "draft_post": "New stadium would enhance Portland’s waterfront, not hurt it | Opinion\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/19/new-stadium-would-enhance-portlands-waterfront-not-hurt-it-opinion/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Portland’s working waterfront is under attack again | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/19/portlands-working-waterfront-is-under-attack-again-opinion/",
+      "source": "Central Maine",
+      "published": "2026-12-19T09:20:00+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [],
+      "draft_post": "Portland’s working waterfront is under attack again | Opinion\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/19/portlands-working-waterfront-is-under-attack-again-opinion/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Biddeford receives $14K from federal government for expenses after ICE shooting",
+      "url": "https://www.pressherald.com/2026/12/18/biddeford-receives-14k-from-federal-government-for-expenses-after-ice-shooting/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-18T21:02:41+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Biddeford receives $14K from federal government for expenses after ICE shooting\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/18/biddeford-receives-14k-from-federal-government-for-expenses-after-ice-shooting/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Windham police respond to River Road after firearm discharges, injuring 1",
+      "url": "https://www.pressherald.com/2026/12/18/windham-police-responding-to-crime-scene-on-river-road-2/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-18T21:00:45+00:00",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "draft_post": "Windham police respond to River Road after firearm discharges, injuring 1\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/18/windham-police-responding-to-crime-scene-on-river-road-2/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:33:36+00:00",
+  "updated": "2026-12-19T16:27:59+00:00",
   "splash": {
     "title": "Pingree Builds Her Inner Circle as Maine Faces Budget Pressure, MaineCare Fraud and a Day-One Heating Relief Push",
     "url": "https://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
@@ -7,12 +7,6 @@
     "published": "2026-12-19T14:07:05+00:00"
   },
   "items": [
-    {
-      "title": "Poland Spring permit renewed amid drought concerns",
-      "url": "https://www.mainepublic.org/climate/2026-12-16/poland-spring-permit-renewed-amid-drought-concerns",
-      "source": "Maine Public",
-      "published": "2026-12-16T16:18:50+00:00"
-    },
     {
       "title": "Swanville residents create new board game about lobstering in Penobscot Bay",
       "url": "https://www.mainepublic.org/arts-and-culture/2026-12-18/swanville-residents-create-new-board-game-about-lobstering-in-penobscot-bay",
@@ -92,6 +86,12 @@
       "published": "2026-12-19T06:00:00+00:00"
     },
     {
+      "title": "Power restored to most Maine customers, CMP says",
+      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
+      "source": "Sun Journal",
+      "published": "2026-12-18T18:27:44+00:00"
+    },
+    {
       "title": "New stadium would enhance Portland’s waterfront, not hurt it | Opinion",
       "url": "https://www.centralmaine.com/2026/12/19/new-stadium-would-enhance-portlands-waterfront-not-hurt-it-opinion/",
       "source": "Central Maine",
@@ -102,12 +102,6 @@
       "url": "https://www.centralmaine.com/2026/12/19/portlands-working-waterfront-is-under-attack-again-opinion/",
       "source": "Central Maine",
       "published": "2026-12-19T09:20:00+00:00"
-    },
-    {
-      "title": "Power restored to most Maine customers, CMP says",
-      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
-      "source": "Sun Journal",
-      "published": "2026-12-18T18:27:44+00:00"
     },
     {
       "title": "Augusta to roll out new logo in new year",
@@ -122,12 +116,6 @@
       "published": "2026-12-18T15:07:48+00:00"
     },
     {
-      "title": "Could the Stellar’s sea eagle make a return visit to Maine?",
-      "url": "https://www.centralmaine.com/2026/12/19/could-the-stellars-sea-eagle-make-a-return-visit-to-maine/",
-      "source": "Central Maine",
-      "published": "2026-12-19T05:00:00+00:00"
-    },
-    {
       "title": "A Minnesota prosecutor charged an immigration agent with murder. Could the same happen in Maine?",
       "url": "https://www.sunjournal.com/2026/12/17/a-minnesota-prosecutor-charged-an-immigration-agent-with-murder-could-the-same-happen-in-maine/",
       "source": "Sun Journal",
@@ -138,6 +126,12 @@
       "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider-2/",
       "source": "Sun Journal",
       "published": "2026-12-17T16:02:46+00:00"
+    },
+    {
+      "title": "Could the Stellar’s sea eagle make a return visit to Maine?",
+      "url": "https://www.centralmaine.com/2026/12/19/could-the-stellars-sea-eagle-make-a-return-visit-to-maine/",
+      "source": "Central Maine",
+      "published": "2026-12-19T05:00:00+00:00"
     },
     {
       "title": "‘When one family hurts, we all hurt’: Acton community gathers to mourn 6 killed in blaze",
