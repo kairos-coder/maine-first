@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-19T04:16:24+00:00",
-  "status": "Wire updated 2026-12-19T04:16:24+00:00 · 32 events from 33 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-19T10:14:39+00:00",
+  "status": "Wire updated 2026-12-19T10:14:39+00:00 · 32 events from 33 items · 0 pending link check · curated by hand and by rule",
   "total_events": 32,
   "total_items": 33,
   "pending": 0,
@@ -16,15 +16,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f4892f12d22f",
-      "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
-      "source": "Maine Public",
-      "section": "Legislature",
-      "published": "2026-12-18T21:03:04+00:00",
-      "url": "https://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "ae065e364c9b",
       "title": "Poland Spring permit renewed amid drought concerns",
       "source": "Maine Public",
@@ -34,12 +25,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f74c8a61ca26",
-      "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-18T21:26:29+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/nation/what-to-know-about-elizabeth-holmes-and-her-fight-to-get-her-fraud-conviction-thrown-out/",
+      "dedupe_key": "f4892f12d22f",
+      "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
+      "source": "Maine Public",
+      "section": "Legislature",
+      "published": "2026-12-18T21:03:04+00:00",
+      "url": "https://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks",
       "also_covered_by": []
     },
     {
@@ -49,15 +40,6 @@
       "section": "Maine",
       "published": "2026-12-17T22:40:57+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-17/maine-panel-offers-regulations-for-new-maine-data-centers",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "df340fd4745e",
-      "title": "Federal MaineCare Fraud Case Expands Against Provider That Collected Nearly $48 Million Following Maine Wire Investigation",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-18T16:52:03+00:00",
-      "url": "https://www.themainewire.com/2026/12/federal-mainecare-fraud-case-expands-against-provider-that-collected-nearly-48-million-following-maine-wire-investigation/",
       "also_covered_by": []
     },
     {
@@ -79,12 +61,91 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2cbebf4f48b9",
-      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "dedupe_key": "f74c8a61ca26",
+      "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-18T21:26:29+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/18/nation/what-to-know-about-elizabeth-holmes-and-her-fight-to-get-her-fraud-conviction-thrown-out/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "222288d71a4f",
+      "title": "Rising child care costs lead Maine parents to ask Press Herald Toy Fund for help",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-19T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/19/rising-child-care-costs-lead-maine-parents-to-ask-press-herald-toy-fund-for-help/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "df340fd4745e",
+      "title": "Federal MaineCare Fraud Case Expands Against Provider That Collected Nearly $48 Million Following Maine Wire Investigation",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-18T16:52:03+00:00",
+      "url": "https://www.themainewire.com/2026/12/federal-mainecare-fraud-case-expands-against-provider-that-collected-nearly-48-million-following-maine-wire-investigation/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2b9e32c9d7d2",
+      "title": "New stadium would enhance Portland’s waterfront, not hurt it | Opinion",
+      "source": "Central Maine",
+      "section": "Land & Sea",
+      "published": "2026-12-19T09:31:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/new-stadium-would-enhance-portlands-waterfront-not-hurt-it-opinion/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "Portland’s working waterfront is under attack again | Opinion",
+          "url": "https://www.centralmaine.com/2026/12/19/portlands-working-waterfront-is-under-attack-again-opinion/",
+          "published": "2026-12-19T09:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "62d7fcde8e07",
+      "title": "An historic 1830s inn at the site of Surry’s ‘biggest fiasco’ has been demolished",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-19T01:56:07+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/nation/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+      "published": "2026-12-19T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/19/hancock/hancock-business/maine-surry-inn-demolished-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7ceeefcd3000",
+      "title": "How dreary would be the world if there were no Santa Claus",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-19T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/19/opinion/editorials/how-dreary-would-be-the-world-if-there-were-no-santa-claus-12-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c2c2fe51db25",
+      "title": "Bangor’s schools cannot afford another reset",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-19T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/19/opinion/opinion-contributor/bangor-schools-cannot-afford-another-reset-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8c3821dc5946",
+      "title": "Solar panels and a grass roof keep this $440K Maine Earthship off the grid",
+      "source": "Bangor Daily News",
+      "section": "Energy",
+      "published": "2026-12-19T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/19/business/business-housing/maine-earthship-off-grid-home-for-sale-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6276d8f6a649",
+      "title": "Augusta to roll out new logo in new year",
+      "source": "Central Maine",
+      "section": "Legislature",
+      "published": "2026-12-19T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/augusta-to-roll-out-new-logo-in-new-year/",
       "also_covered_by": []
     },
     {
@@ -97,12 +158,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b2ef946b4689",
-      "title": "Walz, in last speech as governor, says an ‘authoritarian in the White House’ won’t break Minnesota",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-18T19:21:02+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/nation/walz-in-last-speech-as-governor-says-an-authoritarian-in-the-white-house-wont-break-minnesota/",
+      "dedupe_key": "5b1e63b2f5f1",
+      "title": "Could the Stellar’s sea eagle make a return visit to Maine?",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-19T05:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/could-the-stellars-sea-eagle-make-a-return-visit-to-maine/",
       "also_covered_by": []
     },
     {
@@ -112,49 +173,15 @@
       "section": "Maine",
       "published": "2026-12-19T03:28:41+00:00",
       "url": "https://www.centralmaine.com/2026/12/18/lewiston-girls-basketball-ekes-out-win-over-messalonskee/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "High schools Friday: Waterville girls basketball nabs 1st win",
-          "url": "https://www.centralmaine.com/2026/12/18/high-schools-friday-waterville-girls-basketball-nabs-1st-win/",
-          "published": "2026-12-19T00:46:51+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "543f0df6a9f5",
-      "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T23:54:12+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/nation/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-dc-projects/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "736693cbb8a1",
-      "title": "Jayson Tatum leads Celtics to 8th straight win",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-19T03:15:26+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/jayson-tatum-leads-celtics-to-8th-straight-win/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4953a9e6ee2e",
-      "title": "2 Mainers on shortlist for Oscar nominations",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-18T23:28:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/18/state/state-culture/mainers-oscar-nomination-shortlist/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0ba4f97bb2ae",
-      "title": "Spruce Mountain boys basketball dominates 2nd half to top Maranacook",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-19T02:53:44+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/spruce-mountain-boys-basketball-dominates-2nd-half-to-top-maranacook/",
+      "dedupe_key": "ad60d6458cf6",
+      "title": "Monmouth committee rejects tax break for Route 202 apartment building",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-18T15:07:48+00:00",
+      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
       "also_covered_by": []
     },
     {
@@ -176,39 +203,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ad60d6458cf6",
-      "title": "Monmouth committee rejects tax break for Route 202 apartment building",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-18T15:07:48+00:00",
-      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "43a6c5774ecc",
-      "title": "Paris Planning Board, residents scrutinize middle school construction project",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-18T22:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/paris-planning-board-residents-scrutinize-middle-school-construction-project/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7c673864cb4a",
-      "title": "What to do if you’re stuck on the road in a Maine winter storm",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-18T21:52:15+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/what-to-do-if-youre-stuck-on-the-road-in-a-maine-winter-storm/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "d39691c5b8dd",
       "title": "New York Woman Pleads Guilty After Identity Fraud at Aroostook County Banks",
       "source": "The Maine Wire",
       "section": "Courts & Crime",
       "published": "2026-12-18T14:28:27+00:00",
       "url": "https://www.themainewire.com/2026/12/new-york-woman-pleads-guilty-after-identity-fraud-at-aroostook-county-banks/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fb976a702739",
+      "title": "A Minnesota prosecutor charged an immigration agent with murder. Could the same happen in Maine?",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-17T17:38:56+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/a-minnesota-prosecutor-charged-an-immigration-agent-with-murder-could-the-same-happen-in-maine/",
       "also_covered_by": []
     },
     {
@@ -254,15 +263,6 @@
       "section": "Maine",
       "published": "2026-12-18T19:59:38+00:00",
       "url": "https://themainemonitor.org/gardiner-grants-cannabis-licenses-despite-broken-rules/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "75b5bfdad673",
-      "title": "Hearts of Pine add veteran midfielder Andre Lewis for 2027 season",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-18T19:45:47+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/hearts-of-pine-add-veteran-midfielder-andre-lewis-for-2027-season/",
       "also_covered_by": []
     },
     {
