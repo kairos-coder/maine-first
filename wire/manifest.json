@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-19T15:33:36+00:00",
-  "status": "Wire updated 2026-12-19T15:33:36+00:00 · 32 events from 33 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 32,
-  "total_items": 33,
+  "built": "2026-12-19T19:35:41+00:00",
+  "status": "Wire updated 2026-12-19T19:35:41+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 30,
+  "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -13,15 +13,6 @@
       "section": "Budget & Taxes",
       "published": "2026-12-19T14:07:05+00:00",
       "url": "https://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ae065e364c9b",
-      "title": "Poland Spring permit renewed amid drought concerns",
-      "source": "Maine Public",
-      "section": "Land & Sea",
-      "published": "2026-12-16T16:18:50+00:00",
-      "url": "https://www.mainepublic.org/climate/2026-12-16/poland-spring-permit-renewed-amid-drought-concerns",
       "also_covered_by": []
     },
     {
@@ -43,12 +34,39 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "92bf933cb7fa",
+      "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
+      "source": "Central Maine",
+      "section": "Budget & Taxes",
+      "published": "2026-12-19T19:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "324da6fd04a7",
       "title": "Maine panel offers regulations for new Maine data centers",
       "source": "Maine Public",
       "section": "Maine",
       "published": "2026-12-17T22:40:57+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-17/maine-panel-offers-regulations-for-new-maine-data-centers",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b886e597ab25",
+      "title": "Someone cut down a Christmas tree on a Maine island’s town dock",
+      "source": "Bangor Daily News",
+      "section": "Towns",
+      "published": "2026-12-19T18:18:27+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/19/hancock/hancock-police-courts/someone-cut-down-a-christmas-tree-on-a-maine-islands-town-dock/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "dfaa96cfb16d",
+      "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-19T18:04:13+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/19/nation/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us/",
       "also_covered_by": []
     },
     {
@@ -61,12 +79,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ccf311d558aa",
-      "title": "Gov.-elect Hannah Pingree taps longtime public health official to lead Maine DHHS",
-      "source": "Maine Public",
-      "section": "Legislature",
-      "published": "2026-12-16T18:36:21+00:00",
-      "url": "https://www.mainepublic.org/health/2026-12-16/gov-elect-hannah-pingree-taps-longtime-public-health-official-to-lead-maine-dhhs",
+      "dedupe_key": "dc435ed71bf0",
+      "title": "The Hot Ones Challenge is not for the faint of stomach",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-19T18:15:11+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/the-hot-ones-challenge-is-not-for-the-faint-of-stomach/",
       "also_covered_by": []
     },
     {
@@ -88,12 +106,39 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "8c4712738e2f",
+      "title": "Make an effort to stay politically engaged | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-19T16:43:20+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/make-an-effort-to-stay-politically-engaged-letter/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "430d4e20054f",
       "title": "Trump’s Christmas Carol",
       "source": "Bangor Daily News",
       "section": "Maine",
       "published": "2026-12-19T11:00:00+00:00",
       "url": "https://www.bangordailynews.com/2026/12/19/opinion/danby-ink/trumps-christmas-carol/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fe1479bf20fb",
+      "title": "Power restored to most Maine customers, CMP says",
+      "source": "Sun Journal",
+      "section": "Energy",
+      "published": "2026-12-18T18:27:44+00:00",
+      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "222288d71a4f",
+      "title": "Rising child care costs lead Maine parents to ask Press Herald Toy Fund for help",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-19T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/19/rising-child-care-costs-lead-maine-parents-to-ask-press-herald-toy-fund-for-help/",
       "also_covered_by": []
     },
     {
@@ -115,33 +160,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "222288d71a4f",
-      "title": "Rising child care costs lead Maine parents to ask Press Herald Toy Fund for help",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-19T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/19/rising-child-care-costs-lead-maine-parents-to-ask-press-herald-toy-fund-for-help/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "62d7fcde8e07",
-      "title": "An historic 1830s inn at the site of Surry’s ‘biggest fiasco’ has been demolished",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-19T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/hancock/hancock-business/maine-surry-inn-demolished-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7ceeefcd3000",
-      "title": "How dreary would be the world if there were no Santa Claus",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-19T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/opinion/editorials/how-dreary-would-be-the-world-if-there-were-no-santa-claus-12-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "2b9e32c9d7d2",
       "title": "New stadium would enhance Portland’s waterfront, not hurt it | Opinion",
       "source": "Central Maine",
@@ -158,39 +176,12 @@
       ]
     },
     {
-      "dedupe_key": "fe1479bf20fb",
-      "title": "Power restored to most Maine customers, CMP says",
-      "source": "Sun Journal",
-      "section": "Energy",
-      "published": "2026-12-18T18:27:44+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6276d8f6a649",
-      "title": "Augusta to roll out new logo in new year",
-      "source": "Central Maine",
-      "section": "Legislature",
-      "published": "2026-12-19T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/augusta-to-roll-out-new-logo-in-new-year/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "ad60d6458cf6",
       "title": "Monmouth committee rejects tax break for Route 202 apartment building",
       "source": "The Maine Monitor",
       "section": "Budget & Taxes",
       "published": "2026-12-18T15:07:48+00:00",
       "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5b1e63b2f5f1",
-      "title": "Could the Stellar’s sea eagle make a return visit to Maine?",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-19T05:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/could-the-stellars-sea-eagle-make-a-return-visit-to-maine/",
       "also_covered_by": []
     },
     {
@@ -218,15 +209,6 @@
       "section": "Maine",
       "published": "2026-12-19T01:01:17+00:00",
       "url": "https://www.sunjournal.com/2026/12/18/when-one-family-hurts-we-all-hurt/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c4aa689a5da6",
-      "title": "Lewiston girls basketball ekes out win over Messalonskee",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-19T03:28:41+00:00",
-      "url": "https://www.centralmaine.com/2026/12/18/lewiston-girls-basketball-ekes-out-win-over-messalonskee/",
       "also_covered_by": []
     },
     {
