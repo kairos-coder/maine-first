@@ -1,11 +1,29 @@
 {
-  "built": "2026-12-20T07:42:11+00:00",
-  "status": "Wire updated 2026-12-20T07:42:11+00:00 · 30 events from 30 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 30,
-  "total_items": 30,
+  "built": "2026-12-20T14:08:35+00:00",
+  "status": "Wire updated 2026-12-20T14:08:35+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 31,
+  "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "5536728cd660",
+      "title": "UMaine Cooperative Extension faces budget challenges as counties cut funding",
+      "source": "Maine Public",
+      "section": "Budget & Taxes",
+      "published": "2026-12-20T11:00:00+00:00",
+      "url": "https://www.mainepublic.org/education-news/2026-12-20/umaine-cooperative-extension-faces-budget-challenges-as-counties-cut-funding",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5b9193e520eb",
+      "title": "Developers team up to propose more than 300 apartments near Westbrook's Rock Row",
+      "source": "Maine Public",
+      "section": "Maine",
+      "published": "2026-12-20T12:00:00+00:00",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-20/developers-team-up-to-propose-more-than-300-apartments-near-westbrooks-rock-row",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "0c7448664d84",
       "title": "Pingree Builds Her Inner Circle as Maine Faces Budget Pressure, MaineCare Fraud and a Day-One Heating Relief Push",
@@ -13,15 +31,6 @@
       "section": "Budget & Taxes",
       "published": "2026-12-19T14:07:05+00:00",
       "url": "https://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "11c501d7db8b",
-      "title": "Swanville residents create new board game about lobstering in Penobscot Bay",
-      "source": "Maine Public",
-      "section": "Land & Sea",
-      "published": "2026-12-18T23:00:32+00:00",
-      "url": "https://www.mainepublic.org/arts-and-culture/2026-12-18/swanville-residents-create-new-board-game-about-lobstering-in-penobscot-bay",
       "also_covered_by": []
     },
     {
@@ -34,39 +43,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "68b9c9c15322",
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "dedupe_key": "f9b524de38ff",
+      "title": "Warm, windy and rainy Christmas Eve likely for Maine",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-20T06:46:15+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/nation/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4bd10e5fcbf0",
-      "title": "I spotted hikers on Acadia’s Precipice Trail in winter. I couldn’t believe what they were carrying.",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-20T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/outdoors/outdoors-contributors/safe-hiking-acadia-precipice-trail-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3fdb8fc3f8ba",
-      "title": "Aroostook home goods market expands into whole-food kitchen",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-20T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/aroostook/aroostook-business/aroostook-home-goods-market-expands-whole-food-kitchen-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6e0afdf4a846",
-      "title": "Where to find Maine ice thickness reports this winter",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-20T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/outdoors/act-out/maine-ice-thickness-reports-joam40zk0w/",
+      "published": "2026-12-20T13:20:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/weather/warm-windy-rainy-christmas-eve-likely-maine/",
       "also_covered_by": []
     },
     {
@@ -79,93 +61,129 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9530c1c3b95f",
-      "title": "UMaine hockey earns tie with late, extra-attacker goal",
+      "dedupe_key": "59c122bb7aec",
+      "title": "Police investigating body discovered in Millinocket",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-20T10:55:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/penobscot/penobscot-police-courts/police-investigating-body-discovered-in-millinocket/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2d9508569282",
+      "title": "Cooper Flagg scores 48 points in his final game as a teenager",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-20T13:33:29+00:00",
+      "url": "https://www.centralmaine.com/2026/12/20/cooper-flagg-scores-48-points-in-his-final-game-as-a-teenager/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f7aede8d9b16",
+      "title": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-20T09:24:21+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "68b9c9c15322",
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-20T01:24:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/sports/umaine-hockey-earns-tie-with-late-extra-attacker-goal/",
+      "published": "2026-12-20T06:46:15+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "92bf933cb7fa",
-      "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-19T19:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7cbde7eba1e3",
-      "title": "Mariners lose in regulation at home for first time this season",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-20T01:55:54+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/mariners-lose-in-regulation-at-home-for-first-time-this-season/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8238ca9fd0bc",
-      "title": "Maine men’s hockey rallies for tie against Army",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-19T23:53:10+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/maine-mens-hockey-rallies-for-tie-against-army/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "20c7328172c3",
-      "title": "High schools Saturday: Richmond boys basketball cruises against North Haven",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-19T22:38:37+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/high-schools-saturday-richmond-boys-basketball-cruises-against-north-haven/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "59d4ee53a0ab",
-      "title": "Maine to see impacts of large rainstorm ahead of Christmas",
+      "dedupe_key": "8ce53f86736b",
+      "title": "Friends share favorite holiday foods with neighbors | Sun Spots",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-19T20:29:44+00:00",
-      "url": "https://www.sunjournal.com/2026/12/19/maine-to-see-impacts-of-large-rainstorm-ahead-of-christmas/",
+      "published": "2026-12-20T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/20/sharing-holiday-goodies-with-neighbors-sun-spots/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "492d17d1a68a",
-      "title": "Maine Celtics advance to Winter Showcase semifinals",
+      "dedupe_key": "a651c1d2f09f",
+      "title": "After a hard year, Maine mom of 5 hopes for help from Press Herald Toy Fund",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-20T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/20/after-a-hard-year-maine-mom-of-5-hopes-for-help-from-press-herald-toy-fund/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4c7e4b85596f",
+      "title": "That’s not a hat, that’s not a chair and that’s definitely not a snorkel | Column",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-20T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/20/thats-not-a-hat-thats-not-a-chair-and-thats-definitely-not-a-snorkel-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a8b05e9c945b",
+      "title": "Money problems drove the closure of Kents Hill School. How are Maine’s other private schools faring?",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-20T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/20/money-problems-drove-the-closure-of-kents-hill-school-how-are-maines-other-private-schools-faring/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1687a3d16108",
+      "title": "Using rides, rewards, costumes, and WhatsApp, Lewiston focuses on getting kids in school",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-20T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/20/using-rides-rewards-costumes-and-whatsapp-lewiston-focuses-on-getting-kids-in-school/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4bd10e5fcbf0",
+      "title": "I spotted hikers on Acadia’s Precipice Trail in winter. I couldn’t believe what they were carrying.",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/outdoors/outdoors-contributors/safe-hiking-acadia-precipice-trail-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0c8d27c7748c",
+      "title": "Friendship has no age limit. Why can’t we act like it? | Opinion",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-19T22:15:10+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/maine-celtics-advance-to-winter-showcase-semifinals/",
+      "published": "2026-12-20T09:44:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/20/friendship-has-no-age-limit-why-cant-we-act-like-it-opinion/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "fe1479bf20fb",
-      "title": "Power restored to most Maine customers, CMP says",
-      "source": "Sun Journal",
-      "section": "Energy",
-      "published": "2026-12-18T18:27:44+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "fb976a702739",
-      "title": "A Minnesota prosecutor charged an immigration agent with murder. Could the same happen in Maine?",
-      "source": "Sun Journal",
+      "dedupe_key": "35c3edb8748e",
+      "title": "Beware the mousetrap trap | Letter",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-17T17:38:56+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/a-minnesota-prosecutor-charged-an-immigration-agent-with-murder-could-the-same-happen-in-maine/",
+      "published": "2026-12-20T09:40:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/20/beware-the-mousetrap-trap-letter/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8331a469873f",
-      "title": "New charges filed in fraud case against Maine healthcare provider",
-      "source": "Sun Journal",
-      "section": "Courts & Crime",
-      "published": "2026-12-17T16:02:46+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider-2/",
+      "dedupe_key": "2205c0928b6a",
+      "title": "We must be better stewards of Maine’s water | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-20T09:29:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/20/we-must-be-better-stewards-of-maines-water-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ed63590cfef3",
+      "title": "Maine owes it to itself to give parole a shot | Victoria Hugo-Vidal",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-20T09:16:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/20/maine-owes-it-to-itself-to-give-parole-a-shot-victoria-hugo-vidal/",
       "also_covered_by": []
     },
     {
@@ -175,15 +193,6 @@
       "section": "Budget & Taxes",
       "published": "2026-12-18T15:07:48+00:00",
       "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4bc15b5ac6ae",
-      "title": "A Topsham man wants to keep his family farm alive. He’s looking to clean-energy battery storage for help.",
-      "source": "Sun Journal",
-      "section": "Energy",
-      "published": "2026-12-17T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/17/a-topsham-man-wants-to-keep-his-family-farm-alive-hes-looking-to-clean-energy-battery-storage-for-help/",
       "also_covered_by": []
     },
     {
