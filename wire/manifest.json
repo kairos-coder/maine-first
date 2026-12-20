@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-19T22:50:19+00:00",
-  "status": "Wire updated 2026-12-19T22:50:19+00:00 · 29 events from 30 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 29,
+  "built": "2026-12-20T01:43:29+00:00",
+  "status": "Wire updated 2026-12-20T01:43:29+00:00 · 30 events from 30 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 30,
   "total_items": 30,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -34,12 +34,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "92bf933cb7fa",
-      "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-19T19:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
+      "dedupe_key": "9530c1c3b95f",
+      "title": "UMaine hockey earns tie with late, extra-attacker goal",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T01:24:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/19/sports/umaine-hockey-earns-tie-with-late-extra-attacker-goal/",
       "also_covered_by": []
     },
     {
@@ -52,20 +52,22 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d6a51982213e",
-      "title": "High schools Saturday: Ice Cats boys hockey cruises past Houlton co-op",
-      "source": "Sun Journal",
+      "dedupe_key": "92bf933cb7fa",
+      "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
+      "source": "Central Maine",
+      "section": "Budget & Taxes",
+      "published": "2026-12-19T19:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8238ca9fd0bc",
+      "title": "Maine men’s hockey rallies for tie against Army",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-19T22:30:54+00:00",
-      "url": "https://www.sunjournal.com/2026/12/19/high-schools-saturday-ice-cats-boys-hockey-cruises-past-houlton-co-op/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "High schools Saturday: Richmond boys basketball cruises against North Haven",
-          "url": "https://www.centralmaine.com/2026/12/19/high-schools-saturday-richmond-boys-basketball-cruises-against-north-haven/",
-          "published": "2026-12-19T22:38:37+00:00"
-        }
-      ]
+      "published": "2026-12-19T23:53:10+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/maine-mens-hockey-rallies-for-tie-against-army/",
+      "also_covered_by": []
     },
     {
       "dedupe_key": "cb1222cf10a9",
@@ -77,21 +79,21 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "20c7328172c3",
+      "title": "High schools Saturday: Richmond boys basketball cruises against North Haven",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-19T22:38:37+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/high-schools-saturday-richmond-boys-basketball-cruises-against-north-haven/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "492d17d1a68a",
       "title": "Maine Celtics advance to Winter Showcase semifinals",
       "source": "Central Maine",
       "section": "Maine",
       "published": "2026-12-19T22:15:10+00:00",
       "url": "https://www.centralmaine.com/2026/12/19/maine-celtics-advance-to-winter-showcase-semifinals/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "59d4ee53a0ab",
-      "title": "Maine to see impacts of large rainstorm ahead of Christmas",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-19T20:29:44+00:00",
-      "url": "https://www.sunjournal.com/2026/12/19/maine-to-see-impacts-of-large-rainstorm-ahead-of-christmas/",
       "also_covered_by": []
     },
     {
@@ -113,21 +115,21 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "59d4ee53a0ab",
+      "title": "Maine to see impacts of large rainstorm ahead of Christmas",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-19T20:29:44+00:00",
+      "url": "https://www.sunjournal.com/2026/12/19/maine-to-see-impacts-of-large-rainstorm-ahead-of-christmas/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "6e1ed83b40f3",
       "title": "Devils extend Bruins’ slump",
       "source": "Central Maine",
       "section": "Maine",
       "published": "2026-12-19T20:33:50+00:00",
       "url": "https://www.centralmaine.com/2026/12/19/devils-extend-bruins-slump/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "dc435ed71bf0",
-      "title": "The Hot Ones Challenge is not for the faint of stomach",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-19T18:15:11+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/the-hot-ones-challenge-is-not-for-the-faint-of-stomach/",
       "also_covered_by": []
     },
     {
@@ -140,30 +142,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "3820c7122e19",
-      "title": "Trump’s DC National Guard mission is poised to rely on fewer Republican-run states for troops",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-19T13:12:25+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/nation/trumps-dc-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "fe1479bf20fb",
       "title": "Power restored to most Maine customers, CMP says",
       "source": "Sun Journal",
       "section": "Energy",
       "published": "2026-12-18T18:27:44+00:00",
       "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "222288d71a4f",
-      "title": "Rising child care costs lead Maine parents to ask Press Herald Toy Fund for help",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-19T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/19/rising-child-care-costs-lead-maine-parents-to-ask-press-herald-toy-fund-for-help/",
       "also_covered_by": []
     },
     {
@@ -176,12 +160,30 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "8331a469873f",
+      "title": "New charges filed in fraud case against Maine healthcare provider",
+      "source": "Sun Journal",
+      "section": "Courts & Crime",
+      "published": "2026-12-17T16:02:46+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/new-charges-filed-in-fraud-case-against-maine-healthcare-provider-2/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "ad60d6458cf6",
       "title": "Monmouth committee rejects tax break for Route 202 apartment building",
       "source": "The Maine Monitor",
       "section": "Budget & Taxes",
       "published": "2026-12-18T15:07:48+00:00",
       "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "222288d71a4f",
+      "title": "Rising child care costs lead Maine parents to ask Press Herald Toy Fund for help",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-19T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/19/rising-child-care-costs-lead-maine-parents-to-ask-press-herald-toy-fund-for-help/",
       "also_covered_by": []
     },
     {
