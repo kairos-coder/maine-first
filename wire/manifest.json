@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-20T01:43:29+00:00",
-  "status": "Wire updated 2026-12-20T01:43:29+00:00 · 30 events from 30 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-20T07:42:11+00:00",
+  "status": "Wire updated 2026-12-20T07:42:11+00:00 · 30 events from 30 items · 0 pending link check · curated by hand and by rule",
   "total_events": 30,
   "total_items": 30,
   "pending": 0,
@@ -34,12 +34,39 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9530c1c3b95f",
-      "title": "UMaine hockey earns tie with late, extra-attacker goal",
+      "dedupe_key": "68b9c9c15322",
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-20T01:24:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/sports/umaine-hockey-earns-tie-with-late-extra-attacker-goal/",
+      "published": "2026-12-20T06:46:15+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4bd10e5fcbf0",
+      "title": "I spotted hikers on Acadia’s Precipice Trail in winter. I couldn’t believe what they were carrying.",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/outdoors/outdoors-contributors/safe-hiking-acadia-precipice-trail-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3fdb8fc3f8ba",
+      "title": "Aroostook home goods market expands into whole-food kitchen",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/aroostook/aroostook-business/aroostook-home-goods-market-expands-whole-food-kitchen-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6e0afdf4a846",
+      "title": "Where to find Maine ice thickness reports this winter",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/outdoors/act-out/maine-ice-thickness-reports-joam40zk0w/",
       "also_covered_by": []
     },
     {
@@ -52,12 +79,30 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "9530c1c3b95f",
+      "title": "UMaine hockey earns tie with late, extra-attacker goal",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T01:24:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/19/sports/umaine-hockey-earns-tie-with-late-extra-attacker-goal/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "92bf933cb7fa",
       "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
       "source": "Central Maine",
       "section": "Budget & Taxes",
       "published": "2026-12-19T19:00:00+00:00",
       "url": "https://www.centralmaine.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7cbde7eba1e3",
+      "title": "Mariners lose in regulation at home for first time this season",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-20T01:55:54+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/mariners-lose-in-regulation-at-home-for-first-time-this-season/",
       "also_covered_by": []
     },
     {
@@ -70,48 +115,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "cb1222cf10a9",
-      "title": "The last Saturday before Christmas means it’s time for millions of people to go shopping",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-19T19:46:51+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/nation/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "20c7328172c3",
       "title": "High schools Saturday: Richmond boys basketball cruises against North Haven",
       "source": "Central Maine",
       "section": "Maine",
       "published": "2026-12-19T22:38:37+00:00",
       "url": "https://www.centralmaine.com/2026/12/19/high-schools-saturday-richmond-boys-basketball-cruises-against-north-haven/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "492d17d1a68a",
-      "title": "Maine Celtics advance to Winter Showcase semifinals",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-19T22:15:10+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/maine-celtics-advance-to-winter-showcase-semifinals/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b886e597ab25",
-      "title": "Someone cut down a Christmas tree on a Maine island’s town dock",
-      "source": "Bangor Daily News",
-      "section": "Towns",
-      "published": "2026-12-19T18:18:27+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/hancock/hancock-police-courts/someone-cut-down-a-christmas-tree-on-a-maine-islands-town-dock/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "dfaa96cfb16d",
-      "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-19T18:04:13+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/nation/a-massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-us/",
       "also_covered_by": []
     },
     {
@@ -124,21 +133,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6e1ed83b40f3",
-      "title": "Devils extend Bruins’ slump",
+      "dedupe_key": "492d17d1a68a",
+      "title": "Maine Celtics advance to Winter Showcase semifinals",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-19T20:33:50+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/devils-extend-bruins-slump/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6f1462c6fc08",
-      "title": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-19T13:24:42+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/19/nation/scallops-are-in-sharks-are-out-why-trump-cant-stop-talking-about-the-water/",
+      "published": "2026-12-19T22:15:10+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/maine-celtics-advance-to-winter-showcase-semifinals/",
       "also_covered_by": []
     },
     {
@@ -178,12 +178,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "222288d71a4f",
-      "title": "Rising child care costs lead Maine parents to ask Press Herald Toy Fund for help",
+      "dedupe_key": "4bc15b5ac6ae",
+      "title": "A Topsham man wants to keep his family farm alive. He’s looking to clean-energy battery storage for help.",
       "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-19T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/19/rising-child-care-costs-lead-maine-parents-to-ask-press-herald-toy-fund-for-help/",
+      "section": "Energy",
+      "published": "2026-12-17T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/17/a-topsham-man-wants-to-keep-his-family-farm-alive-hes-looking-to-clean-energy-battery-storage-for-help/",
       "also_covered_by": []
     },
     {
