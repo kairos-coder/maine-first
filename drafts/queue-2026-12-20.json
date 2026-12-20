@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-20",
+  "generated": "2026-12-20T16:44:48+00:00",
+  "signals": {
+    "date": "2026-12-20",
+    "headlines_scanned": 31,
+    "town_hits": [
+      [
+        "Portland",
+        2
+      ],
+      [
+        "Lewiston",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "budget",
+        2
+      ],
+      [
+        "MaineCare",
+        1
+      ],
+      [
+        "fraud",
+        1
+      ],
+      [
+        "tax",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "UMaine Cooperative Extension faces budget challenges as counties cut funding",
+      "url": "https://www.mainepublic.org/education-news/2026-12-20/umaine-cooperative-extension-faces-budget-challenges-as-counties-cut-funding",
+      "source": "Maine Public",
+      "published": "2026-12-20T11:00:00+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "UMaine Cooperative Extension faces budget challenges as counties cut funding\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/education-news/2026-12-20/umaine-cooperative-extension-faces-budget-challenges-as-counties-cut-funding",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Developers team up to propose more than 300 apartments near Westbrook's Rock Row",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-20/developers-team-up-to-propose-more-than-300-apartments-near-westbrooks-rock-row",
+      "source": "Maine Public",
+      "published": "2026-12-20T12:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Developers team up to propose more than 300 apartments near Westbrook's Rock Row\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/business-and-economy/2026-12-20/developers-team-up-to-propose-more-than-300-apartments-near-westbrooks-rock-row",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-20T16:13:57+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Upstate New York governments sue Trump over renaming Lake Ontario\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Warm, windy and rainy Christmas Eve likely for Maine",
+      "url": "https://www.bangordailynews.com/2026/12/20/weather/warm-windy-rainy-christmas-eve-likely-maine/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-20T13:20:00+00:00",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "draft_post": "Warm, windy and rainy Christmas Eve likely for Maine\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/20/weather/warm-windy-rainy-christmas-eve-likely-maine/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Stakes high in Patriots matchup with Chiefs",
+      "url": "https://www.centralmaine.com/2026/12/20/stakes-high-in-patriots-matchup-with-chiefs/",
+      "source": "Central Maine",
+      "published": "2026-12-20T16:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Stakes high in Patriots matchup with Chiefs\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/20/stakes-high-in-patriots-matchup-with-chiefs/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "These South Portland Santas use paddleboards instead of sleighs",
+      "url": "https://www.pressherald.com/2026/12/20/these-south-portland-santas-use-paddleboards-instead-of-sleighs/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-20T15:20:25+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [],
+      "draft_post": "These South Portland Santas use paddleboards instead of sleighs\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/20/these-south-portland-santas-use-paddleboards-instead-of-sleighs/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Cooper Flagg scores 48 points in his final game as a teenager",
+      "url": "https://www.centralmaine.com/2026/12/20/cooper-flagg-scores-48-points-in-his-final-game-as-a-teenager/",
+      "source": "Central Maine",
+      "published": "2026-12-20T13:33:29+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Cooper Flagg scores 48 points in his final game as a teenager\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/20/cooper-flagg-scores-48-points-in-his-final-game-as-a-teenager/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Portland Warming Shelter Funding Could Top $1 Million With State Grant",
+      "url": "https://www.themainewire.com/2026/12/portland-warming-shelter-funding-could-top-1-million-with-state-grant/",
+      "source": "The Maine Wire",
+      "published": "2026-12-20T15:14:08+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [
+        "mill"
+      ],
+      "draft_post": "Portland Warming Shelter Funding Could Top $1 Million With State Grant\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/portland-warming-shelter-funding-could-top-1-million-with-state-grant/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Pentagon Reviews Military Options Against Cuba as Havana Bolsters Defenses",
+      "url": "https://www.themainewire.com/2026/12/pentagon-reviews-military-options-against-cuba-as-havana-bolsters-defenses/",
+      "source": "The Maine Wire",
+      "published": "2026-12-20T15:09:18+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Pentagon Reviews Military Options Against Cuba as Havana Bolsters Defenses\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/pentagon-reviews-military-options-against-cuba-as-havana-bolsters-defenses/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "That’s not a hat, that’s not a chair and that’s definitely not a snorkel | Column",
+      "url": "https://www.sunjournal.com/2026/12/20/thats-not-a-hat-thats-not-a-chair-and-thats-definitely-not-a-snorkel-column/",
+      "source": "Sun Journal",
+      "published": "2026-12-20T09:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "That’s not a hat, that’s not a chair and that’s definitely not a snorkel | Column\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/20/thats-not-a-hat-thats-not-a-chair-and-thats-definitely-not-a-snorkel-column/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "After a hard year, Maine mom of 5 hopes for help from Press Herald Toy Fund",
+      "url": "https://www.sunjournal.com/2026/12/20/after-a-hard-year-maine-mom-of-5-hopes-for-help-from-press-herald-toy-fund/",
+      "source": "Sun Journal",
+      "published": "2026-12-20T09:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "After a hard year, Maine mom of 5 hopes for help from Press Herald Toy Fund\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/20/after-a-hard-year-maine-mom-of-5-hopes-for-help-from-press-herald-toy-fund/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "As another maternity unit closes, Maine officials evaluate lessons learned",
+      "url": "https://themainemonitor.org/maternity-unit-closures-lessons-learned/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-18T20:55:36+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "As another maternity unit closes, Maine officials evaluate lessons learned\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/maternity-unit-closures-lessons-learned/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}

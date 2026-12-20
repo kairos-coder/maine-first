@@ -1,75 +1,73 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-19/01-pingree-builds-her-inner-circle-as-maine-faces-b.png",
-      "headline": "Pingree Builds Her Inner Circle as Maine Faces Budget Pressure, MaineCare Fraud and a Day-One Heating Relief Push",
-      "source": "The Maine Wire",
-      "url": "https://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
+      "file": "cards/2026-12-20/01-umaine-cooperative-extension-faces-budget-challe.png",
+      "headline": "UMaine Cooperative Extension faces budget challenges as counties cut funding",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/education-news/2026-12-20/umaine-cooperative-extension-faces-budget-challenges-as-counties-cut-funding",
       "towns": [],
       "topics": [
-        "budget",
-        "MaineCare",
-        "fraud"
+        "budget"
       ],
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-19/02-swanville-residents-create-new-board-game-about.png",
-      "headline": "Swanville residents create new board game about lobstering in Penobscot Bay",
+      "file": "cards/2026-12-20/02-developers-team-up-to-propose-more-than-300-apar.png",
+      "headline": "Developers team up to propose more than 300 apartments near Westbrook's Rock Row",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/arts-and-culture/2026-12-18/swanville-residents-create-new-board-game-about-lobstering-in-penobscot-bay",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-20/developers-team-up-to-propose-more-than-300-apartments-near-westbrooks-rock-row",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-20",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-20/03-upstate-new-york-governments-sue-trump-over-rena.png",
+      "headline": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-20",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-20/04-warm-windy-and-rainy-christmas-eve-likely-for-ma.png",
+      "headline": "Warm, windy and rainy Christmas Eve likely for Maine",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/20/weather/warm-windy-rainy-christmas-eve-likely-maine/",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "date": "2026-12-20",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-20/05-stakes-high-in-patriots-matchup-with-chiefs.png",
+      "headline": "Stakes high in Patriots matchup with Chiefs",
+      "source": "Central Maine",
+      "url": "https://www.centralmaine.com/2026/12/20/stakes-high-in-patriots-matchup-with-chiefs/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-20",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-20/06-these-south-portland-santas-use-paddleboards-ins.png",
+      "headline": "These South Portland Santas use paddleboards instead of sleighs",
+      "source": "Portland Press Herald",
+      "url": "https://www.pressherald.com/2026/12/20/these-south-portland-santas-use-paddleboards-instead-of-sleighs/",
       "towns": [
-        "Penobscot"
+        "Portland"
       ],
-      "topics": [
-        "lobster"
-      ],
-      "date": "2026-12-19",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-19/03-king-bill-seeks-to-hold-ai-developers-liable-if.png",
-      "headline": "King bill seeks to hold AI developers liable if models used in cyberattacks",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/politics/2026-12-18/king-bill-seeks-to-hold-ai-developers-liable-if-models-used-in-cyberattacks",
-      "towns": [],
       "topics": [],
-      "date": "2026-12-19",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-19/04-scallops-are-in-sharks-are-out-why-trump-can-t-s.png",
-      "headline": "Scallops are in. Sharks are out. Why Trump can\u2019t stop talking about the water",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/19/nation/scallops-are-in-sharks-are-out-why-trump-cant-stop-talking-about-the-water/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-19",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-19/05-trump-s-dc-national-guard-mission-is-poised-to-r.png",
-      "headline": "Trump\u2019s DC National Guard mission is poised to rely on fewer Republican-run states for troops",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/19/nation/trumps-dc-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-19",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-19/06-these-top-maine-officials-don-t-have-to-file-fin.png",
-      "headline": "These top Maine officials don\u2019t have to file financial disclosures. That could change next year",
-      "source": "The Maine Wire",
-      "url": "https://www.themainewire.com/2026/12/these-top-maine-officials-dont-have-to-file-financial-disclosures-that-could-change-next-year/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-19.md"
+  "editorial_queue": "editorials/queue-2026-12-20.md"
 }
