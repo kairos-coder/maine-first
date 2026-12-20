@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-20T18:43:29+00:00",
-  "status": "Wire updated 2026-12-20T18:43:29+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-20T22:10:33+00:00",
+  "status": "Wire updated 2026-12-20T22:10:33+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
   "total_events": 31,
   "total_items": 31,
   "pending": 0,
@@ -34,21 +34,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0c7448664d84",
-      "title": "Pingree Builds Her Inner Circle as Maine Faces Budget Pressure, MaineCare Fraud and a Day-One Heating Relief Push",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-19T14:07:05+00:00",
-      "url": "https://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e44f5cb2bd30",
-      "title": "‘Doomsday’ leads a box-office bonanza despite bad reviews as ‘Dune’ scores with audiences",
+      "dedupe_key": "f7049fefc73d",
+      "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-20T17:46:08+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/nation/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/",
+      "published": "2026-12-20T21:19:15+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
       "also_covered_by": []
     },
     {
@@ -61,12 +52,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8dc1d7fc080c",
-      "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-20T17:10:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/state/some-maine-communities-spikes-general-assistance-requests/",
+      "dedupe_key": "0c7448664d84",
+      "title": "Pingree Builds Her Inner Circle as Maine Faces Budget Pressure, MaineCare Fraud and a Day-One Heating Relief Push",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-19T14:07:05+00:00",
+      "url": "https://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
       "also_covered_by": []
     },
     {
@@ -79,21 +70,66 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "67ad555129ab",
-      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "dedupe_key": "506cbac42e43",
+      "title": "Maine game wardens looking for info about illegal loon killing",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-20T16:13:57+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+      "published": "2026-12-20T19:42:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/portland/portland-police-courts/maine-game-wardens-seeking-information-illegal-loon-killing/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f9b524de38ff",
-      "title": "Warm, windy and rainy Christmas Eve likely for Maine",
+      "dedupe_key": "25dcbebda926",
+      "title": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-20T18:52:16+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/senate-declines-to-vote-on-trump-nominee-who-stirred-controversy-over-pregnancy-rights/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e44f5cb2bd30",
+      "title": "‘Doomsday’ leads a box-office bonanza despite bad reviews as ‘Dune’ scores with audiences",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-20T13:20:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/weather/warm-windy-rainy-christmas-eve-likely-maine/",
+      "published": "2026-12-20T17:46:08+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d0bf3f866bd5",
+      "title": "What’SUP, Santa?",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-20T21:07:33+00:00",
+      "url": "https://www.pressherald.com/2026/12/20/whatsup-santa/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "489b877cb62e",
+      "title": "Bruins’ woes continue with loss to Flyers",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-20T21:05:25+00:00",
+      "url": "https://www.centralmaine.com/2026/12/20/bruins-woes-continue-with-loss-to-flyers/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8dc1d7fc080c",
+      "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T17:10:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/state/some-maine-communities-spikes-general-assistance-requests/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d46004d52732",
+      "title": "Loon illegally killed in Scarborough",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-20T19:47:33+00:00",
+      "url": "https://www.pressherald.com/2026/12/20/loon-illegally-killed-in-scarborough/",
       "also_covered_by": []
     },
     {
@@ -115,15 +151,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "59c122bb7aec",
-      "title": "Police investigating body discovered in Millinocket",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-20T10:55:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/penobscot/penobscot-police-courts/police-investigating-body-discovered-in-millinocket/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "2d9508569282",
       "title": "Cooper Flagg scores 48 points in his final game as a teenager",
       "source": "Central Maine",
@@ -133,21 +160,21 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "92bf933cb7fa",
+      "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
+      "source": "Central Maine",
+      "section": "Budget & Taxes",
+      "published": "2026-12-19T19:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "21994d0196a9",
       "title": "Portland Warming Shelter Funding Could Top $1 Million With State Grant",
       "source": "The Maine Wire",
       "section": "Land & Sea",
       "published": "2026-12-20T15:14:08+00:00",
       "url": "https://www.themainewire.com/2026/12/portland-warming-shelter-funding-could-top-1-million-with-state-grant/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a1967c62e423",
-      "title": "Pentagon Reviews Military Options Against Cuba as Havana Bolsters Defenses",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-20T15:09:18+00:00",
-      "url": "https://www.themainewire.com/2026/12/pentagon-reviews-military-options-against-cuba-as-havana-bolsters-defenses/",
       "also_covered_by": []
     },
     {
@@ -178,21 +205,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6f0e770207cd",
-      "title": "Norway Paris Solid Waste trustee president resigns post, changes mind",
+      "dedupe_key": "a8b05e9c945b",
+      "title": "Money problems drove the closure of Kents Hill School. How are Maine’s other private schools faring?",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/norway-paris-solid-waste-trustee-president-resigns-post-changes-mind/",
+      "url": "https://www.sunjournal.com/2026/12/20/money-problems-drove-the-closure-of-kents-hill-school-how-are-maines-other-private-schools-faring/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "120519723a75",
-      "title": "Spreading kindness, making ornaments honor Poland girl killed in Standish storm",
+      "dedupe_key": "1687a3d16108",
+      "title": "Using rides, rewards, costumes, and WhatsApp, Lewiston focuses on getting kids in school",
       "source": "Sun Journal",
-      "section": "Land & Sea",
+      "section": "Maine",
       "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/spreading-kindness-making-ornaments-honor-poland-girl-killed-in-standish-storm/",
+      "url": "https://www.sunjournal.com/2026/12/20/using-rides-rewards-costumes-and-whatsapp-lewiston-focuses-on-getting-kids-in-school/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a1967c62e423",
+      "title": "Pentagon Reviews Military Options Against Cuba as Havana Bolsters Defenses",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-20T15:09:18+00:00",
+      "url": "https://www.themainewire.com/2026/12/pentagon-reviews-military-options-against-cuba-as-havana-bolsters-defenses/",
       "also_covered_by": []
     },
     {
@@ -202,24 +238,6 @@
       "section": "Maine",
       "published": "2026-12-20T09:44:00+00:00",
       "url": "https://www.centralmaine.com/2026/12/20/friendship-has-no-age-limit-why-cant-we-act-like-it-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "35c3edb8748e",
-      "title": "Beware the mousetrap trap | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-20T09:40:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/20/beware-the-mousetrap-trap-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "92bf933cb7fa",
-      "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-19T19:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
       "also_covered_by": []
     },
     {
@@ -238,15 +256,6 @@
       "section": "Maine",
       "published": "2026-12-18T21:02:41+00:00",
       "url": "https://www.pressherald.com/2026/12/18/biddeford-receives-14k-from-federal-government-for-expenses-after-ice-shooting/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "057f35ae7258",
-      "title": "Windham police respond to River Road after firearm discharges, injuring 1",
-      "source": "Portland Press Herald",
-      "section": "Courts & Crime",
-      "published": "2026-12-18T21:00:45+00:00",
-      "url": "https://www.pressherald.com/2026/12/18/windham-police-responding-to-crime-scene-on-river-road-2/",
       "also_covered_by": []
     },
     {
@@ -274,15 +283,6 @@
       "section": "Maine",
       "published": "2026-12-18T19:59:38+00:00",
       "url": "https://themainemonitor.org/gardiner-grants-cannabis-licenses-despite-broken-rules/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "078f52c91cb9",
-      "title": "Windham deals with fallout from financial errors",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-18T15:58:44+00:00",
-      "url": "https://www.pressherald.com/2026/12/18/windham-deals-with-fallout-from-financial-errors/",
       "also_covered_by": []
     }
   ]
