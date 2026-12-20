@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-20T14:08:35+00:00",
-  "status": "Wire updated 2026-12-20T14:08:35+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-20T18:43:29+00:00",
+  "status": "Wire updated 2026-12-20T18:43:29+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
   "total_events": 31,
   "total_items": 31,
   "pending": 0,
@@ -25,12 +25,30 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "b5acacf8085d",
+      "title": "Cumberland County residents need to re-register for property fraud alerts",
+      "source": "Portland Press Herald",
+      "section": "Courts & Crime",
+      "published": "2026-12-20T16:34:30+00:00",
+      "url": "https://www.pressherald.com/2026/12/20/cumberland-county-residents-need-to-re-register-for-property-fraud-alerts/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "0c7448664d84",
       "title": "Pingree Builds Her Inner Circle as Maine Faces Budget Pressure, MaineCare Fraud and a Day-One Heating Relief Push",
       "source": "The Maine Wire",
       "section": "Budget & Taxes",
       "published": "2026-12-19T14:07:05+00:00",
       "url": "https://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e44f5cb2bd30",
+      "title": "‘Doomsday’ leads a box-office bonanza despite bad reviews as ‘Dune’ scores with audiences",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T17:46:08+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/doomsday-leads-a-box-office-bonanza-despite-bad-reviews-as-dune-scores-with-audiences/",
       "also_covered_by": []
     },
     {
@@ -43,12 +61,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f9b524de38ff",
-      "title": "Warm, windy and rainy Christmas Eve likely for Maine",
+      "dedupe_key": "8dc1d7fc080c",
+      "title": "As prices soar, some Maine communities see spikes in General Assistance requests",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-20T13:20:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/weather/warm-windy-rainy-christmas-eve-likely-maine/",
+      "published": "2026-12-20T17:10:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/state/some-maine-communities-spikes-general-assistance-requests/",
       "also_covered_by": []
     },
     {
@@ -58,6 +76,42 @@
       "section": "Maine",
       "published": "2026-12-17T22:40:57+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-17/maine-panel-offers-regulations-for-new-maine-data-centers",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "67ad555129ab",
+      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T16:13:57+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f9b524de38ff",
+      "title": "Warm, windy and rainy Christmas Eve likely for Maine",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-20T13:20:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/20/weather/warm-windy-rainy-christmas-eve-likely-maine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "014eefe66d40",
+      "title": "Stakes high in Patriots matchup with Chiefs",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-20T16:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/20/stakes-high-in-patriots-matchup-with-chiefs/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "146603b7906f",
+      "title": "These South Portland Santas use paddleboards instead of sleighs",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-20T15:20:25+00:00",
+      "url": "https://www.pressherald.com/2026/12/20/these-south-portland-santas-use-paddleboards-instead-of-sleighs/",
       "also_covered_by": []
     },
     {
@@ -79,39 +133,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f7aede8d9b16",
-      "title": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-20T09:24:21+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/nation/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/",
+      "dedupe_key": "21994d0196a9",
+      "title": "Portland Warming Shelter Funding Could Top $1 Million With State Grant",
+      "source": "The Maine Wire",
+      "section": "Land & Sea",
+      "published": "2026-12-20T15:14:08+00:00",
+      "url": "https://www.themainewire.com/2026/12/portland-warming-shelter-funding-could-top-1-million-with-state-grant/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "68b9c9c15322",
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "source": "Bangor Daily News",
+      "dedupe_key": "a1967c62e423",
+      "title": "Pentagon Reviews Military Options Against Cuba as Havana Bolsters Defenses",
+      "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-20T06:46:15+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/nation/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8ce53f86736b",
-      "title": "Friends share favorite holiday foods with neighbors | Sun Spots",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/sharing-holiday-goodies-with-neighbors-sun-spots/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a651c1d2f09f",
-      "title": "After a hard year, Maine mom of 5 hopes for help from Press Herald Toy Fund",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/after-a-hard-year-maine-mom-of-5-hopes-for-help-from-press-herald-toy-fund/",
+      "published": "2026-12-20T15:09:18+00:00",
+      "url": "https://www.themainewire.com/2026/12/pentagon-reviews-military-options-against-cuba-as-havana-bolsters-defenses/",
       "also_covered_by": []
     },
     {
@@ -124,30 +160,39 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a8b05e9c945b",
-      "title": "Money problems drove the closure of Kents Hill School. How are Maine’s other private schools faring?",
+      "dedupe_key": "a651c1d2f09f",
+      "title": "After a hard year, Maine mom of 5 hopes for help from Press Herald Toy Fund",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/money-problems-drove-the-closure-of-kents-hill-school-how-are-maines-other-private-schools-faring/",
+      "url": "https://www.sunjournal.com/2026/12/20/after-a-hard-year-maine-mom-of-5-hopes-for-help-from-press-herald-toy-fund/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "1687a3d16108",
-      "title": "Using rides, rewards, costumes, and WhatsApp, Lewiston focuses on getting kids in school",
+      "dedupe_key": "8ce53f86736b",
+      "title": "Friends share favorite holiday foods with neighbors | Sun Spots",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/using-rides-rewards-costumes-and-whatsapp-lewiston-focuses-on-getting-kids-in-school/",
+      "url": "https://www.sunjournal.com/2026/12/20/sharing-holiday-goodies-with-neighbors-sun-spots/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4bd10e5fcbf0",
-      "title": "I spotted hikers on Acadia’s Precipice Trail in winter. I couldn’t believe what they were carrying.",
-      "source": "Bangor Daily News",
+      "dedupe_key": "6f0e770207cd",
+      "title": "Norway Paris Solid Waste trustee president resigns post, changes mind",
+      "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-20T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/20/outdoors/outdoors-contributors/safe-hiking-acadia-precipice-trail-joam40zk0w/",
+      "published": "2026-12-20T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/20/norway-paris-solid-waste-trustee-president-resigns-post-changes-mind/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "120519723a75",
+      "title": "Spreading kindness, making ornaments honor Poland girl killed in Standish storm",
+      "source": "Sun Journal",
+      "section": "Land & Sea",
+      "published": "2026-12-20T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/20/spreading-kindness-making-ornaments-honor-poland-girl-killed-in-standish-storm/",
       "also_covered_by": []
     },
     {
@@ -169,21 +214,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2205c0928b6a",
-      "title": "We must be better stewards of Maine’s water | Letter",
+      "dedupe_key": "92bf933cb7fa",
+      "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
       "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-20T09:29:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/20/we-must-be-better-stewards-of-maines-water-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ed63590cfef3",
-      "title": "Maine owes it to itself to give parole a shot | Victoria Hugo-Vidal",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-20T09:16:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/20/maine-owes-it-to-itself-to-give-parole-a-shot-victoria-hugo-vidal/",
+      "section": "Budget & Taxes",
+      "published": "2026-12-19T19:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
       "also_covered_by": []
     },
     {
@@ -193,24 +229,6 @@
       "section": "Budget & Taxes",
       "published": "2026-12-18T15:07:48+00:00",
       "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "716739765bd0",
-      "title": "These top Maine officials don’t have to file financial disclosures. That could change next year",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-19T14:23:32+00:00",
-      "url": "https://www.themainewire.com/2026/12/these-top-maine-officials-dont-have-to-file-financial-disclosures-that-could-change-next-year/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "423a1afd6ac6",
-      "title": "Maine High Court Disbars Former Lawyer George Royle V in Child Pornography Case",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-19T14:21:34+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-high-court-disbars-former-lawyer-george-royle-v-in-child-pornography-case/",
       "also_covered_by": []
     },
     {
@@ -265,24 +283,6 @@
       "section": "Maine",
       "published": "2026-12-18T15:58:44+00:00",
       "url": "https://www.pressherald.com/2026/12/18/windham-deals-with-fallout-from-financial-errors/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "93f6050334cb",
-      "title": "Former Dike-Newell site is likely spot for new Bath elementary school",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-18T15:37:45+00:00",
-      "url": "https://www.pressherald.com/2026/12/18/former-dike-newell-site-is-likely-spot-for-new-bath-elementary-school/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "fcec116214bc",
-      "title": "What are those M symbols on Portland sidewalks?",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-18T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/18/what-are-those-m-symbols-on-portland-sidewalks/",
       "also_covered_by": []
     }
   ]
