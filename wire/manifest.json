@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-21T07:47:06+00:00",
-  "status": "Wire updated 2026-12-21T07:47:06+00:00 · 30 events from 30 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 30,
+  "built": "2026-12-21T17:39:35+00:00",
+  "status": "Wire updated 2026-12-21T17:39:35+00:00 · 29 events from 30 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 29,
   "total_items": 30,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -16,15 +16,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "73e52c9587fa",
-      "title": "Letter: MaineCare needs better oversight",
-      "source": "Bangor Daily News",
-      "section": "Health",
-      "published": "2026-12-21T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/opinion/letters/letter-mainecare-needs-better-oversight/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "5b9193e520eb",
       "title": "Developers team up to propose more than 300 apartments near Westbrook's Rock Row",
       "source": "Maine Public",
@@ -34,39 +25,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "481220cfcdd1",
-      "title": "Maine AG won’t say if ICE shooting decision will come before he leaves office",
+      "dedupe_key": "80daf36e3f94",
+      "title": "Maine Sports Commission names Sloan executive director",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-21T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/politics/state-politics/maine-ag-wont-say-ice-shooting-charges-joam40zk0w/",
+      "published": "2026-12-21T17:24:05+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/21/bdn-maine/maine-sports-commission-names-sloan-executive-director/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f9d9898ce3a9",
-      "title": "Health experts warn Bangor’s needle limits could spread HIV without curbing litter",
-      "source": "Bangor Daily News",
-      "section": "Health",
-      "published": "2026-12-21T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/bangor/bangor-health/health-warning-bangor-needle-limits-hiv-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "cc2e0483fbff",
-      "title": "Dexter residents keep pressing the town about 1 cop. Officials say he’s not under investigation",
-      "source": "Bangor Daily News",
-      "section": "Towns",
-      "published": "2026-12-21T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/penobscot/penobscot-police-courts/dexter-police-officer-jared-grinnell-complaints-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6a5f45be9248",
-      "title": "Don’t put away your guns yet — Maine’s winter hunts are just getting started",
+      "dedupe_key": "d8a165efc3b2",
+      "title": "Donors urged help prevent winter blood shortage with Red Cross blood donation",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-21T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/outdoors/outdoors-contributors/maine-winter-hunting-just-getting-started-joam40zk0w/",
+      "published": "2026-12-21T16:16:01+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/21/bdn-maine/donors-urged-help-prevent-winter-blood-shortage-with-red-cross-blood-donation/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ea1a81973f15",
+      "title": "Lost Valley opens for season Monday in Auburn",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-21T17:32:10+00:00",
+      "url": "https://www.sunjournal.com/2026/12/21/lost-valley-opens-for-season-monday-in-auburn/",
       "also_covered_by": []
     },
     {
@@ -79,174 +61,190 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0c7448664d84",
-      "title": "Pingree Builds Her Inner Circle as Maine Faces Budget Pressure, MaineCare Fraud and a Day-One Heating Relief Push",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-19T14:07:05+00:00",
-      "url": "https://www.themainewire.com/2026/12/pingree-builds-her-inner-circle-as-maine-faces-budget-pressure-mainecare-fraud-and-a-day-one-heating-relief-push/",
+      "dedupe_key": "5bd26bd7de60",
+      "title": "Maine man who claimed to be part of ‘military operation’ allegedly tried to run over pedestrians",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-21T15:30:45+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/21/portland/portland-police-courts/portland-maine-middle-franklin-streets-pedestrians-targeted-samuel-howes/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b5acacf8085d",
-      "title": "Cumberland County residents need to re-register for property fraud alerts",
+      "dedupe_key": "e12084eb391f",
+      "title": "Trump administration wants to pay some parents to stay at home with their children",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-21T15:17:56+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/21/nation/trump-stay-at-home-parents-subsidies-childcare/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9ea55b21e068",
+      "title": "Maine mobile home fire ruled arson",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-21T15:16:32+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/21/central-maine/central-maine-police-courts/clinton-maine-diamond-avenue-arson-fire/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "Clinton mobile home fire was intentionally set, officials say",
+          "url": "https://www.centralmaine.com/2026/12/21/clinton-mobile-home-fire-ruled-intentionally-set-officials-say/",
+          "published": "2026-12-21T15:47:07+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "f427a92c0b35",
+      "title": "How some young adults in Maine are celebrating holidays with good friends",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-21T17:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/21/how-some-young-adults-in-maine-are-celebrating-holidays-with-good-friends/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "941b4b832a1c",
+      "title": "Can a 12-year-old be tried as an adult in Maine? | Fact brief",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-21T17:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/21/can-a-12-year-old-be-tried-as-an-adult-in-maine-fact-brief/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cfc073cdc917",
+      "title": "Trump Says Classified Election Fraud Report Submitted, Promises Release",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-21T12:57:24+00:00",
+      "url": "https://www.themainewire.com/2026/12/trump-says-classified-election-fraud-report-submitted-promises-release/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fe2c9aa0b5b2",
+      "title": "Between conservation and housing, a unique opportunity | Nature Connects",
+      "source": "Central Maine",
+      "section": "Land & Sea",
+      "published": "2026-12-21T17:29:10+00:00",
+      "url": "https://www.centralmaine.com/2026/12/21/between-conservation-and-housing-a-unique-opportunity-nature-connects/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8546866fe41e",
+      "title": "Maine’s unemployment system is still down. Here’s how you can file your claim.",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-21T16:13:47+00:00",
+      "url": "https://www.sunjournal.com/2026/12/21/maines-unemployment-system-is-still-down-heres-how-you-can-file-your-claim/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "490a42bea47c",
+      "title": "Maine’s public documents need to be made truly public | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-21T17:20:49+00:00",
+      "url": "https://www.centralmaine.com/2026/12/21/maines-public-documents-need-to-be-made-truly-public-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "afff2fec5b23",
+      "title": "Scarborough Town Council leans towards closing Scottow Hill Road",
+      "source": "Portland Press Herald",
+      "section": "Towns",
+      "published": "2026-12-21T17:16:39+00:00",
+      "url": "https://www.pressherald.com/2026/12/21/scarborough-town-council-leans-towards-closing-scottow-hill-road/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "aab0cfd44227",
+      "title": "Woodstock asks community for a new name for the old Grange",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-21T15:55:50+00:00",
+      "url": "https://www.sunjournal.com/2026/12/21/woodstock-asks-community-for-a-new-name-for-the-old-grange/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fd9cb442ad20",
+      "title": "South Portland man arrested after threatening to hit pedestrians with his car",
       "source": "Portland Press Herald",
       "section": "Courts & Crime",
-      "published": "2026-12-20T16:34:30+00:00",
-      "url": "https://www.pressherald.com/2026/12/20/cumberland-county-residents-need-to-re-register-for-property-fraud-alerts/",
+      "published": "2026-12-21T16:37:18+00:00",
+      "url": "https://www.pressherald.com/2026/12/21/south-portland-man-arrested-after-threatening-to-hit-pedestrians-with-his-car/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "28a298d3b745",
-      "title": "Celtics beat Pistons for 9th straight win",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-21T04:11:30+00:00",
-      "url": "https://www.centralmaine.com/2026/12/20/celtics-beat-pistons-for-9th-straight-win/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "27f7ecee05d3",
-      "title": "Let it snow … Teddy bears? Mariners celebrate holiday tradition",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-20T23:38:39+00:00",
-      "url": "https://www.centralmaine.com/2026/12/20/let-it-snow-teddy-bears-mariners-celebrate-holiday-tradition/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d0bf3f866bd5",
-      "title": "What’SUP, Santa?",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-20T21:07:33+00:00",
-      "url": "https://www.pressherald.com/2026/12/20/whatsup-santa/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "489b877cb62e",
-      "title": "Bruins’ woes continue with loss to Flyers",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-20T21:05:25+00:00",
-      "url": "https://www.centralmaine.com/2026/12/20/bruins-woes-continue-with-loss-to-flyers/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d46004d52732",
-      "title": "Loon illegally killed in Scarborough",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-20T19:47:33+00:00",
-      "url": "https://www.pressherald.com/2026/12/20/loon-illegally-killed-in-scarborough/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "92bf933cb7fa",
-      "title": "Bargaining away property tax protections is bad for all Mainers | Jacob Posik",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-19T19:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/19/bargaining-away-property-tax-protections-is-bad-for-all-mainers-jacob-posik/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "fe1479bf20fb",
-      "title": "Power restored to most Maine customers, CMP says",
-      "source": "Sun Journal",
-      "section": "Energy",
-      "published": "2026-12-18T18:27:44+00:00",
-      "url": "https://www.sunjournal.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "014eefe66d40",
-      "title": "Stakes high in Patriots’ matchup with Chiefs",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-20T16:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/20/stakes-high-in-patriots-matchup-with-chiefs/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "146603b7906f",
-      "title": "These South Portland Santas use paddleboards instead of sleighs",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-20T15:20:25+00:00",
-      "url": "https://www.pressherald.com/2026/12/20/these-south-portland-santas-use-paddleboards-instead-of-sleighs/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ad60d6458cf6",
-      "title": "Monmouth committee rejects tax break for Route 202 apartment building",
+      "dedupe_key": "955ced0b3eee",
+      "title": "Maine has sued the Trump administration 72 times in the past two years",
       "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-18T15:07:48+00:00",
-      "url": "https://themainemonitor.org/monmouth-committee-rejects-apartments-tax-break/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4c7e4b85596f",
-      "title": "That’s not a hat, that’s not a chair and that’s definitely not a snorkel | Column",
-      "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/thats-not-a-hat-thats-not-a-chair-and-thats-definitely-not-a-snorkel-column/",
+      "published": "2026-12-21T14:00:00+00:00",
+      "url": "https://themainemonitor.org/maine-sued-trump-administration-72-times-two-years/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a651c1d2f09f",
-      "title": "After a hard year, Maine mom of 5 hopes for help from Press Herald Toy Fund",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/after-a-hard-year-maine-mom-of-5-hopes-for-help-from-press-herald-toy-fund/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8ce53f86736b",
-      "title": "Friends share favorite holiday foods with neighbors | Sun Spots",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/sharing-holiday-goodies-with-neighbors-sun-spots/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a8b05e9c945b",
-      "title": "Money problems drove the closure of Kents Hill School. How are Maine’s other private schools faring?",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/20/money-problems-drove-the-closure-of-kents-hill-school-how-are-maines-other-private-schools-faring/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "21994d0196a9",
-      "title": "Portland Warming Shelter Funding Could Top $1 Million With State Grant",
-      "source": "The Maine Wire",
-      "section": "Land & Sea",
-      "published": "2026-12-20T15:14:08+00:00",
-      "url": "https://www.themainewire.com/2026/12/portland-warming-shelter-funding-could-top-1-million-with-state-grant/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a1967c62e423",
-      "title": "Pentagon Reviews Military Options Against Cuba as Havana Bolsters Defenses",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-20T15:09:18+00:00",
-      "url": "https://www.themainewire.com/2026/12/pentagon-reviews-military-options-against-cuba-as-havana-bolsters-defenses/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1080b088668e",
-      "title": "Biddeford receives $14K from federal government for expenses after ICE shooting",
+      "dedupe_key": "ad1862311b39",
+      "title": "5 events this week include Bonnie Raitt Tribute and Maine Mariners hockey",
       "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-18T21:02:41+00:00",
-      "url": "https://www.pressherald.com/2026/12/18/biddeford-receives-14k-from-federal-government-for-expenses-after-ice-shooting/",
+      "published": "2026-12-21T13:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/21/5-events-this-week-include-bonnie-raitt-tribute-and-maine-mariners-hockey/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4d678847b900",
+      "title": "How Mainers can give their Christmas trees a second life after the holidays",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-21T13:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/21/how-mainers-can-give-their-christmas-trees-a-second-life-after-the-holidays/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f09dedcb4b04",
+      "title": "5 fun things to do in Sanford",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-21T12:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/21/5-fun-things-to-do-in-sanford/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ae154f1978e6",
+      "title": "Vintage Maine newspaper ads from the ’40s to the ’70s",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-21T11:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/21/vintage-maine-newspaper-ads-from-the-40s-to-the-70s/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "38e57bcff47d",
+      "title": "Senate Advances Bill Aiming To ‘Protect’ College Sports",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-21T13:35:41+00:00",
+      "url": "https://www.themainewire.com/2026/12/senate-advances-bill-aiming-to-protect-college-sports/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "36f13e136f89",
+      "title": "Senate Dems Outline Plans For Majority — But Are Light On Specifics",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-21T13:29:12+00:00",
+      "url": "https://www.themainewire.com/2026/12/senate-dems-outline-plans-for-majority-but-are-light-on-specifics/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "551f89adfca7",
+      "title": "Missing Maine’s White Christmases | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-21T09:04:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/21/missing-maines-white-christmases-letter/",
       "also_covered_by": []
     },
     {
