@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-21",
+  "generated": "2026-12-21T20:44:55+00:00",
+  "signals": {
+    "date": "2026-12-21",
+    "headlines_scanned": 30,
+    "town_hits": [
+      [
+        "Augusta",
+        1
+      ],
+      [
+        "Penobscot",
+        1
+      ],
+      [
+        "Belfast",
+        1
+      ],
+      [
+        "Portland",
+        1
+      ],
+      [
+        "Lewiston",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "fraud",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Susan Collins casts final vote of her Senate career",
+      "url": "https://www.mainepublic.org/politics/2026-12-21/susan-collins-casts-final-vote-of-her-senate-career",
+      "source": "Maine Public",
+      "published": "2026-12-21T18:05:09+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Susan Collins casts final vote of her Senate career\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/politics/2026-12-21/susan-collins-casts-final-vote-of-her-senate-career",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "National coalition recommends Maine make eviction prevention program permanent",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-21/national-coalition-recommends-maine-make-eviction-prevention-program-permanent",
+      "source": "Maine Public",
+      "published": "2026-12-21T18:00:49+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "National coalition recommends Maine make eviction prevention program permanent\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/business-and-economy/2026-12-21/national-coalition-recommends-maine-make-eviction-prevention-program-permanent",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Woman injured after pickup collides with tractor-trailer on I-95 in Augusta",
+      "url": "https://www.bangordailynews.com/2026/12/21/central-maine/central-maine-police-courts/pickup-tractor-trailer-crash-i95-augusta/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-21T20:18:00+00:00",
+      "towns": [
+        "Augusta"
+      ],
+      "topics": [],
+      "draft_post": "Woman injured after pickup collides with tractor-trailer on I-95 in Augusta\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/21/central-maine/central-maine-police-courts/pickup-tractor-trailer-crash-i95-augusta/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs",
+      "url": "https://www.bangordailynews.com/2026/12/21/nation/death-of-beloved-doctor-on-the-navajo-nation-spurs-fresh-concerns-about-stray-dogs/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-21T19:44:14+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/21/nation/death-of-beloved-doctor-on-the-navajo-nation-spurs-fresh-concerns-about-stray-dogs/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Skater rescued after falling through ice in Eustis",
+      "url": "https://www.sunjournal.com/2026/12/21/skater-rescued-after-falling-through-ice-in-eustis/",
+      "source": "Sun Journal",
+      "published": "2026-12-21T20:40:42+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Skater rescued after falling through ice in Eustis\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/21/skater-rescued-after-falling-through-ice-in-eustis/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "The shortest day is here. See how quickly the sunlight returns in Maine.",
+      "url": "https://www.sunjournal.com/2026/12/21/the-shortest-day-is-here-see-how-quickly-the-sunlight-returns-in-maine/",
+      "source": "Sun Journal",
+      "published": "2026-12-21T20:13:05+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "The shortest day is here. See how quickly the sunlight returns in Maine.\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/21/the-shortest-day-is-here-see-how-quickly-the-sunlight-returns-in-maine/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Weather among challenges of sea duck hunting",
+      "url": "https://www.centralmaine.com/2026/12/21/weather-among-challenges-of-sea-duck-hunting/",
+      "source": "Central Maine",
+      "published": "2026-12-21T20:30:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Weather among challenges of sea duck hunting\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/21/weather-among-challenges-of-sea-duck-hunting/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Making some New Year wishes from Maine | Column",
+      "url": "https://www.pressherald.com/2026/12/21/new-year-wishes-from-maine-column/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-21T20:13:52+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Making some New Year wishes from Maine | Column\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/21/new-year-wishes-from-maine-column/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Varsity Maine Boys Golfer of the Year: Sam Sirois, Cheverus",
+      "url": "https://www.centralmaine.com/2026/12/21/varsity-maine-boys-golfer-of-the-year-sam-sirois-cheverus-2/",
+      "source": "Central Maine",
+      "published": "2026-12-21T20:12:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Varsity Maine Boys Golfer of the Year: Sam Sirois, Cheverus\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/21/varsity-maine-boys-golfer-of-the-year-sam-sirois-cheverus-2/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Norway officials approve new contract with assessor despite public criticism of recent revaluations",
+      "url": "https://themainemonitor.org/norway-approves-assessor-contract-despite-public-criticism/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-21T20:08:44+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Norway officials approve new contract with assessor despite public criticism of recent revaluations\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/norway-approves-assessor-contract-despite-public-criticism/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Trump Says Classified Election Fraud Report Submitted, Promises Release",
+      "url": "https://www.themainewire.com/2026/12/trump-says-classified-election-fraud-report-submitted-promises-release/",
+      "source": "The Maine Wire",
+      "published": "2026-12-21T12:57:24+00:00",
+      "towns": [],
+      "topics": [
+        "fraud"
+      ],
+      "draft_post": "Trump Says Classified Election Fraud Report Submitted, Promises Release\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/trump-says-classified-election-fraud-report-submitted-promises-release/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine NBA Phenom Throws Cold Water On A Slam Dunk But Won’t Slam The Door On Considering Competing",
+      "url": "https://www.themainewire.com/2026/12/maine-nba-phenom-throws-cold-water-on-a-slam-dunk-but-wont-slam-the-door-on-considering-competing/",
+      "source": "The Maine Wire",
+      "published": "2026-12-21T20:34:06+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine NBA Phenom Throws Cold Water On A Slam Dunk But Won’t Slam The Door On Considering Competing\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/maine-nba-phenom-throws-cold-water-on-a-slam-dunk-but-wont-slam-the-door-on-considering-competing/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}

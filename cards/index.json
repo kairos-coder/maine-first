@@ -1,73 +1,69 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-20/01-umaine-cooperative-extension-faces-budget-challe.png",
-      "headline": "UMaine Cooperative Extension faces budget challenges as counties cut funding",
+      "file": "cards/2026-12-21/01-susan-collins-casts-final-vote-of-her-senate-car.png",
+      "headline": "Susan Collins casts final vote of her Senate career",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/education-news/2026-12-20/umaine-cooperative-extension-faces-budget-challenges-as-counties-cut-funding",
+      "url": "https://www.mainepublic.org/politics/2026-12-21/susan-collins-casts-final-vote-of-her-senate-career",
       "towns": [],
-      "topics": [
-        "budget"
-      ],
-      "date": "2026-12-20",
+      "topics": [],
+      "date": "2026-12-21",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-20/02-developers-team-up-to-propose-more-than-300-apar.png",
-      "headline": "Developers team up to propose more than 300 apartments near Westbrook's Rock Row",
+      "file": "cards/2026-12-21/02-national-coalition-recommends-maine-make-evictio.png",
+      "headline": "National coalition recommends Maine make eviction prevention program permanent",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-20/developers-team-up-to-propose-more-than-300-apartments-near-westbrooks-rock-row",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-21/national-coalition-recommends-maine-make-eviction-prevention-program-permanent",
       "towns": [],
       "topics": [],
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-20/03-upstate-new-york-governments-sue-trump-over-rena.png",
-      "headline": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "file": "cards/2026-12-21/03-woman-injured-after-pickup-collides-with-tractor.png",
+      "headline": "Woman injured after pickup collides with tractor-trailer on I-95 in Augusta",
       "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/20/nation/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-20",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-20/04-warm-windy-and-rainy-christmas-eve-likely-for-ma.png",
-      "headline": "Warm, windy and rainy Christmas Eve likely for Maine",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/20/weather/warm-windy-rainy-christmas-eve-likely-maine/",
-      "towns": [],
-      "topics": [
-        "wind"
-      ],
-      "date": "2026-12-20",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-20/05-stakes-high-in-patriots-matchup-with-chiefs.png",
-      "headline": "Stakes high in Patriots matchup with Chiefs",
-      "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/20/stakes-high-in-patriots-matchup-with-chiefs/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-20",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-20/06-these-south-portland-santas-use-paddleboards-ins.png",
-      "headline": "These South Portland Santas use paddleboards instead of sleighs",
-      "source": "Portland Press Herald",
-      "url": "https://www.pressherald.com/2026/12/20/these-south-portland-santas-use-paddleboards-instead-of-sleighs/",
+      "url": "https://www.bangordailynews.com/2026/12/21/central-maine/central-maine-police-courts/pickup-tractor-trailer-crash-i95-augusta/",
       "towns": [
-        "Portland"
+        "Augusta"
       ],
       "topics": [],
-      "date": "2026-12-20",
+      "date": "2026-12-21",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-21/04-death-of-beloved-doctor-on-the-navajo-nation-spu.png",
+      "headline": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/21/nation/death-of-beloved-doctor-on-the-navajo-nation-spurs-fresh-concerns-about-stray-dogs/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-21",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-21/05-skater-rescued-after-falling-through-ice-in-eust.png",
+      "headline": "Skater rescued after falling through ice in Eustis",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/21/skater-rescued-after-falling-through-ice-in-eustis/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-21",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-21/06-the-shortest-day-is-here-see-how-quickly-the-sun.png",
+      "headline": "The shortest day is here. See how quickly the sunlight returns in Maine.",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/21/the-shortest-day-is-here-see-how-quickly-the-sunlight-returns-in-maine/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-21",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-20.md"
+  "editorial_queue": "editorials/queue-2026-12-21.md"
 }
