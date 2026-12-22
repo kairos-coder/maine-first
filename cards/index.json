@@ -1,69 +1,78 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-21/01-susan-collins-casts-final-vote-of-her-senate-car.png",
-      "headline": "Susan Collins casts final vote of her Senate career",
+      "file": "cards/2026-12-22/01-maine-fishermen-celebrate-passage-of-farm-bill.png",
+      "headline": "Maine fishermen celebrate passage of Farm Bill",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/politics/2026-12-21/susan-collins-casts-final-vote-of-her-senate-career",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
       "towns": [],
       "topics": [],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-21/02-national-coalition-recommends-maine-make-evictio.png",
-      "headline": "National coalition recommends Maine make eviction prevention program permanent",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-21/national-coalition-recommends-maine-make-eviction-prevention-program-permanent",
+      "file": "cards/2026-12-22/02-somerset-county-commissioners-pass-2027-28-budge.png",
+      "headline": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
+      "source": "The Maine Monitor",
+      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
       "towns": [],
-      "topics": [],
-      "date": "2026-12-21",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-21/03-woman-injured-after-pickup-collides-with-tractor.png",
-      "headline": "Woman injured after pickup collides with tractor-trailer on I-95 in Augusta",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/21/central-maine/central-maine-police-courts/pickup-tractor-trailer-crash-i95-augusta/",
-      "towns": [
-        "Augusta"
+      "topics": [
+        "budget"
       ],
-      "topics": [],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-21/04-death-of-beloved-doctor-on-the-navajo-nation-spu.png",
-      "headline": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs",
+      "file": "cards/2026-12-22/03-knox-county-oks-budget-with-16-increase-despite.png",
+      "headline": "Knox County OKs budget with 16% increase despite pleas from municipal leaders",
       "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/21/nation/death-of-beloved-doctor-on-the-navajo-nation-spurs-fresh-concerns-about-stray-dogs/",
+      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-government/maine-knox-county-2027-budget-16-percent-increase/",
       "towns": [],
-      "topics": [],
-      "date": "2026-12-21",
+      "topics": [
+        "budget"
+      ],
+      "date": "2026-12-22",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-21/05-skater-rescued-after-falling-through-ice-in-eust.png",
-      "headline": "Skater rescued after falling through ice in Eustis",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/21/skater-rescued-after-falling-through-ice-in-eustis/",
+      "file": "cards/2026-12-22/04-with-maine-s-1-3-billion-budget-gap-is-property.png",
+      "headline": "With Maine\u2019s $1.3 billion budget gap, is property tax relief appropriate? | Opinion",
+      "source": "Central Maine",
+      "url": "https://www.centralmaine.com/2026/12/22/with-maines-1-3-billion-budget-gap-is-property-tax-relief-appropriate-opinion/",
       "towns": [],
-      "topics": [],
-      "date": "2026-12-21",
+      "topics": [
+        "tax",
+        "budget"
+      ],
+      "date": "2026-12-22",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-21/06-the-shortest-day-is-here-see-how-quickly-the-sun.png",
-      "headline": "The shortest day is here. See how quickly the sunlight returns in Maine.",
+      "file": "cards/2026-12-22/05-northern-oxford-solid-waste-budget-up-8-52.png",
+      "headline": "Northern Oxford solid waste budget up 8.52%",
       "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/21/the-shortest-day-is-here-see-how-quickly-the-sunlight-returns-in-maine/",
+      "url": "https://www.sunjournal.com/2026/12/22/northern-oxford-solid-waste-budget-up-8-52/",
       "towns": [],
-      "topics": [],
-      "date": "2026-12-21",
+      "topics": [
+        "budget"
+      ],
+      "date": "2026-12-22",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-22/06-this-westbrook-factory-tried-to-bring-back-made.png",
+      "headline": "This Westbrook factory tried to bring back \u2018Made in America.\u2019 Trump\u2019s immigration crackdown hurt it",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/22/this-westbrook-factory-tried-to-bring-back-made-in-america-trumps-immigration-crackdown-hurt-it/",
+      "towns": [],
+      "topics": [
+        "immigration"
+      ],
+      "date": "2026-12-22",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-21.md"
+  "editorial_queue": "editorials/queue-2026-12-22.md"
 }

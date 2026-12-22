@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-22",
+  "generated": "2026-12-22T18:41:32+00:00",
+  "signals": {
+    "date": "2026-12-22",
+    "headlines_scanned": 31,
+    "town_hits": [
+      [
+        "Auburn",
+        2
+      ],
+      [
+        "Waterville",
+        1
+      ],
+      [
+        "Portland",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "budget",
+        4
+      ],
+      [
+        "immigration",
+        2
+      ],
+      [
+        "tax",
+        1
+      ],
+      [
+        "housing",
+        1
+      ],
+      [
+        "governor",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine fishermen celebrate passage of Farm Bill",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
+      "source": "Maine Public",
+      "published": "2026-12-22T10:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine fishermen celebrate passage of Farm Bill\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
+      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-22T17:50:19+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "Somerset County commissioners pass 2027-28 budget for unorganized territories\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Knox County OKs budget with 16% increase despite pleas from municipal leaders",
+      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-government/maine-knox-county-2027-budget-16-percent-increase/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-22T14:16:30+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "Knox County OKs budget with 16% increase despite pleas from municipal leaders\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/22/midcoast/midcoast-government/maine-knox-county-2027-budget-16-percent-increase/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "With Maine’s $1.3 billion budget gap, is property tax relief appropriate? | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/22/with-maines-1-3-billion-budget-gap-is-property-tax-relief-appropriate-opinion/",
+      "source": "Central Maine",
+      "published": "2026-12-22T09:56:00+00:00",
+      "towns": [],
+      "topics": [
+        "tax",
+        "budget"
+      ],
+      "draft_post": "With Maine’s $1.3 billion budget gap, is property tax relief appropriate? | Opinion\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/22/with-maines-1-3-billion-budget-gap-is-property-tax-relief-appropriate-opinion/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Northern Oxford solid waste budget up 8.52%",
+      "url": "https://www.sunjournal.com/2026/12/22/northern-oxford-solid-waste-budget-up-8-52/",
+      "source": "Sun Journal",
+      "published": "2026-12-22T15:29:43+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "Northern Oxford solid waste budget up 8.52%\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/22/northern-oxford-solid-waste-budget-up-8-52/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "This Westbrook factory tried to bring back ‘Made in America.’ Trump’s immigration crackdown hurt it",
+      "url": "https://www.sunjournal.com/2026/12/22/this-westbrook-factory-tried-to-bring-back-made-in-america-trumps-immigration-crackdown-hurt-it/",
+      "source": "Sun Journal",
+      "published": "2026-12-22T13:15:10+00:00",
+      "towns": [],
+      "topics": [
+        "immigration"
+      ],
+      "draft_post": "This Westbrook factory tried to bring back ‘Made in America.’ Trump’s immigration crackdown hurt it\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/22/this-westbrook-factory-tried-to-bring-back-made-in-america-trumps-immigration-crackdown-hurt-it/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war",
+      "url": "https://www.bangordailynews.com/2026/12/22/nation/democrats-are-calling-hegseth-and-other-pentagon-officials-to-testify-about-the-iran-war/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-22T18:00:30+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/22/nation/democrats-are-calling-hegseth-and-other-pentagon-officials-to-testify-about-the-iran-war/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Not So Fast: Republicans Challenge Pingree’s Day-One Spending Plan",
+      "url": "https://www.themainewire.com/2026/12/not-so-fast-republicans-challenge-pingrees-day-one-spending-plan/",
+      "source": "The Maine Wire",
+      "published": "2026-12-22T15:14:14+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Not So Fast: Republicans Challenge Pingree’s Day-One Spending Plan\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/not-so-fast-republicans-challenge-pingrees-day-one-spending-plan/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Rage Potatoes fills the stage, providing a soundtrack to Maine contra dances",
+      "url": "https://www.pressherald.com/2026/12/22/rage-potatoes-fills-the-stage-providing-a-soundtrack-to-maine-contra-dances/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-22T18:15:25+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Rage Potatoes fills the stage, providing a soundtrack to Maine contra dances\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/22/rage-potatoes-fills-the-stage-providing-a-soundtrack-to-maine-contra-dances/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "‘Radio Hour’ brings listeners discussion on housing",
+      "url": "https://themainemonitor.org/radio-episode-31/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-22T18:10:05+00:00",
+      "towns": [],
+      "topics": [
+        "housing"
+      ],
+      "draft_post": "‘Radio Hour’ brings listeners discussion on housing\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/radio-episode-31/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine makes list of best states for vegans",
+      "url": "https://www.pressherald.com/2026/12/22/maine-makes-list-of-best-states-for-vegans/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-22T17:34:24+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine makes list of best states for vegans\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/22/maine-makes-list-of-best-states-for-vegans/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Once you know where to look, retirement’s riches abound | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/22/once-you-know-where-to-look-retirements-riches-abound-opinion/",
+      "source": "Central Maine",
+      "published": "2026-12-22T17:30:10+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Once you know where to look, retirement’s riches abound | Opinion\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/22/once-you-know-where-to-look-retirements-riches-abound-opinion/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
