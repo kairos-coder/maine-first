@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-22T00:09:09+00:00",
-  "status": "Wire updated 2026-12-22T00:09:09+00:00 · 29 events from 29 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 29,
+  "built": "2026-12-22T06:56:33+00:00",
+  "status": "Wire updated 2026-12-22T06:56:33+00:00 · 27 events from 29 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 27,
   "total_items": 29,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -34,31 +34,81 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2450449ce3ad",
-      "title": "George Washington women’s basketball beats UMaine",
+      "dedupe_key": "ab9cf163ba09",
+      "title": "Machias fire department loses its only ladder truck amid state investigation",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-21T23:03:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/sports/college-basketball/george-washington-womens-basketball-beats-umaine/",
+      "published": "2026-12-22T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/22/down-east/downeast-government/machias-fire-department-loses-ladder-truck-amid-state-investigation-joam40zk0w/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0e898b22e1a3",
-      "title": "University of Southern California found liable in rankings scandal and ordered to pay around $25M",
+      "dedupe_key": "96a8b0f002cd",
+      "title": "Fort Fairfield high schooler building memorial for fellow student",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-21T22:50:10+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/nation/university-of-southern-california-found-liable-in-rankings-scandal-and-ordered-to-pay-around-25m/",
+      "published": "2026-12-22T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/22/aroostook/aroostook-education/fort-fairfield-high-schooler-building-memorial-for-fellow-student-joam40zk0w/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4a8998f24f2d",
-      "title": "UMaine employee accused of bringing prop dynamite that shut down campus",
+      "dedupe_key": "479041349e8a",
+      "title": "Belfast’s American Legion to host free Christmas Day dinner",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-21T22:42:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/bangor/bangor-police-courts/umaine-employee-prop-dynamite-bomb-scare/",
+      "published": "2026-12-22T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-culture/belfast-american-legion-free-christmas-day-dinner-joam40zk0w/",
       "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f237fad3adf0",
+      "title": "The overlooked fish that can make Maine’s early ice fishing season exciting",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-22T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/22/outdoors/outdoors-contributors/yellow-perch-maine-early-ice-fishing-season-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "171acab2d3f7",
+      "title": "Watch a Maine man show how to escape after falling through ice",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-22T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/22/outdoors/how-to-escape-after-falling-through-ice-joam40zk0w/",
+      "also_covered_by": [
+        {
+          "source": "Sun Journal",
+          "title": "Skater rescued after falling through ice in Eustis",
+          "url": "https://www.sunjournal.com/2026/12/21/skater-rescued-after-falling-through-ice-in-eustis/",
+          "published": "2026-12-21T20:40:42+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "36af38dfa90b",
+      "title": "Maine, 22 other states win lawsuit over Title X family planning funding",
+      "source": "Sun Journal",
+      "section": "Courts & Crime",
+      "published": "2026-12-22T00:21:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/21/maine-22-other-states-win-lawsuit-over-title-x-family-planning-funding/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c2125aeaae26",
+      "title": "Patriots score with 8 seconds left complete comeback against Chiefs",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-22T04:37:11+00:00",
+      "url": "https://www.centralmaine.com/2026/12/21/patriots-score-with-8-seconds-left-complete-comeback-against-chiefs/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "Patriots QB Tommy DeVito active against Chiefs",
+          "url": "https://www.centralmaine.com/2026/12/21/patriots-place-rookie-offensive-lineman-caleb-lomu-on-ir/",
+          "published": "2026-12-21T23:05:23+00:00"
+        }
+      ]
     },
     {
       "dedupe_key": "486c1db6cf9e",
@@ -75,34 +125,7 @@
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-21T23:57:07+00:00",
-      "url": "https://www.sunjournal.com/2026/12/21/umaine-employee-reportedly-suspended-following-bomb-threat/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f4231b8fe1d3",
-      "title": "2 arrested in separate violent cases in same midcoast town",
-      "source": "Bangor Daily News",
-      "section": "Towns",
-      "published": "2026-12-21T21:43:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/midcoast/midcoast-police-courts/warren-maine-arrests-violent-cases/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "367f4abf7615",
-      "title": "Boston College suspends men’s hockey program after hazing investigation",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-21T21:21:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/21/sports/college-ice-hockey/boston-college-suspends-mens-hockey-program-hazing/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8ce3290155ba",
-      "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-21T23:50:15+00:00",
-      "url": "https://www.pressherald.com/2026/12/21/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+      "url": "https://www.sunjournal.com/2026/12/21/umaine-employee-reportedly-suspended-following-bomb-threat-2/",
       "also_covered_by": []
     },
     {
@@ -115,21 +138,39 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c113e766cc90",
-      "title": "Patriots place rookie offensive lineman Caleb Lomu on IR",
-      "source": "Central Maine",
+      "dedupe_key": "8ce3290155ba",
+      "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+      "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-21T23:05:23+00:00",
-      "url": "https://www.centralmaine.com/2026/12/21/patriots-place-rookie-offensive-lineman-caleb-lomu-on-ir/",
+      "published": "2026-12-21T23:50:15+00:00",
+      "url": "https://www.pressherald.com/2026/12/21/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6043f06b0c88",
-      "title": "Skater rescued after falling through ice in Eustis",
+      "dedupe_key": "35adb3702048",
+      "title": "UMaine concerned about international restrictions in college sports bill",
+      "source": "Central Maine",
+      "section": "Legislature",
+      "published": "2026-12-21T23:21:47+00:00",
+      "url": "https://www.centralmaine.com/2026/12/21/umaine-concerned-about-international-restrictions-in-college-sports-bill/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cfc073cdc917",
+      "title": "Trump Says Classified Election Fraud Report Submitted, Promises Release",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-21T12:57:24+00:00",
+      "url": "https://www.themainewire.com/2026/12/trump-says-classified-election-fraud-report-submitted-promises-release/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b420e25b02ff",
+      "title": "The shortest day is here. See how quickly the sunlight returns in Maine.",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-21T20:40:42+00:00",
-      "url": "https://www.sunjournal.com/2026/12/21/skater-rescued-after-falling-through-ice-in-eustis/",
+      "published": "2026-12-21T20:13:05+00:00",
+      "url": "https://www.sunjournal.com/2026/12/21/the-shortest-day-is-here-see-how-quickly-the-sunlight-returns-in-maine/",
       "also_covered_by": []
     },
     {
@@ -151,39 +192,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b420e25b02ff",
-      "title": "The shortest day is here. See how quickly the sunlight returns in Maine.",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-21T20:13:05+00:00",
-      "url": "https://www.sunjournal.com/2026/12/21/the-shortest-day-is-here-see-how-quickly-the-sunlight-returns-in-maine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "aa7be329d12c",
-      "title": "Former UMaine, BC football coach Jack Bicknell has died",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-21T21:30:49+00:00",
-      "url": "https://www.centralmaine.com/2026/12/21/former-umaine-bc-football-coach-jack-bicknell-died/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "27d671af4893",
-      "title": "Maine awards $7.3 million in second round of trail grants",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-21T19:42:38+00:00",
-      "url": "https://www.sunjournal.com/2026/12/21/maine-awards-7-3-million-in-second-round-of-trail-grants/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "113446c192ad",
-      "title": "Garland woman, 71, seeks new trial in killing of sister in Hartland",
-      "source": "Central Maine",
+      "dedupe_key": "c5d7a29f7b05",
+      "title": "What The Blazing New England Puck? Boston College Puts Its Hockey Team On Ice Amid Hazing Scandal",
+      "source": "The Maine Wire",
       "section": "Land & Sea",
-      "published": "2026-12-21T21:08:11+00:00",
-      "url": "https://www.centralmaine.com/2026/12/21/garland-woman-71-seeks-new-trial-in-killing-of-sister-in-hartland/",
+      "published": "2026-12-22T00:41:33+00:00",
+      "url": "https://www.themainewire.com/2026/12/what-the-blazing-new-england-puck-boston-college-puts-its-hockey-team-on-ice-amid-hazing-scandal/",
       "also_covered_by": []
     },
     {
@@ -205,21 +219,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "cfc073cdc917",
-      "title": "Trump Says Classified Election Fraud Report Submitted, Promises Release",
-      "source": "The Maine Wire",
+      "dedupe_key": "b5acacf8085d",
+      "title": "Cumberland County residents need to re-register for property fraud alerts",
+      "source": "Portland Press Herald",
       "section": "Courts & Crime",
-      "published": "2026-12-21T12:57:24+00:00",
-      "url": "https://www.themainewire.com/2026/12/trump-says-classified-election-fraud-report-submitted-promises-release/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "bcce61272795",
-      "title": "Maine NBA Phenom Throws Cold Water On A Slam Dunk But Won’t Slam The Door On Considering Competing",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-21T20:34:06+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-nba-phenom-throws-cold-water-on-a-slam-dunk-but-wont-slam-the-door-on-considering-competing/",
+      "published": "2026-12-20T16:34:30+00:00",
+      "url": "https://www.pressherald.com/2026/12/20/cumberland-county-residents-need-to-re-register-for-property-fraud-alerts/",
       "also_covered_by": []
     },
     {
@@ -241,21 +246,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b6d845ccc9c5",
-      "title": "Maine DHHS Licensed Lewiston Autism Group Home Owned by Convicted Child Sex Trafficker After Phone-Only Reviews",
+      "dedupe_key": "bcce61272795",
+      "title": "Maine NBA Phenom Throws Cold Water On A Slam Dunk But Won’t Slam The Door On Considering Competing",
       "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-21T19:14:29+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-dhhs-licensed-lewiston-autism-group-home-owned-by-convicted-child-sex-trafficker-after-phone-only-reviews/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b5acacf8085d",
-      "title": "Cumberland County residents need to re-register for property fraud alerts",
-      "source": "Portland Press Herald",
-      "section": "Courts & Crime",
-      "published": "2026-12-20T16:34:30+00:00",
-      "url": "https://www.pressherald.com/2026/12/20/cumberland-county-residents-need-to-re-register-for-property-fraud-alerts/",
+      "published": "2026-12-21T20:34:06+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-nba-phenom-throws-cold-water-on-a-slam-dunk-but-wont-slam-the-door-on-considering-competing/",
       "also_covered_by": []
     },
     {
