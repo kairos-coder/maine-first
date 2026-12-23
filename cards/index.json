@@ -1,78 +1,75 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-22/01-maine-fishermen-celebrate-passage-of-farm-bill.png",
-      "headline": "Maine fishermen celebrate passage of Farm Bill",
+      "file": "cards/2026-12-23/01-state-grapples-with-small-attorney-pool-for-indi.png",
+      "headline": "State grapples with small attorney pool for indigent defendants in eastern Maine",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
+      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-22/state-grapples-with-small-attorney-pool-for-indigent-defendants-in-eastern-maine",
       "towns": [],
       "topics": [],
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-22/02-somerset-county-commissioners-pass-2027-28-budge.png",
-      "headline": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
-      "source": "The Maine Monitor",
-      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
+      "file": "cards/2026-12-23/02-maine-puc-signs-off-on-northern-maine-wind-power.png",
+      "headline": "Maine PUC signs off on northern Maine wind power deals",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/climate/2026-12-22/maine-puc-signs-off-on-northern-maine-wind-power-deals",
       "towns": [],
       "topics": [
-        "budget"
+        "wind"
       ],
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-22/03-knox-county-oks-budget-with-16-increase-despite.png",
-      "headline": "Knox County OKs budget with 16% increase despite pleas from municipal leaders",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-government/maine-knox-county-2027-budget-16-percent-increase/",
+      "file": "cards/2026-12-23/03-maine-ranks-first-in-medicaid-residential-care-s.png",
+      "headline": "Maine Ranks First in Medicaid Residential Care Spending, But Investigations Reveal Fraud, Abuse and Neglect",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/maine-ranks-first-in-medicaid-residential-care-spending-but-investigations-reveal-fraud-abuse-and-neglect/",
       "towns": [],
       "topics": [
-        "budget"
+        "fraud"
       ],
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-22/04-with-maine-s-1-3-billion-budget-gap-is-property.png",
-      "headline": "With Maine\u2019s $1.3 billion budget gap, is property tax relief appropriate? | Opinion",
-      "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/22/with-maines-1-3-billion-budget-gap-is-property-tax-relief-appropriate-opinion/",
+      "file": "cards/2026-12-23/04-now-in-receivership-community-health-options-def.png",
+      "headline": "Now in receivership, Community Health Options defied the odds for more than a decade",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/health/2026-12-22/now-in-receivership-community-health-options-defied-the-odds-for-more-than-a-decade",
       "towns": [],
-      "topics": [
-        "tax",
-        "budget"
-      ],
-      "date": "2026-12-22",
+      "topics": [],
+      "date": "2026-12-23",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-22/05-northern-oxford-solid-waste-budget-up-8-52.png",
-      "headline": "Northern Oxford solid waste budget up 8.52%",
+      "file": "cards/2026-12-23/05-is-maine-the-only-state-where-the-legislature-se.png",
+      "headline": "Is Maine the only state where the Legislature selects the attorney general? | Fact brief",
       "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/22/northern-oxford-solid-waste-budget-up-8-52/",
+      "url": "https://www.sunjournal.com/2026/12/23/is-maine-the-only-state-where-the-legislature-selects-the-attorney-general-fact-brief/",
+      "towns": [],
+      "topics": [
+        "Legislature"
+      ],
+      "date": "2026-12-23",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-23/06-wilton-approves-sewer-budget-with-nearly-167k-sh.png",
+      "headline": "Wilton approves sewer budget with nearly $167K shortfall",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/23/wilton-approves-sewer-budget-with-nearly-167000-shortfall/",
       "towns": [],
       "topics": [
         "budget"
       ],
-      "date": "2026-12-22",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-22/06-this-westbrook-factory-tried-to-bring-back-made.png",
-      "headline": "This Westbrook factory tried to bring back \u2018Made in America.\u2019 Trump\u2019s immigration crackdown hurt it",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/22/this-westbrook-factory-tried-to-bring-back-made-in-america-trumps-immigration-crackdown-hurt-it/",
-      "towns": [],
-      "topics": [
-        "immigration"
-      ],
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-22.md"
+  "editorial_queue": "editorials/queue-2026-12-23.md"
 }

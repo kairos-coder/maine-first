@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-23",
+  "generated": "2026-12-23T18:36:36+00:00",
+  "signals": {
+    "date": "2026-12-23",
+    "headlines_scanned": 33,
+    "town_hits": [
+      [
+        "Bangor",
+        1
+      ],
+      [
+        "Rockland",
+        1
+      ],
+      [
+        "Portland",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "wind",
+        1
+      ],
+      [
+        "fraud",
+        1
+      ],
+      [
+        "Legislature",
+        1
+      ],
+      [
+        "budget",
+        1
+      ],
+      [
+        "energy",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "State grapples with small attorney pool for indigent defendants in eastern Maine",
+      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-22/state-grapples-with-small-attorney-pool-for-indigent-defendants-in-eastern-maine",
+      "source": "Maine Public",
+      "published": "2026-12-22T21:44:18+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "State grapples with small attorney pool for indigent defendants in eastern Maine\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/courts-and-crime/2026-12-22/state-grapples-with-small-attorney-pool-for-indigent-defendants-in-eastern-maine",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine PUC signs off on northern Maine wind power deals",
+      "url": "https://www.mainepublic.org/climate/2026-12-22/maine-puc-signs-off-on-northern-maine-wind-power-deals",
+      "source": "Maine Public",
+      "published": "2026-12-22T21:09:25+00:00",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "draft_post": "Maine PUC signs off on northern Maine wind power deals\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/climate/2026-12-22/maine-puc-signs-off-on-northern-maine-wind-power-deals",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Ranks First in Medicaid Residential Care Spending, But Investigations Reveal Fraud, Abuse and Neglect",
+      "url": "https://www.themainewire.com/2026/12/maine-ranks-first-in-medicaid-residential-care-spending-but-investigations-reveal-fraud-abuse-and-neglect/",
+      "source": "The Maine Wire",
+      "published": "2026-12-23T13:45:08+00:00",
+      "towns": [],
+      "topics": [
+        "fraud"
+      ],
+      "draft_post": "Maine Ranks First in Medicaid Residential Care Spending, But Investigations Reveal Fraud, Abuse and Neglect\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/maine-ranks-first-in-medicaid-residential-care-spending-but-investigations-reveal-fraud-abuse-and-neglect/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Now in receivership, Community Health Options defied the odds for more than a decade",
+      "url": "https://www.mainepublic.org/health/2026-12-22/now-in-receivership-community-health-options-defied-the-odds-for-more-than-a-decade",
+      "source": "Maine Public",
+      "published": "2026-12-22T21:23:06+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Now in receivership, Community Health Options defied the odds for more than a decade\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/health/2026-12-22/now-in-receivership-community-health-options-defied-the-odds-for-more-than-a-decade",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Is Maine the only state where the Legislature selects the attorney general? | Fact brief",
+      "url": "https://www.sunjournal.com/2026/12/23/is-maine-the-only-state-where-the-legislature-selects-the-attorney-general-fact-brief/",
+      "source": "Sun Journal",
+      "published": "2026-12-23T17:00:00+00:00",
+      "towns": [],
+      "topics": [
+        "Legislature"
+      ],
+      "draft_post": "Is Maine the only state where the Legislature selects the attorney general? | Fact brief\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/23/is-maine-the-only-state-where-the-legislature-selects-the-attorney-general-fact-brief/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Wilton approves sewer budget with nearly $167K shortfall",
+      "url": "https://www.sunjournal.com/2026/12/23/wilton-approves-sewer-budget-with-nearly-167000-shortfall/",
+      "source": "Sun Journal",
+      "published": "2026-12-23T14:14:06+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "Wilton approves sewer budget with nearly $167K shortfall\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/23/wilton-approves-sewer-budget-with-nearly-167000-shortfall/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Hannah Pingree taps Tim Peabody for fish and wildlife commissioner",
+      "url": "https://www.bangordailynews.com/2026/12/23/politics/state-politics/maine-hannah-pingree-tim-peabody-fish-wildlife-commissioner-nomination/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-23T18:28:50+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Hannah Pingree taps Tim Peabody for fish and wildlife commissioner\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/23/politics/state-politics/maine-hannah-pingree-tim-peabody-fish-wildlife-commissioner-nomination/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Midcoast Rec New Year’s Eve Party",
+      "url": "https://www.bangordailynews.com/2026/12/23/bdn-maine/midcoast-rec-new-years-eve-party/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-23T18:09:09+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Midcoast Rec New Year’s Eve Party\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/23/bdn-maine/midcoast-rec-new-years-eve-party/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Bowdoin College grad to serve with Peace Corps in Nepal",
+      "url": "https://www.pressherald.com/2026/12/23/bowdoin-college-grad-to-serve-with-peace-corps-in-nepal/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-23T17:38:18+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Bowdoin College grad to serve with Peace Corps in Nepal\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/23/bowdoin-college-grad-to-serve-with-peace-corps-in-nepal/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Varsity Maine Boys Cross Country Runner of the Year: Atticus Merriam, Scarborough",
+      "url": "https://www.centralmaine.com/2026/12/23/varsity-maine-boys-cross-country-runner-of-the-year-atticus-merriam-scarborough/",
+      "source": "Central Maine",
+      "published": "2026-12-23T17:38:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Varsity Maine Boys Cross Country Runner of the Year: Atticus Merriam, Scarborough\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/23/varsity-maine-boys-cross-country-runner-of-the-year-atticus-merriam-scarborough/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Hollis boy raises over $1K for town Christmas fund — his biggest gift yet",
+      "url": "https://www.pressherald.com/2026/12/23/hollis-boy-raises-over-1k-for-town-christmas-fund-his-biggest-gift-yet/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-23T17:28:21+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Hollis boy raises over $1K for town Christmas fund — his biggest gift yet\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/23/hollis-boy-raises-over-1k-for-town-christmas-fund-his-biggest-gift-yet/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Meet the 2026 Varsity Maine All-State boys cross country team",
+      "url": "https://www.centralmaine.com/2026/12/23/meet-the-2026-varsity-maine-all-state-boys-cross-country-team/",
+      "source": "Central Maine",
+      "published": "2026-12-23T17:08:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Meet the 2026 Varsity Maine All-State boys cross country team\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/23/meet-the-2026-varsity-maine-all-state-boys-cross-country-team/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
