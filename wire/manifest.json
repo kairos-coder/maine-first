@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-23T01:06:24+00:00",
-  "status": "Wire updated 2026-12-23T01:06:24+00:00 · 34 events from 34 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-23T07:41:20+00:00",
+  "status": "Wire updated 2026-12-23T07:41:20+00:00 · 34 events from 34 items · 0 pending link check · curated by hand and by rule",
   "total_events": 34,
   "total_items": 34,
   "pending": 0,
@@ -43,24 +43,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "3800a461e3af",
-      "title": "Former Bangor man pleads guilty to bank fraud and identity theft",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-22T20:47:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/22/bangor/bangor-police-courts/brandon-bautista-bangor-pleads-guilty-bank-fraud-identity-theft/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "31dd6d6c4ebf",
-      "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-22T22:52:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/22/nation/advocates-file-lawsuit-challenging-trump-administrations-plan-to-deport-somali-refugees/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "e80c45591f01",
       "title": "Susan Collins casts final vote of her Senate career",
       "source": "Maine Public",
@@ -79,39 +61,48 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a784419f9045",
-      "title": "Former Kansas mayor, who isn’t a US citizen and illegally voted, is pardoned by outgoing governor",
+      "dedupe_key": "3800a461e3af",
+      "title": "Former Bangor man pleads guilty to bank fraud and identity theft",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-22T20:47:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/22/bangor/bangor-police-courts/brandon-bautista-bangor-pleads-guilty-bank-fraud-identity-theft/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3101d22d6ac7",
+      "title": "Local news is democracy infrastructure. It’s time we treated it that way.",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-23T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/opinion/opinion-contributor/local-news-is-democracy-infrastructure-its-time-we-treated-it-that-way-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6c07477892d2",
+      "title": "What ‘My Favorite Things’ would sound like if a Maine outdoorsman wrote it",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-23T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/outdoors/outdoors-contributors/my-favorite-things-sound-like-if-maine-outdoorsman-wrote-it-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "bddbfffe746b",
+      "title": "How Aroostook’s legacy industries broke new ground in 2026",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-23T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/aroostook/aroostook-business/how-aroostooks-legacy-industries-broke-new-ground-in-2026/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "240a61d1984a",
+      "title": "Maine home prices soared under Janet Mills. Now it’s Hannah Pingree’s problem.",
       "source": "Bangor Daily News",
       "section": "Legislature",
-      "published": "2026-12-22T21:40:44+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/22/nation/former-kansas-mayor-who-isnt-a-us-citizen-and-illegally-voted-is-pardoned-by-outgoing-governor/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8c9fdfa23eb8",
-      "title": "Belfast Area High School principal resigns",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-23T00:52:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/22/midcoast/midcoast-education/belfast-area-high-school-principal-jeff-lovejoy-resigns/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c80b67232098",
-      "title": "With Maine’s $1.3 billion budget gap, is property tax relief appropriate? | Opinion",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-22T09:56:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/22/with-maines-1-3-billion-budget-gap-is-property-tax-relief-appropriate-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4271ab41af70",
-      "title": "Federal judge blocks Trump administration conditions for Title X grant funding",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-22T23:26:23+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/22/nation/federal-judge-blocks-trump-administration-conditions-for-title-x-grant-funding/",
+      "published": "2026-12-23T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/business/business-housing/maine-home-prices-janet-mills-hannah-pingree-joam40zk0w/",
       "also_covered_by": []
     },
     {
@@ -124,30 +115,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "21cc49f67b89",
-      "title": "High schools Tuesday: Liana Hartwell reaches 1,000 career points for Valley girls basketball",
+      "dedupe_key": "c80b67232098",
+      "title": "With Maine’s $1.3 billion budget gap, is property tax relief appropriate? | Opinion",
       "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-23T01:05:26+00:00",
-      "url": "https://www.centralmaine.com/2026/12/22/high-schools-tuesday-liana-hartwell-reaches-1000-career-points-for-valley-girls-basketball/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e9d6a49a1f42",
-      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
-      "source": "The Maine Monitor",
       "section": "Budget & Taxes",
-      "published": "2026-12-22T17:50:19+00:00",
-      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "aeb0390b1dd0",
-      "title": "Northern Oxford solid waste budget up 8.52%",
-      "source": "Sun Journal",
-      "section": "Budget & Taxes",
-      "published": "2026-12-22T15:29:43+00:00",
-      "url": "https://www.sunjournal.com/2026/12/22/northern-oxford-solid-waste-budget-up-8-52/",
+      "published": "2026-12-22T09:56:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/22/with-maines-1-3-billion-budget-gap-is-property-tax-relief-appropriate-opinion/",
       "also_covered_by": []
     },
     {
@@ -160,30 +133,39 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d07e0384ac6b",
-      "title": "Maine Celtics beat Sioux Falls in Winter Showcase final",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-23T00:19:38+00:00",
-      "url": "https://www.centralmaine.com/2026/12/22/maine-celtics-beat-sioux-falls-in-winter-showcase-final/",
+      "dedupe_key": "aeb0390b1dd0",
+      "title": "Northern Oxford solid waste budget up 8.52%",
+      "source": "Sun Journal",
+      "section": "Budget & Taxes",
+      "published": "2026-12-22T15:29:43+00:00",
+      "url": "https://www.sunjournal.com/2026/12/22/northern-oxford-solid-waste-budget-up-8-52/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "730878c2886b",
-      "title": "Teen found in woods after police pursuit in Lisbon, Sabattus",
-      "source": "Sun Journal",
-      "section": "Courts & Crime",
-      "published": "2026-12-22T22:40:01+00:00",
-      "url": "https://www.sunjournal.com/2026/12/22/teen-found-in-woods-after-police-pursuit-in-lisbon-sabattus/",
+      "dedupe_key": "677393886c3b",
+      "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-23T03:37:54+00:00",
+      "url": "https://www.pressherald.com/2026/12/22/clint-eastwood-tough-guy-movie-star-and-oscar-winning-director-dies-at-96/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "980ae854525c",
-      "title": "Livermore Falls honors lives lost, highlights rural homelessness",
+      "dedupe_key": "6c52937d80ca",
+      "title": "DHS reportedly fires ICE agent who killed Biddeford man",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-22T22:24:29+00:00",
-      "url": "https://www.sunjournal.com/2026/12/22/livermore-falls-honors-lives-lost-highlights-rural-homelessness/",
+      "published": "2026-12-23T02:05:37+00:00",
+      "url": "https://www.sunjournal.com/2026/12/22/dhs-reportedly-fires-ice-agent-who-killed-biddeford-man/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e9d6a49a1f42",
+      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-22T17:50:19+00:00",
+      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
       "also_covered_by": []
     },
     {
@@ -193,6 +175,42 @@
       "section": "Maine",
       "published": "2026-12-22T09:00:00+00:00",
       "url": "https://www.sunjournal.com/2026/12/22/photos-of-the-year-ice-in-maine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "21cc49f67b89",
+      "title": "High schools Tuesday: Liana Hartwell reaches 1,000 career points for Valley girls basketball",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-23T01:05:26+00:00",
+      "url": "https://www.centralmaine.com/2026/12/22/high-schools-tuesday-liana-hartwell-reaches-1000-career-points-for-valley-girls-basketball/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "63de7d2263d3",
+      "title": "Woodstock researching Fire Department budget discrepancy",
+      "source": "Sun Journal",
+      "section": "Budget & Taxes",
+      "published": "2026-12-22T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/22/woodstock-researching-fire-department-budget-discrepancy/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d07e0384ac6b",
+      "title": "Maine Celtics beat Sioux Falls in Winter Showcase final",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-23T00:19:38+00:00",
+      "url": "https://www.centralmaine.com/2026/12/22/maine-celtics-beat-sioux-falls-in-winter-showcase-final/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c399dc9102e0",
+      "title": "Not So Fast: Republicans Challenge Pingree’s Day-One Spending Plan",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-22T15:14:14+00:00",
+      "url": "https://www.themainewire.com/2026/12/not-so-fast-republicans-challenge-pingrees-day-one-spending-plan/",
       "also_covered_by": []
     },
     {
@@ -211,15 +229,6 @@
       "section": "Maine",
       "published": "2026-12-22T21:09:00+00:00",
       "url": "https://www.pressherald.com/2026/12/22/azul-agave-to-open-lebanon-pizzeria/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c399dc9102e0",
-      "title": "Not So Fast: Republicans Challenge Pingree’s Day-One Spending Plan",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-22T15:14:14+00:00",
-      "url": "https://www.themainewire.com/2026/12/not-so-fast-republicans-challenge-pingrees-day-one-spending-plan/",
       "also_covered_by": []
     },
     {
@@ -268,15 +277,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "619b1bb102bf",
-      "title": "Maine makes list of best states for vegans",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-22T17:34:24+00:00",
-      "url": "https://www.pressherald.com/2026/12/22/maine-makes-list-of-best-states-for-vegans/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "dc3cded35cf5",
       "title": "As Jay data center project restarts, state advisory council recommends new regulations",
       "source": "The Maine Monitor",
@@ -295,21 +295,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a4a00e0202c1",
-      "title": "Disabled Resident Suffered Broken Back at Charleston Group Home That State Regulators Later Cleared",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-22T16:46:05+00:00",
-      "url": "https://www.themainewire.com/2026/12/disabled-resident-suffered-broken-back-at-charleston-group-home-that-state-regulators-later-cleared/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "486c1db6cf9e",
       "title": "Governor-elect names Erin Herbig commissioner of the Department of Professional and Financial Regulation",
       "source": "The Maine Monitor",
       "section": "Legislature",
       "published": "2026-12-21T21:36:21+00:00",
       "url": "https://themainemonitor.org/herbig-named-financial-regulation-commissioner/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a4a00e0202c1",
+      "title": "Disabled Resident Suffered Broken Back at Charleston Group Home That State Regulators Later Cleared",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-22T16:46:05+00:00",
+      "url": "https://www.themainewire.com/2026/12/disabled-resident-suffered-broken-back-at-charleston-group-home-that-state-regulators-later-cleared/",
       "also_covered_by": []
     }
   ]
