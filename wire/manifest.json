@@ -1,11 +1,20 @@
 {
-  "built": "2026-12-23T15:35:11+00:00",
-  "status": "Wire updated 2026-12-23T15:35:11+00:00 · 32 events from 33 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-23T21:07:36+00:00",
+  "status": "Wire updated 2026-12-23T21:07:36+00:00 · 32 events from 34 items · 0 pending link check · curated by hand and by rule",
   "total_events": 32,
-  "total_items": 33,
+  "total_items": 34,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "347d9178e808",
+      "title": "Sprague Energy covers coal pile ahead of 2027 deadline",
+      "source": "Maine Public",
+      "section": "Energy",
+      "published": "2026-12-23T20:30:27+00:00",
+      "url": "https://www.mainepublic.org/climate/2026-12-23/sprague-energy-covers-coal-pile-ahead-of-2027-deadline",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "19e8273108f6",
       "title": "State grapples with small attorney pool for indigent defendants in eastern Maine",
@@ -25,12 +34,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "cef5f760a629",
-      "title": "Maine Ranks First in Medicaid Residential Care Spending, But Investigations Reveal Fraud, Abuse and Neglect",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-23T13:45:08+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-ranks-first-in-medicaid-residential-care-spending-but-investigations-reveal-fraud-abuse-and-neglect/",
+      "dedupe_key": "5c7584e820ed",
+      "title": "Democrats seek to halt Trump’s overhaul of agencies that oversee national parks, wildlife and energy",
+      "source": "Bangor Daily News",
+      "section": "Energy",
+      "published": "2026-12-23T20:56:06+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/democrats-seek-to-halt-trumps-overhaul-of-agencies-that-oversee-national-parks-wildlife-and-energy/",
       "also_covered_by": []
     },
     {
@@ -43,12 +52,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "1e2899d72226",
-      "title": "Wilton approves sewer budget with nearly $167,000 shortfall",
-      "source": "Sun Journal",
+      "dedupe_key": "e8c1f838d5c8",
+      "title": "In Skowhegan, debate on TIF spending flares up again",
+      "source": "Central Maine",
       "section": "Budget & Taxes",
-      "published": "2026-12-23T14:14:06+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/wilton-approves-sewer-budget-with-nearly-167000-shortfall/",
+      "published": "2026-12-23T19:56:25+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cef5f760a629",
+      "title": "Maine Ranks First in Medicaid Residential Care Spending, But Investigations Reveal Fraud, Abuse and Neglect",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-23T13:45:08+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-ranks-first-in-medicaid-residential-care-spending-but-investigations-reveal-fraud-abuse-and-neglect/",
       "also_covered_by": []
     },
     {
@@ -61,21 +79,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8ad271ba1523",
-      "title": "Thomas College awarded nearly $500K to strengthen mental health workforce in Maine",
+      "dedupe_key": "7d63d498a2a5",
+      "title": "Maine tells unemployment benefit seekers to call a number. It often doesn’t work.",
       "source": "Bangor Daily News",
-      "section": "Health",
-      "published": "2026-12-23T14:46:39+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/bdn-maine/thomas-college-awarded-nearly-500k-to-strengthen-mental-health-workforce-in-maine/",
+      "section": "Maine",
+      "published": "2026-12-23T20:55:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/politics/maine-unemployment-phone-number-often-doesnt-work/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "78423f7118af",
-      "title": "Maine warns patients about medical marijuana strain over yeast and mold contamination",
+      "dedupe_key": "390952e55b4c",
+      "title": "Norway Savings Bank delivers $30,000 check to Avesta Housing",
       "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-23T14:41:45+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/business/maine-medical-marijuana-strawberry-candy-brigid-farms-advisory/",
+      "section": "Land & Sea",
+      "published": "2026-12-23T20:01:29+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/bdn-maine/norway-savings-bank-delivers-30000-check-to-avesta-housing/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "efc0b5ce4405",
+      "title": "Hannah Pingree picks deputy commissioner to lead Department of Agriculture Conservation and Forestry",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-23T19:45:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/politics/state-politics/nancy-mcbrady-maine-dacf-commissioner-nominee/",
       "also_covered_by": []
     },
     {
@@ -88,15 +115,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4289be66eab8",
-      "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes is soon to become law",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-23T14:29:30+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap-changes-is-soon-to-become-law/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "33fdce9194d1",
       "title": "National coalition recommends Maine make eviction prevention program permanent",
       "source": "Maine Public",
@@ -106,12 +124,143 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "64321eb54cdc",
-      "title": "Proposed federal school meal changes could burden Maine districts, experts warn",
+      "dedupe_key": "fa5231520364",
+      "title": "Wilton approves sewer budget with nearly $167K shortfall",
+      "source": "Sun Journal",
+      "section": "Budget & Taxes",
+      "published": "2026-12-23T14:14:06+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/wilton-approves-sewer-budget-with-nearly-167000-shortfall/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ea6ec421cc99",
+      "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-23T14:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/politics/washington/maine-school-meals-federal-nutrition-rule-changes-maha/",
+      "published": "2026-12-23T19:23:13+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
+      "also_covered_by": [
+        {
+          "source": "The Maine Wire",
+          "title": "Federal Lawsuit Seeks to Block Trump’s Somali Refugee Removal Plan as Mullin Sets February 15 Deadline",
+          "url": "https://www.themainewire.com/2026/12/federal-lawsuit-seeks-to-block-trumps-somali-refugee-removal-plan-as-mullin-sets-february-15-deadline/",
+          "published": "2026-12-23T18:58:46+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "c9c7cc708f69",
+      "title": "Is Maine the only state where the Legislature selects the attorney general? | Fact brief",
+      "source": "Sun Journal",
+      "section": "Legislature",
+      "published": "2026-12-23T17:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/is-maine-the-only-state-where-the-legislature-selects-the-attorney-general-fact-brief/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6fe91366480f",
+      "title": "Hannah Pingree makes 4 key environment appointments",
+      "source": "Sun Journal",
+      "section": "Legislature",
+      "published": "2026-12-23T19:46:26+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/hannah-pingree-makes-4-key-environment-appointments/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "717b9e48ee98",
+      "title": "Westbrook’s Carter Amico makes US team for junior championships",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-23T20:41:10+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/westbrooks-carter-amico-makes-us-team-for-junior-championships/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "14ff9cba8864",
+      "title": "Book returned to Turner library nearly 20 years overdue: ‘It feels like a coming home story’",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-23T19:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/book-returned-to-turner-library-nearly-20-years-overdue-it-feels-like-a-coming-home-story/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "27568f9af0c1",
+      "title": "Bethel responders say it was ‘raining trees and limbs’ during Dec. 16 storm",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-23T18:57:26+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/bethel-responders-say-it-was-raining-trees-and-limbs-during-dec-16-storm/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "418eff516d64",
+      "title": "Sumner voters will have a say on new camper ordinance at annual town meeting in June",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-23T20:01:29+00:00",
+      "url": "https://themainemonitor.org/sumner-camper-ordinance-advances-town-meeting/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1fd19aa34da3",
+      "title": "Officials identify NH man as driver who died following Eliot crash",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-23T19:47:54+00:00",
+      "url": "https://www.pressherald.com/2026/12/23/officials-identify-nh-man-s-driver-who-died-following-eliot-crash/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4de092297c8a",
+      "title": "UNE researchers to study Old Orchard Beach salt marsh",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-23T19:18:03+00:00",
+      "url": "https://www.pressherald.com/2026/12/23/une-researchers-to-study-old-orchard-beach-salt-marsh/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d02bcdf321a8",
+      "title": "Nonprofit takes ownership of Little Mark Island off of Harpswell",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-23T18:57:25+00:00",
+      "url": "https://www.pressherald.com/2026/12/23/nonprofit-takes-ownership-of-little-mark-island-off-of-harpswell/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f41f552b4bb3",
+      "title": "Bowdoin College grad to serve with Peace Corps in Nepal",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-23T17:38:18+00:00",
+      "url": "https://www.pressherald.com/2026/12/23/bowdoin-college-grad-to-serve-with-peace-corps-in-nepal/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b0f7531cd588",
+      "title": "Varsity Maine Boys Cross Country Runner of the Year: Atticus Merriam, Scarborough",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-23T17:38:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/varsity-maine-boys-cross-country-runner-of-the-year-atticus-merriam-scarborough/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "Meet the 2026 Varsity Maine All-State boys cross country team",
+          "url": "https://www.centralmaine.com/2026/12/23/meet-the-2026-varsity-maine-all-state-boys-cross-country-team/",
+          "published": "2026-12-23T17:08:00+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "7ac8ebf9d05e",
+      "title": "Hollis boy raises over $1K for town Christmas fund — his biggest gift yet",
+      "source": "Portland Press Herald",
+      "section": "Towns",
+      "published": "2026-12-23T17:28:21+00:00",
+      "url": "https://www.pressherald.com/2026/12/23/hollis-boy-raises-over-1k-for-town-christmas-fund-his-biggest-gift-yet/",
       "also_covered_by": []
     },
     {
@@ -124,55 +273,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ca0bad59a50c",
-      "title": "What parts of Maine will get the most rain this Christmas?",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-23T15:11:22+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/what-parts-of-maine-will-get-the-most-rain-this-christmas/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e6ebcbd8211e",
-      "title": "Blizzard conditions snarl Midwest holiday travel while a Texas tornado leaves 1 person dead",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-23T13:04:30+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/blizzard-conditions-snarl-midwest-holiday-travel-while-a-texas-tornado-leaves-1-person-dead/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "bc7b88410cf7",
-      "title": "Wilton board debates financial transparency and governance",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-23T14:51:59+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/wilton-board-debates-financial-transparency-and-governance/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "316394ebb87f",
-      "title": "Meet the 2026 Varsity Maine All-State girls cross country team",
+      "dedupe_key": "f8f11519e617",
+      "title": "Political shell games with right whales must end | Opinion",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-23T15:34:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/meet-the-2026-varsity-maine-all-state-girls-cross-country-team/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "Meet the 2026 Central Maine All-Region girls cross country team",
-          "url": "https://www.centralmaine.com/2026/12/23/meet-the-2026-central-maine-all-region-girls-cross-country-team/",
-          "published": "2026-12-23T15:08:00+00:00"
-        }
-      ]
+      "published": "2026-12-23T17:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/political-shell-games-with-right-whales-must-end-opinion/",
+      "also_covered_by": []
     },
     {
-      "dedupe_key": "7cf677c8bcc3",
-      "title": "See the Maine sites these celebrities made famous",
-      "source": "Sun Journal",
+      "dedupe_key": "42b2c09c2d81",
+      "title": "Kennebec County finalizing policy for sheriff’s office to fly drones",
+      "source": "The Maine Monitor",
       "section": "Maine",
-      "published": "2026-12-23T14:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/see-the-maine-sites-these-celebrities-made-famous/",
+      "published": "2026-12-23T16:03:02+00:00",
+      "url": "https://themainemonitor.org/kennebec-county-finalizing-drone-policy/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "951dfc8d9053",
+      "title": "Maine DACF plans to lean on internal expertise as it moves through rulemaking on new animal welfare rules",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-23T15:37:41+00:00",
+      "url": "https://themainemonitor.org/maine-dacf-internal-expertise-animal-welfare-rulemaking/",
       "also_covered_by": []
     },
     {
@@ -182,123 +306,6 @@
       "section": "Maine",
       "published": "2026-12-23T14:15:00+00:00",
       "url": "https://themainemonitor.org/maine-cannot-lose-momentum-opioid-response-director/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1fbc60ac9d92",
-      "title": "What could be Hannah Pingree’s inaugural address | Opinion",
-      "source": "Central Maine",
-      "section": "Legislature",
-      "published": "2026-12-23T14:09:02+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/what-could-be-hannah-pingrees-inaugural-address-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "83d7aca4c0e2",
-      "title": "Government perfectly capable of administering healthcare for all | Letter",
-      "source": "Central Maine",
-      "section": "Health",
-      "published": "2026-12-23T14:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/government-perfectly-capable-of-administering-healthcare-for-all-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "24772fad650a",
-      "title": "December ‘Radio Hour’ looks at challenges in education in Maine",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-23T14:00:00+00:00",
-      "url": "https://themainemonitor.org/radio-episode-32/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a943288f7831",
-      "title": "How clutter affects stress and where to find organizing help in Maine",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-23T13:41:33+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/decluttering-maine-organizers-donation-sites/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a02b2b1e47e8",
-      "title": "Super Intelligence Force Releases Memo Calling for Enforcement of Federal Law on AI Harms",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-23T14:26:44+00:00",
-      "url": "https://www.themainewire.com/2026/12/super-intelligence-force-memo-enforcement-federal-law-ai-harms/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "93edaf7677a6",
-      "title": "Water infrastructure in mobile home parks is deteriorating faster than in the rest of Maine",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-23T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/water-infrastructure-in-mobile-home-parks-is-deteriorating-faster-than-in-the-rest-of-maine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e9d6a49a1f42",
-      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-22T17:50:19+00:00",
-      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "677393886c3b",
-      "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-23T03:37:54+00:00",
-      "url": "https://www.pressherald.com/2026/12/22/clint-eastwood-tough-guy-movie-star-and-oscar-winning-director-dies-at-96/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "fcf631cfdbff",
-      "title": "Azul Agave to open Lebanon pizzeria",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-22T21:09:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/22/azul-agave-to-open-lebanon-pizzeria/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "38252d497110",
-      "title": "Portland’s waterfront coal pile has been covered ahead of Jan. 1 deadline",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-22T20:17:15+00:00",
-      "url": "https://www.pressherald.com/2026/12/22/portlands-waterfront-coal-pile-has-been-permanently-covered-ahead-of-jan-1-deadline/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a8390f8c6dd6",
-      "title": "Brunswick 8th graders earn award from international science challenge",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-22T19:31:25+00:00",
-      "url": "https://www.pressherald.com/2026/12/22/brunswick-8th-graders-earn-award-from-international-science-challenge/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "09f138c6300b",
-      "title": "Rage Potatoes fills the stage, providing a soundtrack to Maine contra dances",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-22T18:15:25+00:00",
-      "url": "https://www.pressherald.com/2026/12/22/rage-potatoes-fills-the-stage-providing-a-soundtrack-to-maine-contra-dances/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a96f42c436bd",
-      "title": "‘Radio Hour’ brings listeners discussion on housing",
-      "source": "The Maine Monitor",
-      "section": "Land & Sea",
-      "published": "2026-12-22T18:10:05+00:00",
-      "url": "https://themainemonitor.org/radio-episode-31/",
       "also_covered_by": []
     }
   ]
