@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-24",
+  "generated": "2026-12-24T18:14:39+00:00",
+  "signals": {
+    "date": "2026-12-24",
+    "headlines_scanned": 32,
+    "town_hits": [
+      [
+        "Waterville",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "wind",
+        2
+      ],
+      [
+        "energy",
+        1
+      ],
+      [
+        "lawsuit",
+        1
+      ],
+      [
+        "budget",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Sprague Energy covers coal pile ahead of 2027 deadline",
+      "url": "https://www.mainepublic.org/climate/2026-12-23/sprague-energy-covers-coal-pile-ahead-of-2027-deadline",
+      "source": "Maine Public",
+      "published": "2026-12-23T20:30:27+00:00",
+      "towns": [],
+      "topics": [
+        "energy"
+      ],
+      "draft_post": "Sprague Energy covers coal pile ahead of 2027 deadline\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/climate/2026-12-23/sprague-energy-covers-coal-pile-ahead-of-2027-deadline",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
+      "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-24T17:14:09+00:00",
+      "towns": [],
+      "topics": [
+        "lawsuit"
+      ],
+      "draft_post": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/24/nation/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine man who sent fatal cyanide to Englishman denied 2nd early release bid",
+      "url": "https://www.bangordailynews.com/2026/12/24/portland/portland-police-courts/maine-cyanide-mailer-early-release-denied-sidney-kilmartin/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-24T18:01:15+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine man who sent fatal cyanide to Englishman denied 2nd early release bid\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/24/portland/portland-police-courts/maine-cyanide-mailer-early-release-denied-sidney-kilmartin/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "1 dead in Canton crash",
+      "url": "https://www.sunjournal.com/2026/12/24/one-dead-in-canton-crash-2/",
+      "source": "Sun Journal",
+      "published": "2026-12-24T18:03:05+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "1 dead in Canton crash\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/24/one-dead-in-canton-crash-2/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Christmas Eve storm at Maine’s doorstep, with heavy rain and wind on the way",
+      "url": "https://www.sunjournal.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
+      "source": "Sun Journal",
+      "published": "2026-12-24T17:28:14+00:00",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "draft_post": "Christmas Eve storm at Maine’s doorstep, with heavy rain and wind on the way\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Baseball needs unions just as much as the rest of us | Letter",
+      "url": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
+      "source": "Central Maine",
+      "published": "2026-12-24T16:50:06+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Baseball needs unions just as much as the rest of us | Letter\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Higher property taxes for out-of-staters is nonsense | Letter",
+      "url": "https://www.centralmaine.com/2026/12/24/higher-property-taxes-for-out-of-staters-is-nonsense-letter/",
+      "source": "Central Maine",
+      "published": "2026-12-24T09:00:00+00:00",
+      "towns": [],
+      "topics": [
+        "tax"
+      ],
+      "draft_post": "Higher property taxes for out-of-staters is nonsense | Letter\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/24/higher-property-taxes-for-out-of-staters-is-nonsense-letter/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Windham Middle School’s ‘Christmas Angels’ program allows anonymous donors to buy holiday gifts for local children",
+      "url": "https://www.pressherald.com/2026/12/24/windham-middle-schools-christmas-angels-program-allows-anonymous-donors-to-buy-holiday-gifts-for-local-children/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-24T15:28:45+00:00",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "draft_post": "Windham Middle School’s ‘Christmas Angels’ program allows anonymous donors to buy holiday gifts for local children\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/24/windham-middle-schools-christmas-angels-program-allows-anonymous-donors-to-buy-holiday-gifts-for-local-children/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Windham discusses future uses for middle school",
+      "url": "https://www.pressherald.com/2026/12/24/windham-discusses-future-uses-for-middle-school/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-24T15:26:54+00:00",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "draft_post": "Windham discusses future uses for middle school\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/24/windham-discusses-future-uses-for-middle-school/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Federal Judge Halts Deportation Policy Affecting 4,400 Somali Refugees: Maine’s Somali Community Watches Closely",
+      "url": "https://www.themainewire.com/2026/12/federal-judge-halts-deportation-policy-affecting-4400-somali-refugees-maines-somali-community-watches-closely/",
+      "source": "The Maine Wire",
+      "published": "2026-12-24T15:02:44+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Federal Judge Halts Deportation Policy Affecting 4,400 Somali Refugees: Maine’s Somali Community Watches Closely\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/federal-judge-halts-deportation-policy-affecting-4400-somali-refugees-maines-somali-community-watches-closely/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Cape Elizabeth Woman Had Her Moment In The Sun With Clint Eastwood, Thanks To A Plane Catching Fire",
+      "url": "https://www.themainewire.com/2026/12/cape-elizabeth-woman-had-her-moment-in-the-sun-with-clint-eastwood-thanks-to-a-plane-catching-fire/",
+      "source": "The Maine Wire",
+      "published": "2026-12-24T14:59:10+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Cape Elizabeth Woman Had Her Moment In The Sun With Clint Eastwood, Thanks To A Plane Catching Fire\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/cape-elizabeth-woman-had-her-moment-in-the-sun-with-clint-eastwood-thanks-to-a-plane-catching-fire/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Waterville officials increase fees for outdoor dining in city-owned spaces, like sidewalks",
+      "url": "https://themainemonitor.org/waterville-increase-fees-outdoor-dining/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-23T21:21:13+00:00",
+      "towns": [
+        "Waterville"
+      ],
+      "topics": [],
+      "draft_post": "Waterville officials increase fees for outdoor dining in city-owned spaces, like sidewalks\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/waterville-increase-fees-outdoor-dining/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
