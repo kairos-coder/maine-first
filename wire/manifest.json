@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-23T21:07:36+00:00",
-  "status": "Wire updated 2026-12-23T21:07:36+00:00 · 32 events from 34 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 32,
+  "built": "2026-12-24T01:42:34+00:00",
+  "status": "Wire updated 2026-12-24T01:42:34+00:00 · 33 events from 34 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 33,
   "total_items": 34,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -34,15 +34,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "5c7584e820ed",
-      "title": "Democrats seek to halt Trump’s overhaul of agencies that oversee national parks, wildlife and energy",
-      "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-23T20:56:06+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/democrats-seek-to-halt-trumps-overhaul-of-agencies-that-oversee-national-parks-wildlife-and-energy/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "7022e2fb4339",
       "title": "Now in receivership, Community Health Options defied the odds for more than a decade",
       "source": "Maine Public",
@@ -52,21 +43,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e8c1f838d5c8",
-      "title": "In Skowhegan, debate on TIF spending flares up again",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-23T19:56:25+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
+      "dedupe_key": "5c7584e820ed",
+      "title": "Democrats seek to halt Trump’s overhaul of agencies that oversee national parks, wildlife and energy",
+      "source": "Bangor Daily News",
+      "section": "Energy",
+      "published": "2026-12-23T20:56:06+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/democrats-seek-to-halt-trumps-overhaul-of-agencies-that-oversee-national-parks-wildlife-and-energy/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "cef5f760a629",
-      "title": "Maine Ranks First in Medicaid Residential Care Spending, But Investigations Reveal Fraud, Abuse and Neglect",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-23T13:45:08+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-ranks-first-in-medicaid-residential-care-spending-but-investigations-reveal-fraud-abuse-and-neglect/",
+      "dedupe_key": "85c3649774aa",
+      "title": "Ohio governor urges reforms after review finds there were 13 reports alleging abuse of 16 siblings",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-23T21:46:29+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/ohio-governor-urges-reforms-after-review-finds-there-were-13-reports-alleging-abuse-of-16-siblings/",
       "also_covered_by": []
     },
     {
@@ -79,30 +70,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "7d63d498a2a5",
-      "title": "Maine tells unemployment benefit seekers to call a number. It often doesn’t work.",
+      "dedupe_key": "cef5f760a629",
+      "title": "Maine Ranks First in Medicaid Residential Care Spending, But Investigations Reveal Fraud, Abuse and Neglect",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-23T13:45:08+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-ranks-first-in-medicaid-residential-care-spending-but-investigations-reveal-fraud-abuse-and-neglect/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4a6713d54739",
+      "title": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-23T20:55:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/politics/maine-unemployment-phone-number-often-doesnt-work/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "390952e55b4c",
-      "title": "Norway Savings Bank delivers $30,000 check to Avesta Housing",
-      "source": "Bangor Daily News",
-      "section": "Land & Sea",
-      "published": "2026-12-23T20:01:29+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/bdn-maine/norway-savings-bank-delivers-30000-check-to-avesta-housing/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "efc0b5ce4405",
-      "title": "Hannah Pingree picks deputy commissioner to lead Department of Agriculture Conservation and Forestry",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-23T19:45:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/politics/state-politics/nancy-mcbrady-maine-dacf-commissioner-nominee/",
+      "published": "2026-12-24T00:18:38+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/officer-who-shocked-70-year-old-woman-had-taser-training-but-was-not-fully-certified-records-show/",
       "also_covered_by": []
     },
     {
@@ -124,6 +106,42 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "e8c1f838d5c8",
+      "title": "In Skowhegan, debate on TIF spending flares up again",
+      "source": "Central Maine",
+      "section": "Budget & Taxes",
+      "published": "2026-12-23T19:56:25+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b8cf941a0552",
+      "title": "3 killed, 2 injured in Texas after warehouse under construction collapses",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-23T22:58:23+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/3-killed-2-injured-in-texas-after-warehouse-under-construction-collapses/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7703b0f41ff9",
+      "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-23T22:21:35+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/23/nation/venezuelan-man-who-was-shot-by-ice-officer-in-texas-and-later-pleaded-guilty-to-assault-is-released/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0da8807f8f0f",
+      "title": "High schools Wednesday: Oak Hill girls basketball moves to 6-1",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-24T00:23:57+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/high-schools-wednesday-4/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "fa5231520364",
       "title": "Wilton approves sewer budget with nearly $167K shortfall",
       "source": "Sun Journal",
@@ -133,20 +151,13 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ea6ec421cc99",
-      "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-      "source": "Bangor Daily News",
+      "dedupe_key": "9592421ff695",
+      "title": "How to prepare for a flooding event and stay safe during it and afterward",
+      "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-23T19:23:13+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees/",
-      "also_covered_by": [
-        {
-          "source": "The Maine Wire",
-          "title": "Federal Lawsuit Seeks to Block Trump’s Somali Refugee Removal Plan as Mullin Sets February 15 Deadline",
-          "url": "https://www.themainewire.com/2026/12/federal-lawsuit-seeks-to-block-trumps-somali-refugee-removal-plan-as-mullin-sets-february-15-deadline/",
-          "published": "2026-12-23T18:58:46+00:00"
-        }
-      ]
+      "published": "2026-12-23T22:45:52+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/how-to-prepare-for-and-stay-safe-during-and-after-flooding/",
+      "also_covered_by": []
     },
     {
       "dedupe_key": "c9c7cc708f69",
@@ -158,8 +169,51 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6fe91366480f",
-      "title": "Hannah Pingree makes 4 key environment appointments",
+      "dedupe_key": "496a9904eece",
+      "title": "Former Lewiston city councilor denies charge of tampering with witness",
+      "source": "Sun Journal",
+      "section": "Towns",
+      "published": "2026-12-23T21:56:42+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/former-lewiston-city-councilor-denies-charge-of-tampering-with-witness/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c086594b2bb7",
+      "title": "Here are the KVAC boys basketball stat leaders",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-23T22:17:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/here-are-the-kvac-boys-basketball-stat-leaders/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "Check out the KVAC girls basketball statistical leaders",
+          "url": "https://www.centralmaine.com/2026/12/23/check-out-the-kvac-girls-basketball-statistical-leaders/",
+          "published": "2026-12-23T21:41:06+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "f38e1cf6516f",
+      "title": "Biddeford city staff receive threats after displaying Satanic Temple flag",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-23T22:12:02+00:00",
+      "url": "https://www.pressherald.com/2026/12/23/biddeford-city-staff-receive-threats-after-displaying-satanic-temple-flag/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "83d206dac4c3",
+      "title": "Waterville officials increase fees for outdoor dining in city-owned spaces, like sidewalks",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-23T21:21:13+00:00",
+      "url": "https://themainemonitor.org/waterville-increase-fees-outdoor-dining/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "dd97cbc4eedc",
+      "title": "Hannah Pingree makes 4 key environmental appointments",
       "source": "Sun Journal",
       "section": "Legislature",
       "published": "2026-12-23T19:46:26+00:00",
@@ -176,21 +230,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "14ff9cba8864",
-      "title": "Book returned to Turner library nearly 20 years overdue: ‘It feels like a coming home story’",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-23T19:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/book-returned-to-turner-library-nearly-20-years-overdue-it-feels-like-a-coming-home-story/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "27568f9af0c1",
-      "title": "Bethel responders say it was ‘raining trees and limbs’ during Dec. 16 storm",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-23T18:57:26+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/bethel-responders-say-it-was-raining-trees-and-limbs-during-dec-16-storm/",
+      "dedupe_key": "d3041983e1b7",
+      "title": "Federal Lawsuit Seeks to Block Trump’s Somali Refugee Removal Plan as Mullin Sets February 15 Deadline",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-23T18:58:46+00:00",
+      "url": "https://www.themainewire.com/2026/12/federal-lawsuit-seeks-to-block-trumps-somali-refugee-removal-plan-as-mullin-sets-february-15-deadline/",
       "also_covered_by": []
     },
     {
@@ -230,40 +275,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f41f552b4bb3",
-      "title": "Bowdoin College grad to serve with Peace Corps in Nepal",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-23T17:38:18+00:00",
-      "url": "https://www.pressherald.com/2026/12/23/bowdoin-college-grad-to-serve-with-peace-corps-in-nepal/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b0f7531cd588",
-      "title": "Varsity Maine Boys Cross Country Runner of the Year: Atticus Merriam, Scarborough",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-23T17:38:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/varsity-maine-boys-cross-country-runner-of-the-year-atticus-merriam-scarborough/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "Meet the 2026 Varsity Maine All-State boys cross country team",
-          "url": "https://www.centralmaine.com/2026/12/23/meet-the-2026-varsity-maine-all-state-boys-cross-country-team/",
-          "published": "2026-12-23T17:08:00+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "7ac8ebf9d05e",
-      "title": "Hollis boy raises over $1K for town Christmas fund — his biggest gift yet",
-      "source": "Portland Press Herald",
-      "section": "Towns",
-      "published": "2026-12-23T17:28:21+00:00",
-      "url": "https://www.pressherald.com/2026/12/23/hollis-boy-raises-over-1k-for-town-christmas-fund-his-biggest-gift-yet/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "1b1d2789036c",
       "title": "Trump’s Energy Department Boosts US Refineries To Pump Out 40,000 More Barrels Of Fuel A Day",
       "source": "The Maine Wire",
@@ -273,12 +284,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f8f11519e617",
-      "title": "Political shell games with right whales must end | Opinion",
-      "source": "Central Maine",
+      "dedupe_key": "f41f552b4bb3",
+      "title": "Bowdoin College grad to serve with Peace Corps in Nepal",
+      "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-23T17:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/political-shell-games-with-right-whales-must-end-opinion/",
+      "published": "2026-12-23T17:38:18+00:00",
+      "url": "https://www.pressherald.com/2026/12/23/bowdoin-college-grad-to-serve-with-peace-corps-in-nepal/",
       "also_covered_by": []
     },
     {
@@ -297,15 +308,6 @@
       "section": "Maine",
       "published": "2026-12-23T15:37:41+00:00",
       "url": "https://themainemonitor.org/maine-dacf-internal-expertise-animal-welfare-rulemaking/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "cda646cffd65",
-      "title": "Outgoing opioid response director says Maine cannot afford to lose momentum",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-23T14:15:00+00:00",
-      "url": "https://themainemonitor.org/maine-cannot-lose-momentum-opioid-response-director/",
       "also_covered_by": []
     }
   ]
