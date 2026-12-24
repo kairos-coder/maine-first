@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-24T01:42:34+00:00",
-  "status": "Wire updated 2026-12-24T01:42:34+00:00 · 33 events from 34 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 33,
+  "built": "2026-12-24T08:25:18+00:00",
+  "status": "Wire updated 2026-12-24T08:25:18+00:00 · 32 events from 34 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 32,
   "total_items": 34,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -34,6 +34,22 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "c48a137f639f",
+      "title": "This Maine factory tried to bring back ‘Made in America.’ Trump’s immigration crackdown hurt it.",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-24T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/portland/portland-business/trump-immigration-crackdown-hurt-it-maine-factory-joam40zk0w/",
+      "also_covered_by": [
+        {
+          "source": "Sun Journal",
+          "title": "This Westbrook factory tried to bring back ‘Made in America.’ Trump’s immigration crackdown hurt it",
+          "url": "https://www.sunjournal.com/2026/12/22/this-westbrook-factory-tried-to-bring-back-made-in-america-trumps-immigration-crackdown-hurt-it/",
+          "published": "2026-12-22T13:15:10+00:00"
+        }
+      ]
+    },
+    {
       "dedupe_key": "7022e2fb4339",
       "title": "Now in receivership, Community Health Options defied the odds for more than a decade",
       "source": "Maine Public",
@@ -43,48 +59,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "5c7584e820ed",
-      "title": "Democrats seek to halt Trump’s overhaul of agencies that oversee national parks, wildlife and energy",
-      "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-23T20:56:06+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/democrats-seek-to-halt-trumps-overhaul-of-agencies-that-oversee-national-parks-wildlife-and-energy/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "85c3649774aa",
-      "title": "Ohio governor urges reforms after review finds there were 13 reports alleging abuse of 16 siblings",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-23T21:46:29+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/ohio-governor-urges-reforms-after-review-finds-there-were-13-reports-alleging-abuse-of-16-siblings/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "1461257ca46f",
       "title": "Maine fishermen celebrate passage of Farm Bill",
       "source": "Maine Public",
       "section": "Legislature",
       "published": "2026-12-22T10:00:00+00:00",
       "url": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "cef5f760a629",
-      "title": "Maine Ranks First in Medicaid Residential Care Spending, But Investigations Reveal Fraud, Abuse and Neglect",
-      "source": "The Maine Wire",
-      "section": "Budget & Taxes",
-      "published": "2026-12-23T13:45:08+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-ranks-first-in-medicaid-residential-care-spending-but-investigations-reveal-fraud-abuse-and-neglect/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4a6713d54739",
-      "title": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-24T00:18:38+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/officer-who-shocked-70-year-old-woman-had-taser-training-but-was-not-fully-certified-records-show/",
       "also_covered_by": []
     },
     {
@@ -106,6 +86,51 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "1ee01def9201",
+      "title": "Top House Republican wants Maine’s $52M heating aid package cut",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-24T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/politics/state-politics/top-house-republican-wants-maine-heating-aid-package-cut-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a6a51f952e05",
+      "title": "Memories of Christmas past",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-24T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/opinion/opinion-contributor/memories-of-christmas-past-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e976ded2515b",
+      "title": "Letter: Supporting Chuck Schumer may benefit Republicans",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-24T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/opinion/letters/letter-supporting-chuck-schumer-may-benefit-republicans-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fe95f3f07a30",
+      "title": "Construction of new Bangor YMCA reaches halfway point",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-24T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/bangor/bangor-culture/new-bangor-ymca-construction-halfway-point-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cef5f760a629",
+      "title": "Maine Ranks First in Medicaid Residential Care Spending, But Investigations Reveal Fraud, Abuse and Neglect",
+      "source": "The Maine Wire",
+      "section": "Budget & Taxes",
+      "published": "2026-12-23T13:45:08+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-ranks-first-in-medicaid-residential-care-spending-but-investigations-reveal-fraud-abuse-and-neglect/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "e8c1f838d5c8",
       "title": "In Skowhegan, debate on TIF spending flares up again",
       "source": "Central Maine",
@@ -115,30 +140,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b8cf941a0552",
-      "title": "3 killed, 2 injured in Texas after warehouse under construction collapses",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-23T22:58:23+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/3-killed-2-injured-in-texas-after-warehouse-under-construction-collapses/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7703b0f41ff9",
-      "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-23T22:21:35+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/23/nation/venezuelan-man-who-was-shot-by-ice-officer-in-texas-and-later-pleaded-guilty-to-assault-is-released/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0da8807f8f0f",
-      "title": "High schools Wednesday: Oak Hill girls basketball moves to 6-1",
+      "dedupe_key": "c3ec54d98ce8",
+      "title": "Celtics top Trail Blazers in overtime for 10th straight win",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-24T00:23:57+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/high-schools-wednesday-4/",
+      "published": "2026-12-24T03:50:22+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/celtics-top-trail-blazers-in-overtime-for-10th-straight-win/",
       "also_covered_by": []
     },
     {
@@ -151,12 +158,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9592421ff695",
-      "title": "How to prepare for a flooding event and stay safe during it and afterward",
-      "source": "Sun Journal",
+      "dedupe_key": "19ebc6593f97",
+      "title": "Biddeford removes memorial for Johan Sebastián Durán Guerrero ahead of Christmas storm",
+      "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-23T22:45:52+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/how-to-prepare-for-and-stay-safe-during-and-after-flooding/",
+      "published": "2026-12-24T02:04:18+00:00",
+      "url": "https://www.pressherald.com/2026/12/23/biddeford-removes-memorial-for-johan-sebastian-duran-guerrero-ahead-of-christmas-storm/",
       "also_covered_by": []
     },
     {
@@ -166,6 +173,24 @@
       "section": "Legislature",
       "published": "2026-12-23T17:00:00+00:00",
       "url": "https://www.sunjournal.com/2026/12/23/is-maine-the-only-state-where-the-legislature-selects-the-attorney-general-fact-brief/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9592421ff695",
+      "title": "How to prepare for a flooding event and stay safe during it and afterward",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-23T22:45:52+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/how-to-prepare-for-and-stay-safe-during-and-after-flooding/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0da8807f8f0f",
+      "title": "High schools Wednesday: Oak Hill girls basketball moves to 6-1",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-24T00:23:57+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/high-schools-wednesday-4/",
       "also_covered_by": []
     },
     {
@@ -212,24 +237,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "dd97cbc4eedc",
-      "title": "Hannah Pingree makes 4 key environmental appointments",
-      "source": "Sun Journal",
-      "section": "Legislature",
-      "published": "2026-12-23T19:46:26+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/hannah-pingree-makes-4-key-environment-appointments/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "717b9e48ee98",
-      "title": "Westbrook’s Carter Amico makes US team for junior championships",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-23T20:41:10+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/westbrooks-carter-amico-makes-us-team-for-junior-championships/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "d3041983e1b7",
       "title": "Federal Lawsuit Seeks to Block Trump’s Somali Refugee Removal Plan as Mullin Sets February 15 Deadline",
       "source": "The Maine Wire",
@@ -257,6 +264,15 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "1b1d2789036c",
+      "title": "Trump’s Energy Department Boosts US Refineries To Pump Out 40,000 More Barrels Of Fuel A Day",
+      "source": "The Maine Wire",
+      "section": "Energy",
+      "published": "2026-12-23T14:02:17+00:00",
+      "url": "https://www.themainewire.com/2026/12/trumps-energy-department-boosts-us-refineries-to-pump-out-40000-more-barrels-of-fuel-a-day/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "4de092297c8a",
       "title": "UNE researchers to study Old Orchard Beach salt marsh",
       "source": "Portland Press Herald",
@@ -275,21 +291,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "1b1d2789036c",
-      "title": "Trump’s Energy Department Boosts US Refineries To Pump Out 40,000 More Barrels Of Fuel A Day",
-      "source": "The Maine Wire",
-      "section": "Energy",
-      "published": "2026-12-23T14:02:17+00:00",
-      "url": "https://www.themainewire.com/2026/12/trumps-energy-department-boosts-us-refineries-to-pump-out-40000-more-barrels-of-fuel-a-day/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f41f552b4bb3",
-      "title": "Bowdoin College grad to serve with Peace Corps in Nepal",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-23T17:38:18+00:00",
-      "url": "https://www.pressherald.com/2026/12/23/bowdoin-college-grad-to-serve-with-peace-corps-in-nepal/",
+      "dedupe_key": "e9d6a49a1f42",
+      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-22T17:50:19+00:00",
+      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
       "also_covered_by": []
     },
     {
@@ -299,15 +306,6 @@
       "section": "Maine",
       "published": "2026-12-23T16:03:02+00:00",
       "url": "https://themainemonitor.org/kennebec-county-finalizing-drone-policy/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "951dfc8d9053",
-      "title": "Maine DACF plans to lean on internal expertise as it moves through rulemaking on new animal welfare rules",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-23T15:37:41+00:00",
-      "url": "https://themainemonitor.org/maine-dacf-internal-expertise-animal-welfare-rulemaking/",
       "also_covered_by": []
     }
   ]
