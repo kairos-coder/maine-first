@@ -1,20 +1,11 @@
 {
-  "built": "2026-12-24T15:51:20+00:00",
-  "status": "Wire updated 2026-12-24T15:51:20+00:00 · 33 events from 34 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 33,
-  "total_items": 34,
+  "built": "2026-12-24T21:05:47+00:00",
+  "status": "Wire updated 2026-12-24T21:05:47+00:00 · 31 events from 32 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 31,
+  "total_items": 32,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
-    {
-      "dedupe_key": "347d9178e808",
-      "title": "Sprague Energy covers coal pile ahead of 2027 deadline",
-      "source": "Maine Public",
-      "section": "Energy",
-      "published": "2026-12-23T20:30:27+00:00",
-      "url": "https://www.mainepublic.org/climate/2026-12-23/sprague-energy-covers-coal-pile-ahead-of-2027-deadline",
-      "also_covered_by": []
-    },
     {
       "dedupe_key": "19e8273108f6",
       "title": "State grapples with small attorney pool for indigent defendants in eastern Maine",
@@ -34,21 +25,57 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c48a137f639f",
-      "title": "This Maine factory tried to bring back ‘Made in America.’ Trump’s immigration crackdown hurt it.",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-24T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/portland/portland-business/trump-immigration-crackdown-hurt-it-maine-factory-joam40zk0w/",
+      "dedupe_key": "347d9178e808",
+      "title": "Sprague Energy covers coal pile ahead of 2027 deadline",
+      "source": "Maine Public",
+      "section": "Energy",
+      "published": "2026-12-23T20:30:27+00:00",
+      "url": "https://www.mainepublic.org/climate/2026-12-23/sprague-energy-covers-coal-pile-ahead-of-2027-deadline",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8f7d3e798760",
-      "title": "A Maine woodchuck was rudely awakened from his winter slumber only to find himself homeless",
+      "dedupe_key": "59494f0b2eb2",
+      "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-24T15:14:51+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/york/york-environment/saco-maine-woodchuck-hibernation-interrupted-excavator/",
+      "published": "2026-12-24T20:16:19+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/nation/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ee3b302e7fa2",
+      "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-24T17:14:09+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "aec2ae388682",
+      "title": "Historic but leaky schooner shelters from storm in Rockland",
+      "source": "Bangor Daily News",
+      "section": "Land & Sea",
+      "published": "2026-12-24T20:36:12+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/midcoast/midcoast-culture/historic-but-leaky-schooner-shelters-from-storm-in-rockland/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "960efb2ee59a",
+      "title": "Westbrook loses power as storm rolls into Maine",
+      "source": "Bangor Daily News",
+      "section": "Energy",
+      "published": "2026-12-24T20:22:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/portland/portland-police-courts/westbrook-maine-loses-power/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "53c6c1553a65",
+      "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-24T20:16:09+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated-when-detained/",
       "also_covered_by": []
     },
     {
@@ -61,33 +88,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f8064f4dc94d",
-      "title": "Man allegedly broke into a Bangor restaurant on Christmas Eve",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-24T14:59:28+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/bangor/bangor-police-courts/bangor-maine-seasons-burglary-alex-klemanski/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9cafefca9519",
-      "title": "Lincoln County commissioner retires after 32 years in post",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-24T14:47:19+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/midcoast/midcoast-government/lincoln-county-commissioner-retires-after-32-years-in-post/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6a485dc194e5",
-      "title": "College sports bill could have major implications for UMaine Athletics",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-24T14:42:44+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/sports/college/umaine-protect-college-sports-act-impact-reaction/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "1461257ca46f",
       "title": "Maine fishermen celebrate passage of Farm Bill",
       "source": "Maine Public",
@@ -97,21 +97,66 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e80c45591f01",
-      "title": "Susan Collins casts final vote of her Senate career",
-      "source": "Maine Public",
-      "section": "Legislature",
-      "published": "2026-12-21T18:05:09+00:00",
-      "url": "https://www.mainepublic.org/politics/2026-12-21/susan-collins-casts-final-vote-of-her-senate-career",
+      "dedupe_key": "e50d8554f94e",
+      "title": "Where is the flood risk highest in Maine this Christmas?",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-24T19:56:03+00:00",
+      "url": "https://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "33fdce9194d1",
-      "title": "National coalition recommends Maine make eviction prevention program permanent",
-      "source": "Maine Public",
+      "dedupe_key": "0d26aa4c8d1a",
+      "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
+      "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-21T18:00:49+00:00",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-21/national-coalition-recommends-maine-make-eviction-prevention-program-permanent",
+      "published": "2026-12-24T19:52:02+00:00",
+      "url": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d06b3113b9ef",
+      "title": "Mexico Select Board opts for 4-year revaluation of town properties",
+      "source": "Sun Journal",
+      "section": "Towns",
+      "published": "2026-12-24T18:24:22+00:00",
+      "url": "https://www.sunjournal.com/2026/12/24/mexico-select-board-opts-for-4-year-revaluation-of-town-properties/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "867218686bf7",
+      "title": "Solar company appeals Dixfield building permit over plans for data center",
+      "source": "Sun Journal",
+      "section": "Energy",
+      "published": "2026-12-24T18:14:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/24/solar-company-appeals-dixfield-building-permit-over-plans-for-data-center/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b91471e0075f",
+      "title": "1 dead in Canton crash",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-24T18:03:05+00:00",
+      "url": "https://www.sunjournal.com/2026/12/24/one-dead-in-canton-crash-2/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c61a22c103dc",
+      "title": "Christmas Eve storm descends on Maine, bringing heavy rain and high winds",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-24T17:28:14+00:00",
+      "url": "https://www.sunjournal.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7bc6cc560763",
+      "title": "EXCLUSIVE VIDEO: A Man About to Jump Off Bridge Saved By Police Officer",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-24T21:04:53+00:00",
+      "url": "https://www.themainewire.com/2026/12/exclusive-video-a-man-about-to-jump-off-bridge-saved-by-police-officer/",
       "also_covered_by": []
     },
     {
@@ -121,6 +166,15 @@
       "section": "Budget & Taxes",
       "published": "2026-12-24T09:00:00+00:00",
       "url": "https://www.centralmaine.com/2026/12/24/higher-property-taxes-for-out-of-staters-is-nonsense-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9c4c9be38cc5",
+      "title": "Baseball needs unions just as much as the rest of us | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-24T16:50:06+00:00",
+      "url": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
       "also_covered_by": []
     },
     {
@@ -167,24 +221,6 @@
       ]
     },
     {
-      "dedupe_key": "80b2a8983ab6",
-      "title": "Maine warns of moldy medical marijuana flower, pre-rolls",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-24T13:29:30+00:00",
-      "url": "https://www.sunjournal.com/2026/12/24/maine-warns-of-moldy-medical-marijuana-flower-pre-rolls/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "97b3c6ac311f",
-      "title": "Cooper Flagg sets career high with 15 assists in Mavs win over Kings",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-24T13:14:57+00:00",
-      "url": "https://www.centralmaine.com/2026/12/24/cooper-flagg-sets-career-high-with-15-assists-in-mavs-win-over-kings/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "4e69057341a6",
       "title": "Federal Judge Halts Deportation Policy Affecting 4,400 Somali Refugees: Maine’s Somali Community Watches Closely",
       "source": "The Maine Wire",
@@ -203,48 +239,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "efca3c573de4",
-      "title": "Sheline’s Expensive Defeat: $42,682 in Campaign Debt for a $7,000-a-Year Job",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-24T14:57:51+00:00",
-      "url": "https://www.themainewire.com/2026/12/shelines-expensive-defeat-42682-in-campaign-debt-for-a-7000-a-year-job/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6c7c57b7d432",
-      "title": "A beginner’s guide to mahjong across Maine",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-24T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/24/a-beginners-guide-to-mahjong-across-maine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2a194b56f3ae",
-      "title": "A Toy Fund parent wants to ensure other children get holiday magic too",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-24T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/24/a-toy-fund-parent-wants-to-ensure-other-children-get-holiday-magic-too/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "50b6146c1956",
-      "title": "Reader looks to donate used medical supplies | Sun Spots",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-24T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/24/43948524/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b638407d7c5c",
-      "title": "More than $100K in grants awarded for land conservation in Kingfield, Rangeley",
-      "source": "Sun Journal",
-      "section": "Land & Sea",
-      "published": "2026-12-24T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/24/grants-awarded-for-land-conservation-in-kingfield-rangeley/",
+      "dedupe_key": "e9d6a49a1f42",
+      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-22T17:50:19+00:00",
+      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
       "also_covered_by": []
     },
     {
@@ -254,24 +254,6 @@
       "section": "Maine",
       "published": "2026-12-24T02:04:18+00:00",
       "url": "https://www.pressherald.com/2026/12/23/biddeford-removes-memorial-for-johan-sebastian-duran-guerrero-ahead-of-christmas-storm/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "91467bde80aa",
-      "title": "Photos of the Year: Immigration enforcement in Maine",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-22T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/22/photos-of-the-year-ice-in-maine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e9d6a49a1f42",
-      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-22T17:50:19+00:00",
-      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
       "also_covered_by": []
     },
     {
@@ -302,12 +284,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "42b2c09c2d81",
-      "title": "Kennebec County finalizing policy for sheriff’s office to fly drones",
+      "dedupe_key": "486c1db6cf9e",
+      "title": "Governor-elect names Erin Herbig commissioner of the Department of Professional and Financial Regulation",
       "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-23T16:03:02+00:00",
-      "url": "https://themainemonitor.org/kennebec-county-finalizing-drone-policy/",
+      "section": "Legislature",
+      "published": "2026-12-21T21:36:21+00:00",
+      "url": "https://themainemonitor.org/herbig-named-financial-regulation-commissioner/",
       "also_covered_by": []
     }
   ]
