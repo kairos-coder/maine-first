@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-24T21:05:47+00:00",
-  "status": "Wire updated 2026-12-24T21:05:47+00:00 · 31 events from 32 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-25T01:34:56+00:00",
+  "status": "Wire updated 2026-12-25T01:34:56+00:00 · 31 events from 32 items · 0 pending link check · curated by hand and by rule",
   "total_events": 31,
   "total_items": 32,
   "pending": 0,
@@ -43,12 +43,39 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "7022e2fb4339",
+      "title": "Now in receivership, Community Health Options defied the odds for more than a decade",
+      "source": "Maine Public",
+      "section": "Health",
+      "published": "2026-12-22T21:23:06+00:00",
+      "url": "https://www.mainepublic.org/health/2026-12-22/now-in-receivership-community-health-options-defied-the-odds-for-more-than-a-decade",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1461257ca46f",
+      "title": "Maine fishermen celebrate passage of Farm Bill",
+      "source": "Maine Public",
+      "section": "Legislature",
+      "published": "2026-12-22T10:00:00+00:00",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "ee3b302e7fa2",
       "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
       "source": "Bangor Daily News",
       "section": "Courts & Crime",
       "published": "2026-12-24T17:14:09+00:00",
       "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a2fc4306e94b",
+      "title": "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-24T21:36:17+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/nation/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/",
       "also_covered_by": []
     },
     {
@@ -70,48 +97,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "53c6c1553a65",
-      "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-24T20:16:09+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated-when-detained/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7022e2fb4339",
-      "title": "Now in receivership, Community Health Options defied the odds for more than a decade",
-      "source": "Maine Public",
-      "section": "Health",
-      "published": "2026-12-22T21:23:06+00:00",
-      "url": "https://www.mainepublic.org/health/2026-12-22/now-in-receivership-community-health-options-defied-the-odds-for-more-than-a-decade",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1461257ca46f",
-      "title": "Maine fishermen celebrate passage of Farm Bill",
-      "source": "Maine Public",
-      "section": "Legislature",
-      "published": "2026-12-22T10:00:00+00:00",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "e50d8554f94e",
       "title": "Where is the flood risk highest in Maine this Christmas?",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-24T19:56:03+00:00",
       "url": "https://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0d26aa4c8d1a",
-      "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-24T19:52:02+00:00",
-      "url": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
       "also_covered_by": []
     },
     {
@@ -133,6 +124,24 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "0d26aa4c8d1a",
+      "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-24T19:52:02+00:00",
+      "url": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ff2b9d564aae",
+      "title": "Higher property taxes for out-of-staters is nonsense | Letter",
+      "source": "Central Maine",
+      "section": "Budget & Taxes",
+      "published": "2026-12-24T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/24/higher-property-taxes-for-out-of-staters-is-nonsense-letter/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "b91471e0075f",
       "title": "1 dead in Canton crash",
       "source": "Sun Journal",
@@ -142,8 +151,8 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c61a22c103dc",
-      "title": "Christmas Eve storm descends on Maine, bringing heavy rain and high winds",
+      "dedupe_key": "92a84ce1c103",
+      "title": "Christmas Eve storm descends on Maine with flash flood warning and high winds",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-24T17:28:14+00:00",
@@ -157,15 +166,6 @@
       "section": "Courts & Crime",
       "published": "2026-12-24T21:04:53+00:00",
       "url": "https://www.themainewire.com/2026/12/exclusive-video-a-man-about-to-jump-off-bridge-saved-by-police-officer/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ff2b9d564aae",
-      "title": "Higher property taxes for out-of-staters is nonsense | Letter",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-24T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/24/higher-property-taxes-for-out-of-staters-is-nonsense-letter/",
       "also_covered_by": []
     },
     {
@@ -284,12 +284,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "486c1db6cf9e",
-      "title": "Governor-elect names Erin Herbig commissioner of the Department of Professional and Financial Regulation",
+      "dedupe_key": "42b2c09c2d81",
+      "title": "Kennebec County finalizing policy for sheriff’s office to fly drones",
       "source": "The Maine Monitor",
-      "section": "Legislature",
-      "published": "2026-12-21T21:36:21+00:00",
-      "url": "https://themainemonitor.org/herbig-named-financial-regulation-commissioner/",
+      "section": "Maine",
+      "published": "2026-12-23T16:03:02+00:00",
+      "url": "https://themainemonitor.org/kennebec-county-finalizing-drone-policy/",
       "also_covered_by": []
     }
   ]
