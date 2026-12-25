@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-25T01:34:56+00:00",
-  "status": "Wire updated 2026-12-25T01:34:56+00:00 · 31 events from 32 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 31,
+  "built": "2026-12-25T08:42:00+00:00",
+  "status": "Wire updated 2026-12-25T08:42:00+00:00 · 32 events from 32 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 32,
   "total_items": 32,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -34,21 +34,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "59494f0b2eb2",
-      "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-24T20:16:19+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/nation/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "7022e2fb4339",
       "title": "Now in receivership, Community Health Options defied the odds for more than a decade",
       "source": "Maine Public",
       "section": "Health",
       "published": "2026-12-22T21:23:06+00:00",
       "url": "https://www.mainepublic.org/health/2026-12-22/now-in-receivership-community-health-options-defied-the-odds-for-more-than-a-decade",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "59494f0b2eb2",
+      "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-24T20:16:19+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/24/nation/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
       "also_covered_by": []
     },
     {
@@ -61,39 +61,48 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ee3b302e7fa2",
-      "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-24T17:14:09+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a2fc4306e94b",
-      "title": "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker",
+      "dedupe_key": "09f138c6300b",
+      "title": "Rage Potatoes fills the stage, providing a soundtrack to Maine contra dances",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-24T21:36:17+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/nation/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/",
+      "published": "2026-12-25T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/state/state-culture/rage-potatoes-maine-contra-dance-band/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "aec2ae388682",
-      "title": "Historic but leaky schooner shelters from storm in Rockland",
+      "dedupe_key": "6f2d3dcfb3ac",
+      "title": "Harpswell pays $107K to contractor in cyberfraud case settlement",
       "source": "Bangor Daily News",
-      "section": "Land & Sea",
-      "published": "2026-12-24T20:36:12+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/midcoast/midcoast-culture/historic-but-leaky-schooner-shelters-from-storm-in-rockland/",
+      "section": "Courts & Crime",
+      "published": "2026-12-25T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/midcoast/midcoast-government/harpswell-pays-107k-to-contractor-in-cyberfraud-case-settlement/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "960efb2ee59a",
-      "title": "Westbrook loses power as storm rolls into Maine",
+      "dedupe_key": "078a64982f5c",
+      "title": "How to plan a festive holiday hike",
       "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-24T20:22:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/portland/portland-police-courts/westbrook-maine-loses-power/",
+      "section": "Maine",
+      "published": "2026-12-25T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/outdoors/act-out/how-to-plan-a-festive-holiday-hike-2-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "dcff1cc4366f",
+      "title": "The most inspiring Maine sports stories of 2026",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-25T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/sports/most-inspiring-maine-sports-stories-2026-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ff2b9d564aae",
+      "title": "Higher property taxes for out-of-staters is nonsense | Letter",
+      "source": "Central Maine",
+      "section": "Budget & Taxes",
+      "published": "2026-12-24T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/24/higher-property-taxes-for-out-of-staters-is-nonsense-letter/",
       "also_covered_by": []
     },
     {
@@ -124,24 +133,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0d26aa4c8d1a",
-      "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-24T19:52:02+00:00",
-      "url": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ff2b9d564aae",
-      "title": "Higher property taxes for out-of-staters is nonsense | Letter",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-24T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/24/higher-property-taxes-for-out-of-staters-is-nonsense-letter/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "b91471e0075f",
       "title": "1 dead in Canton crash",
       "source": "Sun Journal",
@@ -151,21 +142,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "92a84ce1c103",
-      "title": "Christmas Eve storm descends on Maine with flash flood warning and high winds",
+      "dedupe_key": "0ca0814c9f45",
+      "title": "This Westbrook factory tried to bring back ‘Made in America.’ Trump’s immigration crackdown hurt it",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-24T17:28:14+00:00",
-      "url": "https://www.sunjournal.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
+      "published": "2026-12-22T13:15:10+00:00",
+      "url": "https://www.sunjournal.com/2026/12/22/this-westbrook-factory-tried-to-bring-back-made-in-america-trumps-immigration-crackdown-hurt-it/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "7bc6cc560763",
-      "title": "EXCLUSIVE VIDEO: A Man About to Jump Off Bridge Saved By Police Officer",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-24T21:04:53+00:00",
-      "url": "https://www.themainewire.com/2026/12/exclusive-video-a-man-about-to-jump-off-bridge-saved-by-police-officer/",
+      "dedupe_key": "0d26aa4c8d1a",
+      "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-24T19:52:02+00:00",
+      "url": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e8c1f838d5c8",
+      "title": "In Skowhegan, debate on TIF spending flares up again",
+      "source": "Central Maine",
+      "section": "Budget & Taxes",
+      "published": "2026-12-23T19:56:25+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
       "also_covered_by": []
     },
     {
@@ -175,6 +175,15 @@
       "section": "Maine",
       "published": "2026-12-24T16:50:06+00:00",
       "url": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7bc6cc560763",
+      "title": "EXCLUSIVE VIDEO: A Man About to Jump Off Bridge Saved By Police Officer",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-24T21:04:53+00:00",
+      "url": "https://www.themainewire.com/2026/12/exclusive-video-a-man-about-to-jump-off-bridge-saved-by-police-officer/",
       "also_covered_by": []
     },
     {
@@ -211,14 +220,16 @@
       "section": "Maine",
       "published": "2026-12-24T15:16:00+00:00",
       "url": "https://www.centralmaine.com/2026/12/24/meet-the-2026-varsity-maine-all-state-football-team/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "Meet the 2026 Central Maine All-Region football team",
-          "url": "https://www.centralmaine.com/2026/12/24/meet-the-2026-central-maine-all-region-football-team/",
-          "published": "2026-12-24T14:52:00+00:00"
-        }
-      ]
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e9d6a49a1f42",
+      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-22T17:50:19+00:00",
+      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
+      "also_covered_by": []
     },
     {
       "dedupe_key": "4e69057341a6",
@@ -236,15 +247,6 @@
       "section": "Maine",
       "published": "2026-12-24T14:59:10+00:00",
       "url": "https://www.themainewire.com/2026/12/cape-elizabeth-woman-had-her-moment-in-the-sun-with-clint-eastwood-thanks-to-a-plane-catching-fire/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e9d6a49a1f42",
-      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-22T17:50:19+00:00",
-      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
       "also_covered_by": []
     },
     {
