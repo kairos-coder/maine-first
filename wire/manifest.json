@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-25T16:18:38+00:00",
-  "status": "Wire updated 2026-12-25T16:18:38+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 31,
-  "total_items": 31,
+  "built": "2026-12-25T21:27:31+00:00",
+  "status": "Wire updated 2026-12-25T21:27:31+00:00 · 29 events from 29 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 29,
+  "total_items": 29,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -16,21 +16,57 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a7e44b056f40",
-      "title": "Maine PUC signs off on northern Maine wind power deals",
-      "source": "Maine Public",
-      "section": "Energy",
-      "published": "2026-12-22T21:09:25+00:00",
-      "url": "https://www.mainepublic.org/climate/2026-12-22/maine-puc-signs-off-on-northern-maine-wind-power-deals",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "347d9178e808",
       "title": "Sprague Energy covers coal pile ahead of 2027 deadline",
       "source": "Maine Public",
       "section": "Energy",
       "published": "2026-12-23T20:30:27+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-23/sprague-energy-covers-coal-pile-ahead-of-2027-deadline",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "03dfde422d77",
+      "title": "Storm flooding forces downtown Bangor coffee shop to close",
+      "source": "Bangor Daily News",
+      "section": "Towns",
+      "published": "2026-12-25T20:58:28+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-business/bangor-maine-christmas-storm-flooding-chimera-coffee-closed/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b78a170a2287",
+      "title": "Bangor Area Homeless Shelter inspires community through Christmas meals",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-25T20:42:06+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-business/bangor-area-homeless-shelter-inspires-community-through-christmas-meals/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d703035de4cf",
+      "title": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-25T20:12:39+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/nation/visa-executive-working-at-fifa-world-cup-says-hotel-wont-pay-for-losing-100000-in-jewelry/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a1ce25517c06",
+      "title": "Power restored to most in Bangor after Christmas outage",
+      "source": "Bangor Daily News",
+      "section": "Energy",
+      "published": "2026-12-25T19:54:05+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-environment/bangor-maine-christmas-2026-power-outages-versant/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "692a0a90ce07",
+      "title": "A slow Christmas inside Scarborough’s Oak Hill fire station",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-25T20:55:57+00:00",
+      "url": "https://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
       "also_covered_by": []
     },
     {
@@ -43,48 +79,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "471a2338ead4",
-      "title": "Maine has seen 6 measles cases this year",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-25T15:29:25+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/state/state-health/maine-measles-cases-2026-vaccines/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b102ebbbbddc",
-      "title": "More than 100K Mainers without power on Christmas morning",
-      "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-25T14:46:36+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storm-flooding-power-outages-rain-wind/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "186d43474189",
-      "title": "Morning Update: What you need to know in Maine today",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-25T14:15:10+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/morning-update/maine-news-morning-update-december-25-2026/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7022e2fb4339",
-      "title": "Now in receivership, Community Health Options defied the odds for more than a decade",
-      "source": "Maine Public",
-      "section": "Health",
-      "published": "2026-12-22T21:23:06+00:00",
-      "url": "https://www.mainepublic.org/health/2026-12-22/now-in-receivership-community-health-options-defied-the-odds-for-more-than-a-decade",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5c64f90d97f2",
-      "title": "Christmas storm has hit Maine with winds gusting up to 72 mph",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-25T13:27:32+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storms-wind-reports/",
+      "dedupe_key": "4456d0170a3f",
+      "title": "Here’s List Of Miscellaneous Bills Congress Passed In 2026 You Probably Didn’t Notice",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-25T20:15:24+00:00",
+      "url": "https://www.themainewire.com/2026/12/heres-list-of-miscellaneous-bills-congress-passed-in-2026-you-probably-didnt-notice/",
       "also_covered_by": []
     },
     {
@@ -103,15 +103,6 @@
       "section": "Maine",
       "published": "2026-12-25T15:45:17+00:00",
       "url": "https://www.themainewire.com/2026/12/maine-cannabis-company-linked-to-contaminated-marijuana-products-state-warns-patients/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "52ab20b80ec7",
-      "title": "Christmas Storm Slams Maine With Flooding, Road Closures And Widespread Power Outages As Rivers Rise",
-      "source": "The Maine Wire",
-      "section": "Energy",
-      "published": "2026-12-25T15:39:42+00:00",
-      "url": "https://www.themainewire.com/2026/12/christmas-storm-slams-maine-with-flooding-road-closures-and-widespread-power-outages-as-rivers-rise/",
       "also_covered_by": []
     },
     {
@@ -151,21 +142,21 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "c9c7cc708f69",
+      "title": "Is Maine the only state where the Legislature selects the attorney general? | Fact brief",
+      "source": "Sun Journal",
+      "section": "Legislature",
+      "published": "2026-12-23T17:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/is-maine-the-only-state-where-the-legislature-selects-the-attorney-general-fact-brief/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "e50d8554f94e",
       "title": "Where is the flood risk highest in Maine this Christmas?",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-24T19:56:03+00:00",
       "url": "https://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e9d6a49a1f42",
-      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-22T17:50:19+00:00",
-      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
       "also_covered_by": []
     },
     {
@@ -184,15 +175,6 @@
       "section": "Energy",
       "published": "2026-12-24T18:14:00+00:00",
       "url": "https://www.sunjournal.com/2026/12/24/solar-company-appeals-dixfield-building-permit-over-plans-for-data-center/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b91471e0075f",
-      "title": "1 dead in Canton crash",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-24T18:03:05+00:00",
-      "url": "https://www.sunjournal.com/2026/12/24/one-dead-in-canton-crash-2/",
       "also_covered_by": []
     },
     {
@@ -250,15 +232,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "19ebc6593f97",
-      "title": "Biddeford removes memorial for Johan Sebastián Durán Guerrero ahead of Christmas storm",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-24T02:04:18+00:00",
-      "url": "https://www.pressherald.com/2026/12/23/biddeford-removes-memorial-for-johan-sebastian-duran-guerrero-ahead-of-christmas-storm/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "83d206dac4c3",
       "title": "Waterville officials increase fees for outdoor dining in city-owned spaces, like sidewalks",
       "source": "The Maine Monitor",
@@ -283,6 +256,15 @@
       "section": "Maine",
       "published": "2026-12-23T16:03:02+00:00",
       "url": "https://themainemonitor.org/kennebec-county-finalizing-drone-policy/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "951dfc8d9053",
+      "title": "Maine DACF plans to lean on internal expertise as it moves through rulemaking on new animal welfare rules",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-23T15:37:41+00:00",
+      "url": "https://themainemonitor.org/maine-dacf-internal-expertise-animal-welfare-rulemaking/",
       "also_covered_by": []
     }
   ]
