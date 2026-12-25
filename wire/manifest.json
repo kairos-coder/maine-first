@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-25T08:42:00+00:00",
-  "status": "Wire updated 2026-12-25T08:42:00+00:00 · 32 events from 32 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 32,
-  "total_items": 32,
+  "built": "2026-12-25T16:18:38+00:00",
+  "status": "Wire updated 2026-12-25T16:18:38+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 31,
+  "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -34,6 +34,42 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "0ac069eeeac5",
+      "title": "Storms continue interrupting travel as the holidays provide no break from winter’s grasp",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-25T15:30:29+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/nation/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "471a2338ead4",
+      "title": "Maine has seen 6 measles cases this year",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-25T15:29:25+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/state/state-health/maine-measles-cases-2026-vaccines/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b102ebbbbddc",
+      "title": "More than 100K Mainers without power on Christmas morning",
+      "source": "Bangor Daily News",
+      "section": "Energy",
+      "published": "2026-12-25T14:46:36+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storm-flooding-power-outages-rain-wind/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "186d43474189",
+      "title": "Morning Update: What you need to know in Maine today",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-25T14:15:10+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/morning-update/maine-news-morning-update-december-25-2026/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "7022e2fb4339",
       "title": "Now in receivership, Community Health Options defied the odds for more than a decade",
       "source": "Maine Public",
@@ -43,57 +79,48 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "59494f0b2eb2",
-      "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+      "dedupe_key": "5c64f90d97f2",
+      "title": "Christmas storm has hit Maine with winds gusting up to 72 mph",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-24T20:16:19+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/24/nation/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
+      "published": "2026-12-25T13:27:32+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/weather/maine-christmas-2026-storms-wind-reports/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "1461257ca46f",
-      "title": "Maine fishermen celebrate passage of Farm Bill",
-      "source": "Maine Public",
+      "dedupe_key": "1ddb9a21c9cb",
+      "title": "Here’s What Senate Democrat Committee Chairs Have In Store For Next Congress",
+      "source": "The Maine Wire",
       "section": "Legislature",
-      "published": "2026-12-22T10:00:00+00:00",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-22/maine-fishermen-celebrate-passage-of-farm-bill",
+      "published": "2026-12-25T16:03:11+00:00",
+      "url": "https://www.themainewire.com/2026/12/heres-what-senate-democrat-committee-chairs-have-in-store-for-next-congress/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "09f138c6300b",
-      "title": "Rage Potatoes fills the stage, providing a soundtrack to Maine contra dances",
-      "source": "Bangor Daily News",
+      "dedupe_key": "15c14c58404b",
+      "title": "Maine Cannabis Company Linked to Contaminated Marijuana Products, State Warns Patients",
+      "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-25T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/state/state-culture/rage-potatoes-maine-contra-dance-band/",
+      "published": "2026-12-25T15:45:17+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-cannabis-company-linked-to-contaminated-marijuana-products-state-warns-patients/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6f2d3dcfb3ac",
-      "title": "Harpswell pays $107K to contractor in cyberfraud case settlement",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-25T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/midcoast/midcoast-government/harpswell-pays-107k-to-contractor-in-cyberfraud-case-settlement/",
+      "dedupe_key": "52ab20b80ec7",
+      "title": "Christmas Storm Slams Maine With Flooding, Road Closures And Widespread Power Outages As Rivers Rise",
+      "source": "The Maine Wire",
+      "section": "Energy",
+      "published": "2026-12-25T15:39:42+00:00",
+      "url": "https://www.themainewire.com/2026/12/christmas-storm-slams-maine-with-flooding-road-closures-and-widespread-power-outages-as-rivers-rise/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "078a64982f5c",
-      "title": "How to plan a festive holiday hike",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-25T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/outdoors/act-out/how-to-plan-a-festive-holiday-hike-2-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "dcff1cc4366f",
-      "title": "The most inspiring Maine sports stories of 2026",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-25T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/sports/most-inspiring-maine-sports-stories-2026-joam40zk0w/",
+      "dedupe_key": "61c95a65c0ce",
+      "title": "Who made the tin foil sculptures scattered across Portland?",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-25T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
       "also_covered_by": []
     },
     {
@@ -106,12 +133,39 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "fa5231520364",
+      "title": "Wilton approves sewer budget with nearly $167K shortfall",
+      "source": "Sun Journal",
+      "section": "Budget & Taxes",
+      "published": "2026-12-23T14:14:06+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/wilton-approves-sewer-budget-with-nearly-167000-shortfall/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e8c1f838d5c8",
+      "title": "In Skowhegan, debate on TIF spending flares up again",
+      "source": "Central Maine",
+      "section": "Budget & Taxes",
+      "published": "2026-12-23T19:56:25+00:00",
+      "url": "https://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "e50d8554f94e",
       "title": "Where is the flood risk highest in Maine this Christmas?",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-24T19:56:03+00:00",
       "url": "https://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e9d6a49a1f42",
+      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-22T17:50:19+00:00",
+      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
       "also_covered_by": []
     },
     {
@@ -142,15 +196,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0ca0814c9f45",
-      "title": "This Westbrook factory tried to bring back ‘Made in America.’ Trump’s immigration crackdown hurt it",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-22T13:15:10+00:00",
-      "url": "https://www.sunjournal.com/2026/12/22/this-westbrook-factory-tried-to-bring-back-made-in-america-trumps-immigration-crackdown-hurt-it/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "0d26aa4c8d1a",
       "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
       "source": "Portland Press Herald",
@@ -160,30 +205,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e8c1f838d5c8",
-      "title": "In Skowhegan, debate on TIF spending flares up again",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-23T19:56:25+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "9c4c9be38cc5",
       "title": "Baseball needs unions just as much as the rest of us | Letter",
       "source": "Central Maine",
       "section": "Maine",
       "published": "2026-12-24T16:50:06+00:00",
       "url": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7bc6cc560763",
-      "title": "EXCLUSIVE VIDEO: A Man About to Jump Off Bridge Saved By Police Officer",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-24T21:04:53+00:00",
-      "url": "https://www.themainewire.com/2026/12/exclusive-video-a-man-about-to-jump-off-bridge-saved-by-police-officer/",
       "also_covered_by": []
     },
     {
@@ -223,48 +250,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e9d6a49a1f42",
-      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-22T17:50:19+00:00",
-      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4e69057341a6",
-      "title": "Federal Judge Halts Deportation Policy Affecting 4,400 Somali Refugees: Maine’s Somali Community Watches Closely",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-24T15:02:44+00:00",
-      "url": "https://www.themainewire.com/2026/12/federal-judge-halts-deportation-policy-affecting-4400-somali-refugees-maines-somali-community-watches-closely/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "56d06e51b0d8",
-      "title": "Cape Elizabeth Woman Had Her Moment In The Sun With Clint Eastwood, Thanks To A Plane Catching Fire",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-24T14:59:10+00:00",
-      "url": "https://www.themainewire.com/2026/12/cape-elizabeth-woman-had-her-moment-in-the-sun-with-clint-eastwood-thanks-to-a-plane-catching-fire/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "19ebc6593f97",
       "title": "Biddeford removes memorial for Johan Sebastián Durán Guerrero ahead of Christmas storm",
       "source": "Portland Press Herald",
       "section": "Maine",
       "published": "2026-12-24T02:04:18+00:00",
       "url": "https://www.pressherald.com/2026/12/23/biddeford-removes-memorial-for-johan-sebastian-duran-guerrero-ahead-of-christmas-storm/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f38e1cf6516f",
-      "title": "Biddeford city staff receive threats after displaying Satanic Temple flag",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-23T22:12:02+00:00",
-      "url": "https://www.pressherald.com/2026/12/23/biddeford-city-staff-receive-threats-after-displaying-satanic-temple-flag/",
       "also_covered_by": []
     },
     {
