@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:18:38+00:00",
+  "updated": "2026-12-25T18:16:18+00:00",
   "splash": {
     "title": "State grapples with small attorney pool for indigent defendants in eastern Maine",
     "url": "https://www.mainepublic.org/courts-and-crime/2026-12-22/state-grapples-with-small-attorney-pool-for-indigent-defendants-in-eastern-maine",
@@ -18,6 +18,12 @@
       "url": "https://www.mainepublic.org/climate/2026-12-23/sprague-energy-covers-coal-pile-ahead-of-2027-deadline",
       "source": "Maine Public",
       "published": "2026-12-23T20:30:27+00:00"
+    },
+    {
+      "title": "Now in receivership, Community Health Options defied the odds for more than a decade",
+      "url": "https://www.mainepublic.org/health/2026-12-22/now-in-receivership-community-health-options-defied-the-odds-for-more-than-a-decade",
+      "source": "Maine Public",
+      "published": "2026-12-22T21:23:06+00:00"
     },
     {
       "title": "Storms continue interrupting travel as the holidays provide no break from winter’s grasp",
@@ -42,12 +48,6 @@
       "url": "https://www.bangordailynews.com/2026/12/25/morning-update/maine-news-morning-update-december-25-2026/",
       "source": "Bangor Daily News",
       "published": "2026-12-25T14:15:10+00:00"
-    },
-    {
-      "title": "Now in receivership, Community Health Options defied the odds for more than a decade",
-      "url": "https://www.mainepublic.org/health/2026-12-22/now-in-receivership-community-health-options-defied-the-odds-for-more-than-a-decade",
-      "source": "Maine Public",
-      "published": "2026-12-22T21:23:06+00:00"
     },
     {
       "title": "Christmas storm has hit Maine with winds gusting up to 72 mph",
@@ -104,10 +104,10 @@
       "published": "2026-12-24T19:56:03+00:00"
     },
     {
-      "title": "Somerset County commissioners pass 2027-28 budget for unorganized territories",
-      "url": "https://themainemonitor.org/somerset-county-passes-2027-unorganized-territories-budget/",
-      "source": "The Maine Monitor",
-      "published": "2026-12-22T17:50:19+00:00"
+      "title": "Is Maine the only state where the Legislature selects the attorney general? | Fact brief",
+      "url": "https://www.sunjournal.com/2026/12/23/is-maine-the-only-state-where-the-legislature-selects-the-attorney-general-fact-brief/",
+      "source": "Sun Journal",
+      "published": "2026-12-23T17:00:00+00:00"
     },
     {
       "title": "Mexico Select Board opts for 4-year revaluation of town properties",
@@ -120,12 +120,6 @@
       "url": "https://www.sunjournal.com/2026/12/24/solar-company-appeals-dixfield-building-permit-over-plans-for-data-center/",
       "source": "Sun Journal",
       "published": "2026-12-24T18:14:00+00:00"
-    },
-    {
-      "title": "1 dead in Canton crash",
-      "url": "https://www.sunjournal.com/2026/12/24/one-dead-in-canton-crash-2/",
-      "source": "Sun Journal",
-      "published": "2026-12-24T18:03:05+00:00"
     },
     {
       "title": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
@@ -186,6 +180,12 @@
       "url": "https://themainemonitor.org/kennebec-county-finalizing-drone-policy/",
       "source": "The Maine Monitor",
       "published": "2026-12-23T16:03:02+00:00"
+    },
+    {
+      "title": "Maine DACF plans to lean on internal expertise as it moves through rulemaking on new animal welfare rules",
+      "url": "https://themainemonitor.org/maine-dacf-internal-expertise-animal-welfare-rulemaking/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-23T15:37:41+00:00"
     }
   ]
 }

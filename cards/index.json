@@ -1,73 +1,69 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-24/01-sprague-energy-covers-coal-pile-ahead-of-2027-de.png",
-      "headline": "Sprague Energy covers coal pile ahead of 2027 deadline",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/climate/2026-12-23/sprague-energy-covers-coal-pile-ahead-of-2027-deadline",
-      "towns": [],
-      "topics": [
-        "energy"
-      ],
-      "date": "2026-12-24",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-24/02-judge-throws-out-lawsuit-challenging-donald-trum.png",
-      "headline": "Judge throws out lawsuit challenging Donald Trump\u2019s planned presidential library tower in Miami",
+      "file": "cards/2026-12-25/01-storms-continue-interrupting-travel-as-the-holid.png",
+      "headline": "Storms continue interrupting travel as the holidays provide no break from winter\u2019s grasp",
       "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/24/nation/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
-      "towns": [],
-      "topics": [
-        "lawsuit"
-      ],
-      "date": "2026-12-24",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-24/03-maine-man-who-sent-fatal-cyanide-to-englishman-d.png",
-      "headline": "Maine man who sent fatal cyanide to Englishman denied 2nd early release bid",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/24/portland/portland-police-courts/maine-cyanide-mailer-early-release-denied-sidney-kilmartin/",
+      "url": "https://www.bangordailynews.com/2026/12/25/nation/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-24/04-1-dead-in-canton-crash.png",
-      "headline": "1 dead in Canton crash",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/24/one-dead-in-canton-crash-2/",
+      "file": "cards/2026-12-25/02-maine-has-seen-6-measles-cases-this-year.png",
+      "headline": "Maine has seen 6 measles cases this year",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/25/state/state-health/maine-measles-cases-2026-vaccines/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-24/05-christmas-eve-storm-at-maine-s-doorstep-with-hea.png",
-      "headline": "Christmas Eve storm at Maine\u2019s doorstep, with heavy rain and wind on the way",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/24/christmas-eve-storm-at-maines-doorstep-with-heavy-rain-and-wind-on-the-way/",
+      "file": "cards/2026-12-25/03-here-s-what-senate-democrat-committee-chairs-hav.png",
+      "headline": "Here\u2019s What Senate Democrat Committee Chairs Have In Store For Next Congress",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/heres-what-senate-democrat-committee-chairs-have-in-store-for-next-congress/",
       "towns": [],
-      "topics": [
-        "wind"
-      ],
-      "date": "2026-12-24",
+      "topics": [],
+      "date": "2026-12-25",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-24/06-baseball-needs-unions-just-as-much-as-the-rest-o.png",
-      "headline": "Baseball needs unions just as much as the rest of us | Letter",
+      "file": "cards/2026-12-25/04-maine-cannabis-company-linked-to-contaminated-ma.png",
+      "headline": "Maine Cannabis Company Linked to Contaminated Marijuana Products, State Warns Patients",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/maine-cannabis-company-linked-to-contaminated-marijuana-products-state-warns-patients/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-25",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-25/05-who-made-the-tin-foil-sculptures-scattered-acros.png",
+      "headline": "Who made the tin foil sculptures scattered across Portland?",
+      "source": "Portland Press Herald",
+      "url": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [],
+      "date": "2026-12-25",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-25/06-in-skowhegan-debate-on-tif-spending-flares-up-ag.png",
+      "headline": "In Skowhegan, debate on TIF spending flares up again",
       "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
+      "url": "https://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-24.md"
+  "editorial_queue": "editorials/queue-2026-12-25.md"
 }

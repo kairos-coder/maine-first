@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-25",
+  "generated": "2026-12-25T18:16:21+00:00",
+  "signals": {
+    "date": "2026-12-25",
+    "headlines_scanned": 31,
+    "town_hits": [
+      [
+        "Portland",
+        1
+      ],
+      [
+        "Waterville",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "wind",
+        1
+      ],
+      [
+        "energy",
+        1
+      ],
+      [
+        "budget",
+        1
+      ],
+      [
+        "Legislature",
+        1
+      ],
+      [
+        "solar",
+        1
+      ],
+      [
+        "mill",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Storms continue interrupting travel as the holidays provide no break from winter’s grasp",
+      "url": "https://www.bangordailynews.com/2026/12/25/nation/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-25T15:30:29+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Storms continue interrupting travel as the holidays provide no break from winter’s grasp\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/25/nation/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine has seen 6 measles cases this year",
+      "url": "https://www.bangordailynews.com/2026/12/25/state/state-health/maine-measles-cases-2026-vaccines/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-25T15:29:25+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine has seen 6 measles cases this year\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/25/state/state-health/maine-measles-cases-2026-vaccines/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Here’s What Senate Democrat Committee Chairs Have In Store For Next Congress",
+      "url": "https://www.themainewire.com/2026/12/heres-what-senate-democrat-committee-chairs-have-in-store-for-next-congress/",
+      "source": "The Maine Wire",
+      "published": "2026-12-25T16:03:11+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Here’s What Senate Democrat Committee Chairs Have In Store For Next Congress\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/heres-what-senate-democrat-committee-chairs-have-in-store-for-next-congress/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Cannabis Company Linked to Contaminated Marijuana Products, State Warns Patients",
+      "url": "https://www.themainewire.com/2026/12/maine-cannabis-company-linked-to-contaminated-marijuana-products-state-warns-patients/",
+      "source": "The Maine Wire",
+      "published": "2026-12-25T15:45:17+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine Cannabis Company Linked to Contaminated Marijuana Products, State Warns Patients\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/maine-cannabis-company-linked-to-contaminated-marijuana-products-state-warns-patients/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Who made the tin foil sculptures scattered across Portland?",
+      "url": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-25T09:00:00+00:00",
+      "towns": [
+        "Portland"
+      ],
+      "topics": [],
+      "draft_post": "Who made the tin foil sculptures scattered across Portland?\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "In Skowhegan, debate on TIF spending flares up again",
+      "url": "https://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
+      "source": "Central Maine",
+      "published": "2026-12-23T19:56:25+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "In Skowhegan, debate on TIF spending flares up again\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Where is the flood risk highest in Maine this Christmas?",
+      "url": "https://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
+      "source": "Sun Journal",
+      "published": "2026-12-24T19:56:03+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Where is the flood risk highest in Maine this Christmas?\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Mexico Select Board opts for 4-year revaluation of town properties",
+      "url": "https://www.sunjournal.com/2026/12/24/mexico-select-board-opts-for-4-year-revaluation-of-town-properties/",
+      "source": "Sun Journal",
+      "published": "2026-12-24T18:24:22+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Mexico Select Board opts for 4-year revaluation of town properties\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/24/mexico-select-board-opts-for-4-year-revaluation-of-town-properties/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.",
+      "url": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-24T19:52:02+00:00",
+      "towns": [],
+      "topics": [
+        "mill"
+      ],
+      "draft_post": "Owner of Gorham fiber mill dies. For herself and others, she never stopped spinning new passions.\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Varsity Maine Football Player of the Year: Lucas Klehn, Bonny Eagle",
+      "url": "https://www.centralmaine.com/2026/12/24/varsity-maine-football-player-of-the-year-lucas-klehn-bonny-eagle/",
+      "source": "Central Maine",
+      "published": "2026-12-24T15:41:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Varsity Maine Football Player of the Year: Lucas Klehn, Bonny Eagle\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/24/varsity-maine-football-player-of-the-year-lucas-klehn-bonny-eagle/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Sumner voters will have a say on new camper ordinance at annual town meeting in June",
+      "url": "https://themainemonitor.org/sumner-camper-ordinance-advances-town-meeting/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-23T20:01:29+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Sumner voters will have a say on new camper ordinance at annual town meeting in June\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/sumner-camper-ordinance-advances-town-meeting/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Kennebec County finalizing policy for sheriff’s office to fly drones",
+      "url": "https://themainemonitor.org/kennebec-county-finalizing-drone-policy/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-23T16:03:02+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Kennebec County finalizing policy for sheriff’s office to fly drones\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/kennebec-county-finalizing-drone-policy/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
