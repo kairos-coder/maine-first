@@ -1,11 +1,45 @@
 {
-  "built": "2026-12-26T08:17:13+00:00",
-  "status": "Wire updated 2026-12-26T08:17:13+00:00 · 28 events from 28 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 28,
-  "total_items": 28,
+  "built": "2026-12-26T15:05:57+00:00",
+  "status": "Wire updated 2026-12-26T15:05:57+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 30,
+  "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "e8dd45733b75",
+      "title": "Maine sued for a second time over lobster boat tracking rules",
+      "source": "Maine Public",
+      "section": "Land & Sea",
+      "published": "2026-12-26T10:00:00+00:00",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-26/maine-sued-for-a-second-time-over-lobster-boat-tracking-rules",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "dca5465af8c6",
+      "title": "Under Trump, Maine border agents shifted to arresting more people who've lived in the U.S for at least a year",
+      "source": "Maine Public",
+      "section": "Courts & Crime",
+      "published": "2026-12-26T10:00:00+00:00",
+      "url": "https://www.mainepublic.org/immigration/2026-12-26/under-trump-maine-border-agents-shifted-to-arresting-more-people-whove-lived-in-the-u-s-for-at-least-a-year",
+      "also_covered_by": [
+        {
+          "source": "Bangor Daily News",
+          "title": "Maine border agents under Trump arresting more people in the U.S at least a year",
+          "url": "https://www.bangordailynews.com/2026/12/26/state/state-police-courts/maine-border-agents-arresting-more-longtime-us-residents/",
+          "published": "2026-12-26T14:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "69ebcab40cdc",
+      "title": "Maine solar development plummets to 7-year low",
+      "source": "Maine Public",
+      "section": "Energy",
+      "published": "2026-12-26T10:00:00+00:00",
+      "url": "https://www.mainepublic.org/climate/2026-12-26/maine-solar-development-plummets-to-7-year-low",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "347d9178e808",
       "title": "Sprague Energy covers coal pile ahead of 2027 deadline",
@@ -16,66 +50,120 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "fb6b50335670",
-      "title": "Food truck to set up next month in downtown Rockland",
-      "source": "Bangor Daily News",
-      "section": "Towns",
-      "published": "2026-12-26T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-culture/food-truck-to-set-up-next-month-in-downtown-rockland/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c2b265e8295e",
-      "title": "What a flock over the Bangor Mall taught me about identifying birds",
+      "dedupe_key": "0f6a7bfd0715",
+      "title": "Maine Junior Classical League brought together 260 students for annual Fall Convention",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-26T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/outdoors/wildlife/maine-bangor-mall-bird-identification-joam40zk0w/",
+      "published": "2026-12-26T15:01:14+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/bdn-maine/maine-junior-classical-league-brought-together-260-students-for-annual-fall-convention/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2bced8fc5dfa",
-      "title": "Letter: Fox seems to be guarding hen house in Brewer",
+      "dedupe_key": "146098381b90",
+      "title": "What happens when more Mainers lose SNAP and MaineCare? | Opinion",
+      "source": "Central Maine",
+      "section": "Health",
+      "published": "2026-12-26T09:55:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/what-happens-when-more-mainers-lose-snap-and-mainecare-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2f865fce456e",
+      "title": "Nearly 50K still without power in Maine after Christmas storm",
       "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-26T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/opinion/letters/brewer-data-center-contractor-hire-joam40zk0w/",
+      "section": "Energy",
+      "published": "2026-12-26T12:18:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/weather/50k-without-power-maine-christmas-storm/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "456d6e075c48",
-      "title": "Wabanaki Nations look to new year with optimism",
+      "dedupe_key": "e04d52b180a8",
+      "title": "In the cold dark after Christmas, runners will honor 38 Dakota men executed in 1862",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-26T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/opinion/opinion-contributor/maine-wabanaki-sovereignty-2027-optimism-joam40zk0w/",
+      "published": "2026-12-26T11:48:45+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/nation/in-the-cold-dark-after-christmas-runners-will-honor-38-dakota-men-executed-in-1862/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "cb9961da7821",
-      "title": "A salt marsh in Surry is washing away",
+      "dedupe_key": "b45f68289c94",
+      "title": "Christmas sales",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-26T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/hancock/hancock-environment/surry-maine-emerton-brook-salt-marsh-joam40zk0w/",
+      "published": "2026-12-26T11:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/opinion/danby-ink/christmas-sales-2026/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c112b597d394",
-      "title": "Patriots try to keep rolling against surging Jets",
+      "dedupe_key": "d0ebdb0c35e6",
+      "title": "Maine Bucks Tide, Keeps A Few Ski Areas Open Amid Widespread New England Mountain Shutdowns",
+      "source": "The Maine Wire",
+      "section": "Land & Sea",
+      "published": "2026-12-26T14:46:12+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-bucks-tide-keeps-a-few-ski-areas-open-amid-widespread-new-england-mountain-shutdowns/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "297c32e02441",
+      "title": "Maine Schooner Roseway Captain Accuses Helper Of Stealing Dinghy Amid Derelict Vessel ‘s Troubled Sail Home",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-26T14:43:50+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-schooner-roseway-captain-accuses-helper-of-stealing-dinghy-amid-derelict-vessel-s-troubled-sail-home/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "169f58ff6114",
+      "title": "University of Maine at Presque Isle’s Slapdown By Accreditation Commission Is Actually All About Money",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-26T14:42:36+00:00",
+      "url": "https://www.themainewire.com/2026/12/university-of-maine-at-presque-isles-slapdown-by-accreditation-commission-is-actually-all-about-money/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c7b7266d2b1e",
+      "title": "Community’s generosity ensures Toy Fund continues to make magic for families",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-26T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/26/communitys-generosity-ensures-toy-fund-continues-to-make-magic-for-families/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6cacc7dade9e",
+      "title": "Duo protect themselves with umbrellas will walking in the rain in Oakland | Photo",
+      "source": "Central Maine",
+      "section": "Land & Sea",
+      "published": "2026-12-26T10:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/duo-protect-themselves-with-umbrellas-will-walking-in-the-rain-in-oakland-photo/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6689e520fb76",
+      "title": "A polite plea against tipping culture | Opinion",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-26T05:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/patriots-try-to-keep-rolling-against-surging-jets/",
+      "published": "2026-12-26T09:55:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/a-polite-plea-against-tipping-culture-opinion/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "1af2cd15e222",
-      "title": "Celtics rout Heat, extend winning streak",
+      "dedupe_key": "e77b1117f111",
+      "title": "Skowhegan ‘trash talk’ prompts study of transfer station",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-25T23:38:30+00:00",
-      "url": "https://www.centralmaine.com/2026/12/25/celtics-rout-heat-extending-winning-streak/",
+      "published": "2026-12-26T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/skowhegan-trash-talk-prompts-study-of-transfer-station/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e40c4cd16df7",
+      "title": "How America should square up to Russia | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-26T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/how-america-should-square-up-to-russia-letter/",
       "also_covered_by": []
     },
     {
@@ -85,42 +173,6 @@
       "section": "Maine",
       "published": "2026-12-25T20:55:57+00:00",
       "url": "https://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "fa5231520364",
-      "title": "Wilton approves sewer budget with nearly $167K shortfall",
-      "source": "Sun Journal",
-      "section": "Budget & Taxes",
-      "published": "2026-12-23T14:14:06+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/wilton-approves-sewer-budget-with-nearly-167000-shortfall/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ff2b9d564aae",
-      "title": "Higher property taxes for out-of-staters is nonsense | Letter",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-24T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/24/higher-property-taxes-for-out-of-staters-is-nonsense-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4456d0170a3f",
-      "title": "Here’s List Of Miscellaneous Bills Congress Passed In 2026 You Probably Didn’t Notice",
-      "source": "The Maine Wire",
-      "section": "Legislature",
-      "published": "2026-12-25T20:15:24+00:00",
-      "url": "https://www.themainewire.com/2026/12/heres-list-of-miscellaneous-bills-congress-passed-in-2026-you-probably-didnt-notice/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e8c1f838d5c8",
-      "title": "In Skowhegan, debate on TIF spending flares up again",
-      "source": "Central Maine",
-      "section": "Budget & Taxes",
-      "published": "2026-12-23T19:56:25+00:00",
-      "url": "https://www.centralmaine.com/2026/12/23/in-skowhegan-debate-on-tif-spending-flares-up-again/",
       "also_covered_by": []
     },
     {
@@ -139,24 +191,6 @@
       "section": "Land & Sea",
       "published": "2026-12-25T09:00:00+00:00",
       "url": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1ddb9a21c9cb",
-      "title": "Here’s What Senate Democrat Committee Chairs Have In Store For Next Congress",
-      "source": "The Maine Wire",
-      "section": "Legislature",
-      "published": "2026-12-25T16:03:11+00:00",
-      "url": "https://www.themainewire.com/2026/12/heres-what-senate-democrat-committee-chairs-have-in-store-for-next-congress/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "15c14c58404b",
-      "title": "Maine Cannabis Company Linked to Contaminated Marijuana Products, State Warns Patients",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-25T15:45:17+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-cannabis-company-linked-to-contaminated-marijuana-products-state-warns-patients/",
       "also_covered_by": []
     },
     {
@@ -193,15 +227,6 @@
       "section": "Maine",
       "published": "2026-12-24T19:52:02+00:00",
       "url": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9c4c9be38cc5",
-      "title": "Baseball needs unions just as much as the rest of us | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-24T16:50:06+00:00",
-      "url": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
       "also_covered_by": []
     },
     {
