@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-26T17:15:32+00:00",
+  "signals": {
+    "date": "2026-12-26",
+    "headlines_scanned": 29,
+    "town_hits": [
+      [
+        "Portland",
+        2
+      ],
+      [
+        "Augusta",
+        1
+      ],
+      [
+        "Waterville",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "solar",
+        2
+      ],
+      [
+        "lobster",
+        1
+      ],
+      [
+        "energy",
+        1
+      ],
+      [
+        "MaineCare",
+        1
+      ],
+      [
+        "mill",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine sued for a second time over lobster boat tracking rules",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-26/maine-sued-for-a-second-time-over-lobster-boat-tracking-rules",
+      "source": "Maine Public",
+      "published": "2026-12-26T10:00:00+00:00",
+      "towns": [],
+      "topics": [
+        "lobster"
+      ],
+      "draft_post": "Maine sued for a second time over lobster boat tracking rules\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/business-and-economy/2026-12-26/maine-sued-for-a-second-time-over-lobster-boat-tracking-rules",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Under Trump, Maine border agents shifted to arresting more people who've lived in the U.S for at least a year",
+      "url": "https://www.mainepublic.org/immigration/2026-12-26/under-trump-maine-border-agents-shifted-to-arresting-more-people-whove-lived-in-the-u-s-for-at-least-a-year",
+      "source": "Maine Public",
+      "published": "2026-12-26T10:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Under Trump, Maine border agents shifted to arresting more people who've lived in the U.S for at least a year\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/immigration/2026-12-26/under-trump-maine-border-agents-shifted-to-arresting-more-people-whove-lived-in-the-u-s-for-at-least-a-year",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine solar development plummets to 7-year low",
+      "url": "https://www.mainepublic.org/climate/2026-12-26/maine-solar-development-plummets-to-7-year-low",
+      "source": "Maine Public",
+      "published": "2026-12-26T10:00:00+00:00",
+      "towns": [],
+      "topics": [
+        "solar"
+      ],
+      "draft_post": "Maine solar development plummets to 7-year low\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/climate/2026-12-26/maine-solar-development-plummets-to-7-year-low",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts",
+      "url": "https://www.bangordailynews.com/2026/12/26/nation/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-26T15:08:06+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/26/nation/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Junior Classical League brought together 260 students for annual Fall Convention",
+      "url": "https://www.bangordailynews.com/2026/12/26/bdn-maine/maine-junior-classical-league-brought-together-260-students-for-annual-fall-convention/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-26T15:01:14+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine Junior Classical League brought together 260 students for annual Fall Convention\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/26/bdn-maine/maine-junior-classical-league-brought-together-260-students-for-annual-fall-convention/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "A pleasure to serve as councilor in Augusta | Letter",
+      "url": "https://www.centralmaine.com/2026/12/26/a-pleasure-to-serve-as-councilor-in-augusta-letter/",
+      "source": "Central Maine",
+      "published": "2026-12-26T17:09:14+00:00",
+      "towns": [
+        "Augusta"
+      ],
+      "topics": [],
+      "draft_post": "A pleasure to serve as councilor in Augusta | Letter\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/26/a-pleasure-to-serve-as-councilor-in-augusta-letter/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "What happens when more Mainers lose SNAP and MaineCare? | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/26/what-happens-when-more-mainers-lose-snap-and-mainecare-opinion/",
+      "source": "Central Maine",
+      "published": "2026-12-26T09:55:00+00:00",
+      "towns": [],
+      "topics": [
+        "MaineCare"
+      ],
+      "draft_post": "What happens when more Mainers lose SNAP and MaineCare? | Opinion\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/26/what-happens-when-more-mainers-lose-snap-and-mainecare-opinion/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Fetherston: Five Trips, Seven Months, No Answers: Who Is Holding Maine DHHS Accountable?",
+      "url": "https://www.themainewire.com/2026/12/fetherston-five-trips-seven-months-no-answers-who-is-holding-maine-dhhs-accountable/",
+      "source": "The Maine Wire",
+      "published": "2026-12-26T16:43:20+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Fetherston: Five Trips, Seven Months, No Answers: Who Is Holding Maine DHHS Accountable?\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/fetherston-five-trips-seven-months-no-answers-who-is-holding-maine-dhhs-accountable/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Christmas Night Fire in Downtown Biddeford Injures Firefighter, Damages Two Businesses",
+      "url": "https://www.themainewire.com/2026/12/christmas-night-fire-in-downtown-biddeford-injures-firefighter-damages-two-businesses/",
+      "source": "The Maine Wire",
+      "published": "2026-12-26T16:39:20+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Christmas Night Fire in Downtown Biddeford Injures Firefighter, Damages Two Businesses\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/christmas-night-fire-in-downtown-biddeford-injures-firefighter-damages-two-businesses/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Community’s generosity ensures Toy Fund continues to make magic for families",
+      "url": "https://www.sunjournal.com/2026/12/26/communitys-generosity-ensures-toy-fund-continues-to-make-magic-for-families/",
+      "source": "Sun Journal",
+      "published": "2026-12-26T09:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Community’s generosity ensures Toy Fund continues to make magic for families\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/26/communitys-generosity-ensures-toy-fund-continues-to-make-magic-for-families/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "A slow Christmas inside Scarborough’s Oak Hill fire station",
+      "url": "https://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-25T20:55:57+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "A slow Christmas inside Scarborough’s Oak Hill fire station\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Solar company appeals Dixfield building permit over plans for data center",
+      "url": "https://www.sunjournal.com/2026/12/24/solar-company-appeals-dixfield-building-permit-over-plans-for-data-center/",
+      "source": "Sun Journal",
+      "published": "2026-12-24T18:14:00+00:00",
+      "towns": [],
+      "topics": [
+        "solar"
+      ],
+      "draft_post": "Solar company appeals Dixfield building permit over plans for data center\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/24/solar-company-appeals-dixfield-building-permit-over-plans-for-data-center/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
