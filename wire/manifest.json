@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-26T01:34:00+00:00",
-  "status": "Wire updated 2026-12-26T01:34:00+00:00 · 28 events from 28 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-26T08:17:13+00:00",
+  "status": "Wire updated 2026-12-26T08:17:13+00:00 · 28 events from 28 items · 0 pending link check · curated by hand and by rule",
   "total_events": 28,
   "total_items": 28,
   "pending": 0,
@@ -16,39 +16,57 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9f9081548d83",
-      "title": "An entire coastal Maine town is still in the dark on Christmas",
+      "dedupe_key": "fb6b50335670",
+      "title": "Food truck to set up next month in downtown Rockland",
       "source": "Bangor Daily News",
       "section": "Towns",
-      "published": "2026-12-25T21:28:13+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/hancock/hancock-environment/lamoine-maine-christmas-2026-storm-power-outages/",
+      "published": "2026-12-26T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-culture/food-truck-to-set-up-next-month-in-downtown-rockland/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "03dfde422d77",
-      "title": "Storm flooding forces downtown Bangor coffee shop to close",
-      "source": "Bangor Daily News",
-      "section": "Towns",
-      "published": "2026-12-25T20:58:28+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-business/bangor-maine-christmas-storm-flooding-chimera-coffee-closed/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b78a170a2287",
-      "title": "Bangor Area Homeless Shelter inspires community through Christmas meals",
+      "dedupe_key": "c2b265e8295e",
+      "title": "What a flock over the Bangor Mall taught me about identifying birds",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-25T20:42:06+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-business/bangor-area-homeless-shelter-inspires-community-through-christmas-meals/",
+      "published": "2026-12-26T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/outdoors/wildlife/maine-bangor-mall-bird-identification-joam40zk0w/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d703035de4cf",
-      "title": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
+      "dedupe_key": "2bced8fc5dfa",
+      "title": "Letter: Fox seems to be guarding hen house in Brewer",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-26T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/opinion/letters/brewer-data-center-contractor-hire-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "456d6e075c48",
+      "title": "Wabanaki Nations look to new year with optimism",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-25T20:12:39+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/nation/visa-executive-working-at-fifa-world-cup-says-hotel-wont-pay-for-losing-100000-in-jewelry/",
+      "published": "2026-12-26T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/opinion/opinion-contributor/maine-wabanaki-sovereignty-2027-optimism-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cb9961da7821",
+      "title": "A salt marsh in Surry is washing away",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-26T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/hancock/hancock-environment/surry-maine-emerton-brook-salt-marsh-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c112b597d394",
+      "title": "Patriots try to keep rolling against surging Jets",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-26T05:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/patriots-try-to-keep-rolling-against-surging-jets/",
       "also_covered_by": []
     },
     {
@@ -61,48 +79,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a1ce25517c06",
-      "title": "Power restored to most in Bangor after Christmas outage",
-      "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-25T19:54:05+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/bangor/bangor-environment/bangor-maine-christmas-2026-power-outages-versant/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "692a0a90ce07",
       "title": "A slow Christmas inside Scarborough’s Oak Hill fire station",
       "source": "Portland Press Herald",
       "section": "Maine",
       "published": "2026-12-25T20:55:57+00:00",
       "url": "https://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4456d0170a3f",
-      "title": "Here’s List Of Miscellaneous Bills Congress Passed In 2026 You Probably Didn’t Notice",
-      "source": "The Maine Wire",
-      "section": "Legislature",
-      "published": "2026-12-25T20:15:24+00:00",
-      "url": "https://www.themainewire.com/2026/12/heres-list-of-miscellaneous-bills-congress-passed-in-2026-you-probably-didnt-notice/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1ddb9a21c9cb",
-      "title": "Here’s What Senate Democrat Committee Chairs Have In Store For Next Congress",
-      "source": "The Maine Wire",
-      "section": "Legislature",
-      "published": "2026-12-25T16:03:11+00:00",
-      "url": "https://www.themainewire.com/2026/12/heres-what-senate-democrat-committee-chairs-have-in-store-for-next-congress/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "15c14c58404b",
-      "title": "Maine Cannabis Company Linked to Contaminated Marijuana Products, State Warns Patients",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-25T15:45:17+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-cannabis-company-linked-to-contaminated-marijuana-products-state-warns-patients/",
       "also_covered_by": []
     },
     {
@@ -124,12 +106,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "61c95a65c0ce",
-      "title": "Who made the tin foil sculptures scattered across Portland?",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-25T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
+      "dedupe_key": "4456d0170a3f",
+      "title": "Here’s List Of Miscellaneous Bills Congress Passed In 2026 You Probably Didn’t Notice",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-25T20:15:24+00:00",
+      "url": "https://www.themainewire.com/2026/12/heres-list-of-miscellaneous-bills-congress-passed-in-2026-you-probably-didnt-notice/",
       "also_covered_by": []
     },
     {
@@ -148,6 +130,33 @@
       "section": "Legislature",
       "published": "2026-12-23T17:00:00+00:00",
       "url": "https://www.sunjournal.com/2026/12/23/is-maine-the-only-state-where-the-legislature-selects-the-attorney-general-fact-brief/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "61c95a65c0ce",
+      "title": "Who made the tin foil sculptures scattered across Portland?",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-25T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1ddb9a21c9cb",
+      "title": "Here’s What Senate Democrat Committee Chairs Have In Store For Next Congress",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-25T16:03:11+00:00",
+      "url": "https://www.themainewire.com/2026/12/heres-what-senate-democrat-committee-chairs-have-in-store-for-next-congress/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "15c14c58404b",
+      "title": "Maine Cannabis Company Linked to Contaminated Marijuana Products, State Warns Patients",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-25T15:45:17+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-cannabis-company-linked-to-contaminated-marijuana-products-state-warns-patients/",
       "also_covered_by": []
     },
     {
@@ -193,15 +202,6 @@
       "section": "Maine",
       "published": "2026-12-24T16:50:06+00:00",
       "url": "https://www.centralmaine.com/2026/12/24/baseball-needs-unions-just-as-much-as-the-rest-of-us-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6addf4290a55",
-      "title": "Varsity Maine Football Player of the Year: Lucas Klehn, Bonny Eagle",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-24T15:41:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/24/varsity-maine-football-player-of-the-year-lucas-klehn-bonny-eagle/",
       "also_covered_by": []
     },
     {
