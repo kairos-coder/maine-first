@@ -1,20 +1,11 @@
 {
-  "built": "2026-12-25T21:27:31+00:00",
-  "status": "Wire updated 2026-12-25T21:27:31+00:00 · 29 events from 29 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 29,
-  "total_items": 29,
+  "built": "2026-12-26T01:34:00+00:00",
+  "status": "Wire updated 2026-12-26T01:34:00+00:00 · 28 events from 28 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 28,
+  "total_items": 28,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
-    {
-      "dedupe_key": "19e8273108f6",
-      "title": "State grapples with small attorney pool for indigent defendants in eastern Maine",
-      "source": "Maine Public",
-      "section": "Maine",
-      "published": "2026-12-22T21:44:18+00:00",
-      "url": "https://www.mainepublic.org/courts-and-crime/2026-12-22/state-grapples-with-small-attorney-pool-for-indigent-defendants-in-eastern-maine",
-      "also_covered_by": []
-    },
     {
       "dedupe_key": "347d9178e808",
       "title": "Sprague Energy covers coal pile ahead of 2027 deadline",
@@ -22,6 +13,15 @@
       "section": "Energy",
       "published": "2026-12-23T20:30:27+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-23/sprague-energy-covers-coal-pile-ahead-of-2027-deadline",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9f9081548d83",
+      "title": "An entire coastal Maine town is still in the dark on Christmas",
+      "source": "Bangor Daily News",
+      "section": "Towns",
+      "published": "2026-12-25T21:28:13+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/25/hancock/hancock-environment/lamoine-maine-christmas-2026-storm-power-outages/",
       "also_covered_by": []
     },
     {
@@ -52,6 +52,15 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "1af2cd15e222",
+      "title": "Celtics rout Heat, extend winning streak",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-25T23:38:30+00:00",
+      "url": "https://www.centralmaine.com/2026/12/25/celtics-rout-heat-extending-winning-streak/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "a1ce25517c06",
       "title": "Power restored to most in Bangor after Christmas outage",
       "source": "Bangor Daily News",
@@ -67,15 +76,6 @@
       "section": "Maine",
       "published": "2026-12-25T20:55:57+00:00",
       "url": "https://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0ac069eeeac5",
-      "title": "Storms continue interrupting travel as the holidays provide no break from winter’s grasp",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-25T15:30:29+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/25/nation/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
       "also_covered_by": []
     },
     {
@@ -106,12 +106,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "61c95a65c0ce",
-      "title": "Who made the tin foil sculptures scattered across Portland?",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-25T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
+      "dedupe_key": "fa5231520364",
+      "title": "Wilton approves sewer budget with nearly $167K shortfall",
+      "source": "Sun Journal",
+      "section": "Budget & Taxes",
+      "published": "2026-12-23T14:14:06+00:00",
+      "url": "https://www.sunjournal.com/2026/12/23/wilton-approves-sewer-budget-with-nearly-167000-shortfall/",
       "also_covered_by": []
     },
     {
@@ -124,12 +124,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "fa5231520364",
-      "title": "Wilton approves sewer budget with nearly $167K shortfall",
-      "source": "Sun Journal",
-      "section": "Budget & Taxes",
-      "published": "2026-12-23T14:14:06+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/wilton-approves-sewer-budget-with-nearly-167000-shortfall/",
+      "dedupe_key": "61c95a65c0ce",
+      "title": "Who made the tin foil sculptures scattered across Portland?",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-25T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
       "also_covered_by": []
     },
     {
@@ -220,15 +220,6 @@
       "section": "Maine",
       "published": "2026-12-24T15:26:54+00:00",
       "url": "https://www.pressherald.com/2026/12/24/windham-discusses-future-uses-for-middle-school/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b089df5af1c6",
-      "title": "Meet the 2026 Varsity Maine All-State Football team",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-24T15:16:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/24/meet-the-2026-varsity-maine-all-state-football-team/",
       "also_covered_by": []
     },
     {
