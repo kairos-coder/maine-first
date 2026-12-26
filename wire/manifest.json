@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-26T15:05:57+00:00",
-  "status": "Wire updated 2026-12-26T15:05:57+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 30,
-  "total_items": 31,
+  "built": "2026-12-26T19:34:48+00:00",
+  "status": "Wire updated 2026-12-26T19:34:48+00:00 · 28 events from 29 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 28,
+  "total_items": 29,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -50,6 +50,33 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "f995bba8a543",
+      "title": "Man found dead after sailboat fire in Winterport",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-26T17:32:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-police-courts/man-dead-sailboat-fire-winterport/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7c0d105228f9",
+      "title": "As high water recedes, Mainers brace for a second storm",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-26T18:40:41+00:00",
+      "url": "https://www.sunjournal.com/2026/12/26/as-high-water-recedes-mainers-brace-for-a-second-storm/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1818542bf65c",
+      "title": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-26T15:08:06+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/nation/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "0f6a7bfd0715",
       "title": "Maine Junior Classical League brought together 260 students for annual Fall Convention",
       "source": "Bangor Daily News",
@@ -68,8 +95,35 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2f865fce456e",
-      "title": "Nearly 50K still without power in Maine after Christmas storm",
+      "dedupe_key": "fcbba032357c",
+      "title": "In support of the Cuban people | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-26T17:15:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/in-support-of-the-cuban-people-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a1a5c3e58369",
+      "title": "A pleasure to serve as councilor in Augusta | Letter",
+      "source": "Central Maine",
+      "section": "Legislature",
+      "published": "2026-12-26T17:09:14+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/a-pleasure-to-serve-as-councilor-in-augusta-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "66e8164c6bad",
+      "title": "Trip along the Golden Road will have you itching for more adventure",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-26T17:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/trip-along-the-golden-road-will-have-you-itching-for-more-adventure/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ec461ed9132e",
+      "title": "Nearly 34K still without power in Maine after Christmas storm",
       "source": "Bangor Daily News",
       "section": "Energy",
       "published": "2026-12-26T12:18:00+00:00",
@@ -77,48 +131,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e04d52b180a8",
-      "title": "In the cold dark after Christmas, runners will honor 38 Dakota men executed in 1862",
-      "source": "Bangor Daily News",
+      "dedupe_key": "2c0f36827a52",
+      "title": "Fetherston: Five Trips, Seven Months, No Answers: Who Is Holding Maine DHHS Accountable?",
+      "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-26T11:48:45+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/nation/in-the-cold-dark-after-christmas-runners-will-honor-38-dakota-men-executed-in-1862/",
+      "published": "2026-12-26T16:43:20+00:00",
+      "url": "https://www.themainewire.com/2026/12/fetherston-five-trips-seven-months-no-answers-who-is-holding-maine-dhhs-accountable/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b45f68289c94",
-      "title": "Christmas sales",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-26T11:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/opinion/danby-ink/christmas-sales-2026/",
+      "dedupe_key": "5d0b0446f92d",
+      "title": "Christmas Night Fire in Downtown Biddeford Injures Firefighter, Damages Two Businesses",
+      "source": "The Maine Wire",
+      "section": "Towns",
+      "published": "2026-12-26T16:39:20+00:00",
+      "url": "https://www.themainewire.com/2026/12/christmas-night-fire-in-downtown-biddeford-injures-firefighter-damages-two-businesses/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d0ebdb0c35e6",
-      "title": "Maine Bucks Tide, Keeps A Few Ski Areas Open Amid Widespread New England Mountain Shutdowns",
+      "dedupe_key": "d9894dbdebbc",
+      "title": "Brutal New Portland Press Herald Critic Breaks Out The Ugly On Substack. It’s Hot Off The Press!",
       "source": "The Maine Wire",
       "section": "Land & Sea",
-      "published": "2026-12-26T14:46:12+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-bucks-tide-keeps-a-few-ski-areas-open-amid-widespread-new-england-mountain-shutdowns/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "297c32e02441",
-      "title": "Maine Schooner Roseway Captain Accuses Helper Of Stealing Dinghy Amid Derelict Vessel ‘s Troubled Sail Home",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-26T14:43:50+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-schooner-roseway-captain-accuses-helper-of-stealing-dinghy-amid-derelict-vessel-s-troubled-sail-home/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "169f58ff6114",
-      "title": "University of Maine at Presque Isle’s Slapdown By Accreditation Commission Is Actually All About Money",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-26T14:42:36+00:00",
-      "url": "https://www.themainewire.com/2026/12/university-of-maine-at-presque-isles-slapdown-by-accreditation-commission-is-actually-all-about-money/",
+      "published": "2026-12-26T16:35:13+00:00",
+      "url": "https://www.themainewire.com/2026/12/brutal-new-portland-press-herald-critic-breaks-out-the-ugly-on-substack-its-hot-off-the-press/",
       "also_covered_by": []
     },
     {
@@ -140,48 +176,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6689e520fb76",
-      "title": "A polite plea against tipping culture | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-26T09:55:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/a-polite-plea-against-tipping-culture-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e77b1117f111",
-      "title": "Skowhegan ‘trash talk’ prompts study of transfer station",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-26T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/skowhegan-trash-talk-prompts-study-of-transfer-station/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e40c4cd16df7",
-      "title": "How America should square up to Russia | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-26T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/how-america-should-square-up-to-russia-letter/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "692a0a90ce07",
       "title": "A slow Christmas inside Scarborough’s Oak Hill fire station",
       "source": "Portland Press Herald",
       "section": "Maine",
       "published": "2026-12-25T20:55:57+00:00",
       "url": "https://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c9c7cc708f69",
-      "title": "Is Maine the only state where the Legislature selects the attorney general? | Fact brief",
-      "source": "Sun Journal",
-      "section": "Legislature",
-      "published": "2026-12-23T17:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/23/is-maine-the-only-state-where-the-legislature-selects-the-attorney-general-fact-brief/",
       "also_covered_by": []
     },
     {
@@ -263,24 +263,6 @@
       "section": "Towns",
       "published": "2026-12-23T20:01:29+00:00",
       "url": "https://themainemonitor.org/sumner-camper-ordinance-advances-town-meeting/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "42b2c09c2d81",
-      "title": "Kennebec County finalizing policy for sheriff’s office to fly drones",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-23T16:03:02+00:00",
-      "url": "https://themainemonitor.org/kennebec-county-finalizing-drone-policy/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "951dfc8d9053",
-      "title": "Maine DACF plans to lean on internal expertise as it moves through rulemaking on new animal welfare rules",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-23T15:37:41+00:00",
-      "url": "https://themainemonitor.org/maine-dacf-internal-expertise-animal-welfare-rulemaking/",
       "also_covered_by": []
     }
   ]

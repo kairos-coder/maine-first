@@ -1,24 +1,24 @@
 {
-  "built": "2026-12-26T15:05:57+00:00",
-  "status": "Wire updated 2026-12-26T15:05:57+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 30,
+  "built": "2026-12-26T19:34:48+00:00",
+  "status": "Wire updated 2026-12-26T19:34:48+00:00 · 28 events from 29 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 28,
   "sources": {
     "Maine Public": 4,
     "Bangor Daily News": 4,
+    "Sun Journal": 5,
     "Central Maine": 5,
     "The Maine Wire": 3,
-    "Sun Journal": 5,
     "Portland Press Herald": 5,
-    "The Maine Monitor": 4
+    "The Maine Monitor": 2
   },
   "sections": {
     "Land & Sea": 4,
     "Courts & Crime": 1,
     "Energy": 4,
-    "Maine": 17,
+    "Maine": 14,
     "Health": 1,
     "Legislature": 1,
-    "Towns": 2
+    "Towns": 3
   },
   "editorials": [
     {
