@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-26T23:25:53+00:00",
-  "status": "Wire updated 2026-12-26T23:25:53+00:00 · 24 events from 26 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-27T02:44:32+00:00",
+  "status": "Wire updated 2026-12-27T02:44:32+00:00 · 24 events from 25 items · 0 pending link check · curated by hand and by rule",
   "total_events": 24,
-  "total_items": 26,
+  "total_items": 25,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -14,22 +14,6 @@
       "published": "2026-12-26T10:00:00+00:00",
       "url": "https://www.mainepublic.org/business-and-economy/2026-12-26/maine-sued-for-a-second-time-over-lobster-boat-tracking-rules",
       "also_covered_by": []
-    },
-    {
-      "dedupe_key": "dca5465af8c6",
-      "title": "Under Trump, Maine border agents shifted to arresting more people who've lived in the U.S for at least a year",
-      "source": "Maine Public",
-      "section": "Courts & Crime",
-      "published": "2026-12-26T10:00:00+00:00",
-      "url": "https://www.mainepublic.org/immigration/2026-12-26/under-trump-maine-border-agents-shifted-to-arresting-more-people-whove-lived-in-the-u-s-for-at-least-a-year",
-      "also_covered_by": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Maine border agents under Trump arresting more people in the U.S at least a year",
-          "url": "https://www.bangordailynews.com/2026/12/26/state/state-police-courts/maine-border-agents-arresting-more-longtime-us-residents/",
-          "published": "2026-12-26T14:25:00+00:00"
-        }
-      ]
     },
     {
       "dedupe_key": "69ebcab40cdc",
@@ -50,18 +34,18 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9a996d5a10e1",
-      "title": "1 dead in Winterport boat fire",
-      "source": "Sun Journal",
+      "dedupe_key": "f995bba8a543",
+      "title": "Man found dead after sailboat fire in Winterport",
+      "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-26T20:11:35+00:00",
-      "url": "https://www.sunjournal.com/2026/12/26/1-dead-in-winterport-boat-fire/",
+      "published": "2026-12-26T17:32:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-police-courts/man-dead-sailboat-fire-winterport/",
       "also_covered_by": [
         {
-          "source": "Bangor Daily News",
-          "title": "Man found dead after sailboat fire in Winterport",
-          "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-police-courts/man-dead-sailboat-fire-winterport/",
-          "published": "2026-12-26T17:32:00+00:00"
+          "source": "Sun Journal",
+          "title": "1 dead in Winterport boat fire",
+          "url": "https://www.sunjournal.com/2026/12/26/1-dead-in-winterport-boat-fire/",
+          "published": "2026-12-26T20:11:35+00:00"
         }
       ]
     },
@@ -84,30 +68,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "7c0d105228f9",
-      "title": "As high water recedes, Mainers brace for a second storm",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-26T18:40:41+00:00",
-      "url": "https://www.sunjournal.com/2026/12/26/as-high-water-recedes-mainers-brace-for-a-second-storm/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "64abcfaf95c5",
-      "title": "Recommendation for Brunswick’s fish ladder | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-26T20:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/recommendation-for-brunswicks-fish-ladder-letter/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "146098381b90",
       "title": "What happens when more Mainers lose SNAP and MaineCare? | Opinion",
       "source": "Central Maine",
       "section": "Health",
       "published": "2026-12-26T09:55:00+00:00",
       "url": "https://www.centralmaine.com/2026/12/26/what-happens-when-more-mainers-lose-snap-and-mainecare-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7c0d105228f9",
+      "title": "As high water recedes, Mainers brace for a second storm",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-26T18:40:41+00:00",
+      "url": "https://www.sunjournal.com/2026/12/26/as-high-water-recedes-mainers-brace-for-a-second-storm/",
       "also_covered_by": []
     },
     {
@@ -120,12 +95,30 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "64abcfaf95c5",
+      "title": "Recommendation for Brunswick’s fish ladder | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-26T20:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/26/recommendation-for-brunswicks-fish-ladder-letter/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "0f6a7bfd0715",
       "title": "Maine Junior Classical League brought together 260 students for annual Fall Convention",
       "source": "Bangor Daily News",
       "section": "Maine",
       "published": "2026-12-26T15:01:14+00:00",
       "url": "https://www.bangordailynews.com/2026/12/26/bdn-maine/maine-junior-classical-league-brought-together-260-students-for-annual-fall-convention/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2bc11be93424",
+      "title": "Maine border agents under Trump arresting more people in the U.S at least a year",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-26T14:25:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/26/state/state-police-courts/maine-border-agents-arresting-more-longtime-us-residents/",
       "also_covered_by": []
     },
     {
@@ -147,6 +140,15 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "c7b7266d2b1e",
+      "title": "Community’s generosity ensures Toy Fund continues to make magic for families",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-26T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/26/communitys-generosity-ensures-toy-fund-continues-to-make-magic-for-families/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "5d0b0446f92d",
       "title": "Christmas Night Fire in Downtown Biddeford Injures Firefighter, Damages Two Businesses",
       "source": "The Maine Wire",
@@ -162,15 +164,6 @@
       "section": "Land & Sea",
       "published": "2026-12-26T16:35:13+00:00",
       "url": "https://www.themainewire.com/2026/12/brutal-new-portland-press-herald-critic-breaks-out-the-ugly-on-substack-its-hot-off-the-press/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c7b7266d2b1e",
-      "title": "Community’s generosity ensures Toy Fund continues to make magic for families",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-26T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/26/communitys-generosity-ensures-toy-fund-continues-to-make-magic-for-families/",
       "also_covered_by": []
     },
     {
