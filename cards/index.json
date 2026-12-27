@@ -1,73 +1,75 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-26/01-maine-sued-for-a-second-time-over-lobster-boat-t.png",
-      "headline": "Maine sued for a second time over lobster boat tracking rules",
+      "file": "cards/2026-12-27/01-study-details-outlook-for-geothermal-energy-in-m.png",
+      "headline": "Study details outlook for geothermal energy in Maine",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-26/maine-sued-for-a-second-time-over-lobster-boat-tracking-rules",
+      "url": "https://www.mainepublic.org/climate/2026-12-27/for-sun-12-27-study-details-outlook-for-geothermal-energy-in-maine",
       "towns": [],
       "topics": [
-        "lobster"
+        "energy"
       ],
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-26/02-under-trump-maine-border-agents-shifted-to-arres.png",
-      "headline": "Under Trump, Maine border agents shifted to arresting more people who've lived in the U.S for at least a year",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/immigration/2026-12-26/under-trump-maine-border-agents-shifted-to-arresting-more-people-whove-lived-in-the-u-s-for-at-least-a-year",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-26",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-26/03-maine-solar-development-plummets-to-7-year-low.png",
-      "headline": "Maine solar development plummets to 7-year low",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/climate/2026-12-26/maine-solar-development-plummets-to-7-year-low",
-      "towns": [],
-      "topics": [
-        "solar"
-      ],
-      "date": "2026-12-26",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-26/04-weekend-pause-in-violent-storms-as-skies-reload.png",
-      "headline": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts",
+      "file": "cards/2026-12-27/02-ellsworth-public-library-joins-libraries-with-he.png",
+      "headline": "Ellsworth Public Library joins \u2018Libraries With Heart\u2019 initiative to support community health",
       "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/26/nation/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-26",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-26/05-maine-junior-classical-league-brought-together-2.png",
-      "headline": "Maine Junior Classical League brought together 260 students for annual Fall Convention",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/26/bdn-maine/maine-junior-classical-league-brought-together-260-students-for-annual-fall-convention/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-26",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-26/06-a-pleasure-to-serve-as-councilor-in-augusta-lett.png",
-      "headline": "A pleasure to serve as councilor in Augusta | Letter",
-      "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/26/a-pleasure-to-serve-as-councilor-in-augusta-letter/",
+      "url": "https://www.bangordailynews.com/2026/12/27/bdn-maine/ellsworth-public-library-joins-libraries-with-heart-initiative-to-support-community-health/",
       "towns": [
-        "Augusta"
+        "Ellsworth"
       ],
       "topics": [],
-      "date": "2026-12-26",
+      "date": "2026-12-27",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-27/03-one-of-nation-s-largest-malls-gets-a-scare-when.png",
+      "headline": "One of nation\u2019s largest malls gets a scare when gunfire sends visitors scurrying for cover",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/27/nation/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-27",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-27/04-lewiston-residents-express-concern-over-revaluat.png",
+      "headline": "Lewiston residents express concern over revaluations, as officials say it corrects property tax inequities",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/27/lewiston-residents-express-concern-over-revaluations-as-officials-say-it-corrects-property-tax-inequities/",
+      "towns": [
+        "Lewiston"
+      ],
+      "topics": [
+        "tax"
+      ],
+      "date": "2026-12-27",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-27/05-incoming-monday-nor-easter-prompts-flood-watch-a.png",
+      "headline": "Incoming Monday nor\u2019easter prompts flood watch across Maine",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/27/incoming-monday-noreaster-prompts-flood-watch-across-maine/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-27",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-27/06-maine-midcoast-church-caught-in-the-middle-of-a.png",
+      "headline": "Maine Midcoast Church Caught In The Middle Of A Legal Battle Amid Power Struggle Over Its Future",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/maine-midcoast-church-caught-in-the-middle-of-a-legal-battle-amid-power-struggle-over-its-future/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-27",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-26.md"
+  "editorial_queue": "editorials/queue-2026-12-27.md"
 }
