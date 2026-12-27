@@ -1,11 +1,20 @@
 {
-  "built": "2026-12-27T09:53:56+00:00",
-  "status": "Wire updated 2026-12-27T09:53:56+00:00 · 26 events from 26 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 26,
-  "total_items": 26,
+  "built": "2026-12-27T16:49:49+00:00",
+  "status": "Wire updated 2026-12-27T16:49:49+00:00 · 25 events from 25 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 25,
+  "total_items": 25,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "580e79f844b5",
+      "title": "Study details outlook for geothermal energy in Maine",
+      "source": "Maine Public",
+      "section": "Energy",
+      "published": "2026-12-27T10:00:00+00:00",
+      "url": "https://www.mainepublic.org/climate/2026-12-27/for-sun-12-27-study-details-outlook-for-geothermal-energy-in-maine",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "e8dd45733b75",
       "title": "Maine sued for a second time over lobster boat tracking rules",
@@ -13,24 +22,6 @@
       "section": "Land & Sea",
       "published": "2026-12-26T10:00:00+00:00",
       "url": "https://www.mainepublic.org/business-and-economy/2026-12-26/maine-sued-for-a-second-time-over-lobster-boat-tracking-rules",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3ec47e6295f8",
-      "title": "Lewiston residents express concern over revaluations, as officials say it corrects property tax inequities",
-      "source": "Sun Journal",
-      "section": "Budget & Taxes",
-      "published": "2026-12-27T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/27/lewiston-residents-express-concern-over-revaluations-as-officials-say-it-corrects-property-tax-inequities/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "dca5465af8c6",
-      "title": "Under Trump, Maine border agents shifted to arresting more people who've lived in the U.S for at least a year",
-      "source": "Maine Public",
-      "section": "Courts & Crime",
-      "published": "2026-12-26T10:00:00+00:00",
-      "url": "https://www.mainepublic.org/immigration/2026-12-26/under-trump-maine-border-agents-shifted-to-arresting-more-people-whove-lived-in-the-u-s-for-at-least-a-year",
       "also_covered_by": []
     },
     {
@@ -43,21 +34,75 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "1df6d5bd6fce",
+      "title": "One of nation’s largest malls gets a scare when gunfire sends visitors scurrying for cover",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-27T15:15:20+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/27/nation/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3ec47e6295f8",
+      "title": "Lewiston residents express concern over revaluations, as officials say it corrects property tax inequities",
+      "source": "Sun Journal",
+      "section": "Budget & Taxes",
+      "published": "2026-12-27T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/27/lewiston-residents-express-concern-over-revaluations-as-officials-say-it-corrects-property-tax-inequities/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8b531490f28d",
+      "title": "Incoming Monday nor’easter prompts flood watch across Maine",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-27T15:02:11+00:00",
+      "url": "https://www.sunjournal.com/2026/12/27/incoming-monday-noreaster-prompts-flood-watch-across-maine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "482105601c67",
+      "title": "Another storm takes aim at Maine as thousands remain without power",
+      "source": "Bangor Daily News",
+      "section": "Energy",
+      "published": "2026-12-27T11:40:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/27/weather/another-storm-takes-aim-at-maine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a99deed3fa8f",
+      "title": "Maine Midcoast Church Caught In The Middle Of A Legal Battle Amid Power Struggle Over Its Future",
+      "source": "The Maine Wire",
+      "section": "Energy",
+      "published": "2026-12-27T15:16:13+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-midcoast-church-caught-in-the-middle-of-a-legal-battle-amid-power-struggle-over-its-future/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b6c4045f93b5",
+      "title": "Just Hours After Christmas, Lewiston Faces Yet Another Reported Shooting",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-27T15:04:56+00:00",
+      "url": "https://www.themainewire.com/2026/12/just-hours-after-christmas-lewiston-faces-yet-another-reported-shooting/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "bf5805fed149",
+      "title": "Miraculous Christmas 140 Years Ago: Disaster Struck At Portland Head Light, 18 Souls Saved",
+      "source": "The Maine Wire",
+      "section": "Land & Sea",
+      "published": "2026-12-27T15:02:41+00:00",
+      "url": "https://www.themainewire.com/2026/12/miraculous-christmas-140-years-ago-disaster-struck-at-portland-head-light-18-souls-saved/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "2c7f458f7b8f",
       "title": "This faithful volunteer is the ‘heart and soul’ of each year’s Toy Fund",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2026-12-27T09:00:00+00:00",
       "url": "https://www.sunjournal.com/2026/12/27/this-faithful-volunteer-is-the-heart-and-soul-of-each-years-toy-fund/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "bc12ed736e61",
-      "title": "Janet Mills leaves a legacy of pardons. Some advocates wish she’d done more.",
-      "source": "Sun Journal",
-      "section": "Legislature",
-      "published": "2026-12-27T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/27/janet-mills-leaves-a-legacy-of-pardons-some-advocates-wish-shed-done-more/",
       "also_covered_by": []
     },
     {
@@ -76,6 +121,24 @@
       "section": "Maine",
       "published": "2026-12-27T09:00:00+00:00",
       "url": "https://www.sunjournal.com/2026/12/27/family-of-bath-murder-victims-says-maine-needs-more-intervention-for-domestic-violence/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "431a4075b79c",
+      "title": "Proposed $4B jet fuel plant at Loring is on hold",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-27T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/27/aroostook/aroostook-business/limestone-maine-loring-dg-fuels-development-on-hold-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "18f923c0f0f5",
+      "title": "These hikers encountered an icy surprise summiting this Maine mountain",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-27T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/27/outdoors/outdoors-contributors/icy-surprise-summiting-maine-mountain-joam40zk0w/",
       "also_covered_by": []
     },
     {
@@ -115,24 +178,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "431a4075b79c",
-      "title": "Proposed $4B jet fuel plant at Loring is on hold",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-27T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/27/aroostook/aroostook-business/limestone-maine-loring-dg-fuels-development-on-hold-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "18f923c0f0f5",
-      "title": "These hikers encountered an icy surprise summiting this Maine mountain",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-27T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/27/outdoors/outdoors-contributors/icy-surprise-summiting-maine-mountain-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "63816c600c75",
       "title": "Portland can support soccer without sacrificing its working waterfront | Letter",
       "source": "Central Maine",
@@ -151,48 +196,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "1818542bf65c",
-      "title": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts",
-      "source": "Bangor Daily News",
+      "dedupe_key": "d367eba3bb59",
+      "title": "Biddeford bar destroyed in Christmas fire",
+      "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-26T15:08:06+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/nation/weekend-pause-in-violent-storms-as-skies-reload-for-early-week-impact-on-east-and-west-coasts/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0f6a7bfd0715",
-      "title": "Maine Junior Classical League brought together 260 students for annual Fall Convention",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-26T15:01:14+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/bdn-maine/maine-junior-classical-league-brought-together-260-students-for-annual-fall-convention/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2c0f36827a52",
-      "title": "Fetherston: Five Trips, Seven Months, No Answers: Who Is Holding Maine DHHS Accountable?",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-26T16:43:20+00:00",
-      "url": "https://www.themainewire.com/2026/12/fetherston-five-trips-seven-months-no-answers-who-is-holding-maine-dhhs-accountable/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5d0b0446f92d",
-      "title": "Christmas Night Fire in Downtown Biddeford Injures Firefighter, Damages Two Businesses",
-      "source": "The Maine Wire",
-      "section": "Towns",
-      "published": "2026-12-26T16:39:20+00:00",
-      "url": "https://www.themainewire.com/2026/12/christmas-night-fire-in-downtown-biddeford-injures-firefighter-damages-two-businesses/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d9894dbdebbc",
-      "title": "Brutal New Portland Press Herald Critic Breaks Out The Ugly On Substack. It’s Hot Off The Press!",
-      "source": "The Maine Wire",
-      "section": "Land & Sea",
-      "published": "2026-12-26T16:35:13+00:00",
-      "url": "https://www.themainewire.com/2026/12/brutal-new-portland-press-herald-critic-breaks-out-the-ugly-on-substack-its-hot-off-the-press/",
+      "published": "2026-12-26T21:13:14+00:00",
+      "url": "https://www.pressherald.com/2026/12/26/biddeford-bar-destroyed-in-christmas-fire/",
       "also_covered_by": []
     },
     {
@@ -220,24 +229,6 @@
       "section": "Maine",
       "published": "2026-12-24T19:52:02+00:00",
       "url": "https://www.pressherald.com/2026/12/24/owner-of-gorham-fiber-mill-dies-for-herself-and-others-she-never-stopped-spinning-new-passions/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f70dca53f647",
-      "title": "Windham Middle School’s ‘Christmas Angels’ program allows anonymous donors to buy holiday gifts for local children",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-24T15:28:45+00:00",
-      "url": "https://www.pressherald.com/2026/12/24/windham-middle-schools-christmas-angels-program-allows-anonymous-donors-to-buy-holiday-gifts-for-local-children/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "29c7f1157173",
-      "title": "Windham discusses future uses for middle school",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-24T15:26:54+00:00",
-      "url": "https://www.pressherald.com/2026/12/24/windham-discusses-future-uses-for-middle-school/",
       "also_covered_by": []
     }
   ]
