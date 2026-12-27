@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-27T02:44:32+00:00",
-  "status": "Wire updated 2026-12-27T02:44:32+00:00 · 24 events from 25 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 24,
-  "total_items": 25,
+  "built": "2026-12-27T09:53:56+00:00",
+  "status": "Wire updated 2026-12-27T09:53:56+00:00 · 26 events from 26 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 26,
+  "total_items": 26,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -16,6 +16,24 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "3ec47e6295f8",
+      "title": "Lewiston residents express concern over revaluations, as officials say it corrects property tax inequities",
+      "source": "Sun Journal",
+      "section": "Budget & Taxes",
+      "published": "2026-12-27T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/27/lewiston-residents-express-concern-over-revaluations-as-officials-say-it-corrects-property-tax-inequities/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "dca5465af8c6",
+      "title": "Under Trump, Maine border agents shifted to arresting more people who've lived in the U.S for at least a year",
+      "source": "Maine Public",
+      "section": "Courts & Crime",
+      "published": "2026-12-26T10:00:00+00:00",
+      "url": "https://www.mainepublic.org/immigration/2026-12-26/under-trump-maine-border-agents-shifted-to-arresting-more-people-whove-lived-in-the-u-s-for-at-least-a-year",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "69ebcab40cdc",
       "title": "Maine solar development plummets to 7-year low",
       "source": "Maine Public",
@@ -25,12 +43,102 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ce5b9cd26778",
-      "title": "Watch Jayden Flaker intercepts pass for New Mexico football in Frisco Bowl",
+      "dedupe_key": "2c7f458f7b8f",
+      "title": "This faithful volunteer is the ‘heart and soul’ of each year’s Toy Fund",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-27T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/27/this-faithful-volunteer-is-the-heart-and-soul-of-each-years-toy-fund/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "bc12ed736e61",
+      "title": "Janet Mills leaves a legacy of pardons. Some advocates wish she’d done more.",
+      "source": "Sun Journal",
+      "section": "Legislature",
+      "published": "2026-12-27T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/27/janet-mills-leaves-a-legacy-of-pardons-some-advocates-wish-shed-done-more/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "bafad15887b8",
+      "title": "Jay pursues $50K opportunity to revitalize local economy",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-27T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/27/jay-pursues-50000-opportunity-to-revitalize-local-economy/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "077fbdd4921c",
+      "title": "Family of Bath murder victims says Maine needs more intervention for domestic violence",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-27T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/27/family-of-bath-murder-victims-says-maine-needs-more-intervention-for-domestic-violence/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "aadab0f6e18a",
+      "title": "Rick Bennett could enrich Maine’s incoming administration | Letter",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-26T22:04:14+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/watch-jayden-flaker-intercepts-pass-for-new-mexico-football-in-frisco-bowl/",
+      "published": "2026-12-27T09:50:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/rick-bennett-could-enrich-maines-incoming-administration-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a73bc62ee863",
+      "title": "Democracy depends on local journalism | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-27T09:36:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/democracy-depends-on-local-journalism-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3cfe58ac7caf",
+      "title": "No holiday break for Trump administration’s racist agenda | Victoria Hugo-Vidal",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-27T09:19:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/no-holiday-break-for-trump-administrations-racist-agenda-victoria-hugo-vidal/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "255e31ecdebc",
+      "title": "Gov. Mills has a chance to do something special for Maine’s kids | Opinion",
+      "source": "Central Maine",
+      "section": "Legislature",
+      "published": "2026-12-27T09:18:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/gov-mills-has-a-chance-to-do-something-special-for-maines-kids-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "431a4075b79c",
+      "title": "Proposed $4B jet fuel plant at Loring is on hold",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-27T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/27/aroostook/aroostook-business/limestone-maine-loring-dg-fuels-development-on-hold-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "18f923c0f0f5",
+      "title": "These hikers encountered an icy surprise summiting this Maine mountain",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-27T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/27/outdoors/outdoors-contributors/icy-surprise-summiting-maine-mountain-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "63816c600c75",
+      "title": "Portland can support soccer without sacrificing its working waterfront | Letter",
+      "source": "Central Maine",
+      "section": "Land & Sea",
+      "published": "2026-12-27T09:13:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/portland-can-support-soccer-without-sacrificing-its-working-waterfront-letter/",
       "also_covered_by": []
     },
     {
@@ -40,49 +148,6 @@
       "section": "Maine",
       "published": "2026-12-26T17:32:00+00:00",
       "url": "https://www.bangordailynews.com/2026/12/26/midcoast/midcoast-police-courts/man-dead-sailboat-fire-winterport/",
-      "also_covered_by": [
-        {
-          "source": "Sun Journal",
-          "title": "1 dead in Winterport boat fire",
-          "url": "https://www.sunjournal.com/2026/12/26/1-dead-in-winterport-boat-fire/",
-          "published": "2026-12-26T20:11:35+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "e7ea2059ab3a",
-      "title": "Intergenerational friendships are a remarkable gift | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-26T21:10:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/intergenerational-friendships-are-a-remarkable-gift-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7a8f572cd688",
-      "title": "Basketball tournament holds special meaning for referee",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-26T20:53:39+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/basketball-tournament-holds-special-meaning-for-referee/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "146098381b90",
-      "title": "What happens when more Mainers lose SNAP and MaineCare? | Opinion",
-      "source": "Central Maine",
-      "section": "Health",
-      "published": "2026-12-26T09:55:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/what-happens-when-more-mainers-lose-snap-and-mainecare-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7c0d105228f9",
-      "title": "As high water recedes, Mainers brace for a second storm",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-26T18:40:41+00:00",
-      "url": "https://www.sunjournal.com/2026/12/26/as-high-water-recedes-mainers-brace-for-a-second-storm/",
       "also_covered_by": []
     },
     {
@@ -95,15 +160,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "64abcfaf95c5",
-      "title": "Recommendation for Brunswick’s fish ladder | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-26T20:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/recommendation-for-brunswicks-fish-ladder-letter/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "0f6a7bfd0715",
       "title": "Maine Junior Classical League brought together 260 students for annual Fall Convention",
       "source": "Bangor Daily News",
@@ -113,39 +169,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2bc11be93424",
-      "title": "Maine border agents under Trump arresting more people in the U.S at least a year",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-26T14:25:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/state/state-police-courts/maine-border-agents-arresting-more-longtime-us-residents/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ec461ed9132e",
-      "title": "Nearly 34K still without power in Maine after Christmas storm",
-      "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-26T12:18:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/26/weather/50k-without-power-maine-christmas-storm/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "2c0f36827a52",
       "title": "Fetherston: Five Trips, Seven Months, No Answers: Who Is Holding Maine DHHS Accountable?",
       "source": "The Maine Wire",
       "section": "Maine",
       "published": "2026-12-26T16:43:20+00:00",
       "url": "https://www.themainewire.com/2026/12/fetherston-five-trips-seven-months-no-answers-who-is-holding-maine-dhhs-accountable/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c7b7266d2b1e",
-      "title": "Community’s generosity ensures Toy Fund continues to make magic for families",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-26T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/26/communitys-generosity-ensures-toy-fund-continues-to-make-magic-for-families/",
       "also_covered_by": []
     },
     {
@@ -173,24 +202,6 @@
       "section": "Maine",
       "published": "2026-12-25T20:55:57+00:00",
       "url": "https://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e50d8554f94e",
-      "title": "Where is the flood risk highest in Maine this Christmas?",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-24T19:56:03+00:00",
-      "url": "https://www.sunjournal.com/2026/12/24/where-is-the-flood-risk-highest-in-maine-this-christmas/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d06b3113b9ef",
-      "title": "Mexico Select Board opts for 4-year revaluation of town properties",
-      "source": "Sun Journal",
-      "section": "Towns",
-      "published": "2026-12-24T18:24:22+00:00",
-      "url": "https://www.sunjournal.com/2026/12/24/mexico-select-board-opts-for-4-year-revaluation-of-town-properties/",
       "also_covered_by": []
     },
     {
