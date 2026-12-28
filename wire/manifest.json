@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-28T01:29:39+00:00",
-  "status": "Wire updated 2026-12-28T01:29:39+00:00 · 24 events from 24 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-28T08:47:15+00:00",
+  "status": "Wire updated 2026-12-28T08:47:15+00:00 · 24 events from 24 items · 0 pending link check · curated by hand and by rule",
   "total_events": 24,
   "total_items": 24,
   "pending": 0,
@@ -34,12 +34,66 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ed200b46f8d8",
-      "title": "Patriots get embarrassing reality check in defeat to Jets",
+      "dedupe_key": "8fa348758585",
+      "title": "Bangor sees a way to force PFAS treatment in deal with trash giant",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-28T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/bangor/bangor-environment/bangor-pfas-treatment-deal-trash-giant-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ae5e38b05a5e",
+      "title": "7 numbers explaining Maine politics going into 2027",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-28T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/politics/state-politics/7-numbers-explaining-maine-politics-going-into-2027-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "78e5d71534ef",
+      "title": "Letter: We must recognize that vaccines work",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-28T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/opinion/letters/letter-we-must-recognize-that-vaccines-work/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1d021e40f526",
+      "title": "We must break down barriers to health care",
+      "source": "Bangor Daily News",
+      "section": "Health",
+      "published": "2026-12-28T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/opinion/opinion-contributor/we-must-break-down-barriers-to-health-care/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "38283f3b0e6e",
+      "title": "Hiking trails eroding on Blue Hill Mountain will get $5M repairs",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-28T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/hancock/hancock-environment/blue-hill-mountain-hiking-trails-repairs-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4b0861bcdd4a",
+      "title": "Bruins beat Devils for 2nd straight win",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-28T01:17:29+00:00",
-      "url": "https://www.centralmaine.com/2026/12/27/patriots-get-embarrassing-reality-check-in-defeat-to-jets/",
+      "published": "2026-12-28T04:07:36+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/bruins-beat-devils-for-2nd-straight-win/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5c40ac0ad337",
+      "title": "A holiday season wish for families of divorce | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-28T03:12:59+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/a-holiday-season-wish-for-families-of-divorce-opinion/",
       "also_covered_by": []
     },
     {
@@ -52,48 +106,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b15cec33b414",
-      "title": "Trump targets Somali remittances in new national security move",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-27T19:45:56+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/27/nation/trump-targets-somali-remittances-in-new-national-security-move/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "961a8488b324",
-      "title": "Watch: Fan surprises NBA player Donovan Clingan with his late mother’s UMaine jersey",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-27T18:16:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/27/sports/professional-basketball/donovan-clingan-umaine-stacey-porrini-mother-jersey/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d87cb5399c2e",
-      "title": "Powerful nor’easter poised to strike 14-state region to start year’s final week",
-      "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-27T18:02:34+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/27/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9c376bea18eb",
-      "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-27T17:57:38+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/27/nation/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b1b2be7bac6e",
-      "title": "Patriots suffer holiday hangover with lopsided loss to Jets",
+      "dedupe_key": "9d5e96afdedf",
+      "title": "Biddeford’s Brady Fleurent leads Thunder past Maine Mariners",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-27T21:35:30+00:00",
-      "url": "https://www.centralmaine.com/2026/12/27/patriots-suffer-a-holiday-hangover-with-a-lopsided-loss-to-jets/",
+      "published": "2026-12-28T01:34:45+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/biddefords-brady-fleurent-leads-thunder-past-maine-mariners/",
       "also_covered_by": []
     },
     {
@@ -106,21 +124,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "47d21b965efe",
-      "title": "Ellsworth Public Library joins ‘Libraries With Heart’ initiative to support community health",
-      "source": "Bangor Daily News",
-      "section": "Health",
-      "published": "2026-12-27T17:04:26+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/27/bdn-maine/ellsworth-public-library-joins-libraries-with-heart-initiative-to-support-community-health/",
+      "dedupe_key": "ed200b46f8d8",
+      "title": "Patriots get embarrassing reality check in defeat to Jets",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-28T01:17:29+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/patriots-get-embarrassing-reality-check-in-defeat-to-jets/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6855a73bf6e8",
-      "title": "Maine Celtics roll past Capital City",
+      "dedupe_key": "b1b2be7bac6e",
+      "title": "Patriots suffer holiday hangover with lopsided loss to Jets",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-27T20:13:55+00:00",
-      "url": "https://www.centralmaine.com/2026/12/27/maine-celtics-roll-past-capital-city-117-84/",
+      "published": "2026-12-27T21:35:30+00:00",
+      "url": "https://www.centralmaine.com/2026/12/27/patriots-suffer-a-holiday-hangover-with-a-lopsided-loss-to-jets/",
       "also_covered_by": []
     },
     {
@@ -160,15 +178,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "146098381b90",
-      "title": "What happens when more Mainers lose SNAP and MaineCare? | Opinion",
-      "source": "Central Maine",
-      "section": "Health",
-      "published": "2026-12-26T09:55:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/26/what-happens-when-more-mainers-lose-snap-and-mainecare-opinion/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "a99deed3fa8f",
       "title": "Maine Midcoast Church Caught In The Middle Of A Legal Battle Amid Power Struggle Over Its Future",
       "source": "The Maine Wire",
@@ -184,15 +193,6 @@
       "section": "Maine",
       "published": "2026-12-27T15:04:56+00:00",
       "url": "https://www.themainewire.com/2026/12/just-hours-after-christmas-lewiston-faces-yet-another-reported-shooting/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "aadab0f6e18a",
-      "title": "Rick Bennett could enrich Maine’s incoming administration | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-27T09:50:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/27/rick-bennett-could-enrich-maines-incoming-administration-letter/",
       "also_covered_by": []
     },
     {
