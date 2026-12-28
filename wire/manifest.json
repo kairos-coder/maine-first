@@ -1,8 +1,8 @@
 {
-  "built": "2026-12-28T08:47:15+00:00",
-  "status": "Wire updated 2026-12-28T08:47:15+00:00 · 24 events from 24 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 24,
-  "total_items": 24,
+  "built": "2026-12-28T19:50:24+00:00",
+  "status": "Wire updated 2026-12-28T19:50:24+00:00 · 26 events from 28 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 26,
+  "total_items": 28,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
@@ -16,12 +16,48 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "699ecee82fec",
+      "title": "Trump Moves to Cut Off Money Transfers to Somalia, Bringing MaineCare Fraud Questions Back Into the National Spotlight",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-28T19:04:46+00:00",
+      "url": "https://www.themainewire.com/2026/12/trump-moves-to-cut-off-money-transfers-to-somalia-bringing-mainecare-fraud-questions-back-into-the-national-spotlight/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "580e79f844b5",
       "title": "Study details outlook for geothermal energy in Maine",
       "source": "Maine Public",
       "section": "Energy",
       "published": "2026-12-27T10:00:00+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-27/for-sun-12-27-study-details-outlook-for-geothermal-energy-in-maine",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c13cb9cb20ed",
+      "title": "Naturalized citizenship approvals fell by almost half in Maine this year",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-28T19:30:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/state/state-police-courts/naturalized-citizenship-approvals-fell-by-almost-half-in-maine/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c902e2f63287",
+      "title": "Christmas fire burns 2 Maine businesses",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-28T18:22:59+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/york/york-police-courts/biddeford-maine-alfredo-street-apero-yummy-house-fire/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "19d36e9cbb2c",
+      "title": "Midcoast church seeks jury trial in ownership dispute",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-28T18:04:51+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/midcoast/midcoast-police-courts/midcoast-church-seeks-jury-trial-in-ownership-dispute/",
       "also_covered_by": []
     },
     {
@@ -34,84 +70,179 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8fa348758585",
-      "title": "Bangor sees a way to force PFAS treatment in deal with trash giant",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-28T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/28/bangor/bangor-environment/bangor-pfas-treatment-deal-trash-giant-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ae5e38b05a5e",
-      "title": "7 numbers explaining Maine politics going into 2027",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-28T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/28/politics/state-politics/7-numbers-explaining-maine-politics-going-into-2027-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "78e5d71534ef",
-      "title": "Letter: We must recognize that vaccines work",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-28T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/28/opinion/letters/letter-we-must-recognize-that-vaccines-work/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1d021e40f526",
-      "title": "We must break down barriers to health care",
+      "dedupe_key": "39afb0d3f3e4",
+      "title": "Community gathers as midcoast hospital birthing unit shuts down",
       "source": "Bangor Daily News",
       "section": "Health",
-      "published": "2026-12-28T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/28/opinion/opinion-contributor/we-must-break-down-barriers-to-health-care/",
+      "published": "2026-12-28T17:19:27+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/midcoast/midcoast-health/community-gathers-as-midcoast-hospital-birthing-unit-shuts-down/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "38283f3b0e6e",
-      "title": "Hiking trails eroding on Blue Hill Mountain will get $5M repairs",
+      "dedupe_key": "9ff7c4cb80d1",
+      "title": "A man with a gunshot wound was found screaming for help in Lewiston",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-28T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/28/hancock/hancock-environment/blue-hill-mountain-hiking-trails-repairs-joam40zk0w/",
+      "published": "2026-12-28T17:17:36+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/28/central-maine/central-maine-police-courts/lewiston-maine-howard-street-shooting-investigation/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4b0861bcdd4a",
-      "title": "Bruins beat Devils for 2nd straight win",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-28T04:07:36+00:00",
-      "url": "https://www.centralmaine.com/2026/12/27/bruins-beat-devils-for-2nd-straight-win/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5c40ac0ad337",
-      "title": "A holiday season wish for families of divorce | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-28T03:12:59+00:00",
-      "url": "https://www.centralmaine.com/2026/12/27/a-holiday-season-wish-for-families-of-divorce-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2328aa48c74a",
-      "title": "Trump Moves to Cut Off Cash Pipeline to Somalia, Citing Billions in Welfare Fraud and Terror Funding Concerns",
+      "dedupe_key": "486c1db6cf9e",
+      "title": "Governor-elect names Erin Herbig commissioner of the Department of Professional and Financial Regulation",
       "source": "The Maine Wire",
       "section": "Legislature",
-      "published": "2026-12-27T19:16:13+00:00",
-      "url": "https://www.themainewire.com/2026/12/trump-moves-to-cut-off-cash-pipeline-to-somalia-citing-billions-in-welfare-fraud-and-terror-funding-concerns/",
+      "published": "2026-12-28T18:53:43+00:00",
+      "url": "https://www.themainewire.com/2026/12/governor-elect-names-erin-herbig-commissioner-of-the-department-of-professional-and-financial-regulation/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9d5e96afdedf",
-      "title": "Biddeford’s Brady Fleurent leads Thunder past Maine Mariners",
+      "dedupe_key": "a6cb7f8e65e1",
+      "title": "Mainer’s Jason Bateman impression lands him on ‘Jimmy Kimmel Live!’ | Column",
+      "source": "Sun Journal",
+      "section": "Land & Sea",
+      "published": "2026-12-28T18:11:40+00:00",
+      "url": "https://www.sunjournal.com/2026/12/28/mainers-jason-bateman-impression-lands-him-on-jimmy-kimmel-live-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8037f7fe477e",
+      "title": "Former Cumberland County deputy tried to steal $320K from dead Mainers",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-28T19:22:45+00:00",
+      "url": "https://www.pressherald.com/2026/12/28/former-cumberland-county-deputy-tried-to-steal-320k-from-people-whose-deaths-were-investigated-by-sheriffs-office/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "93b04727e2d6",
+      "title": "Christmas fire that destroyed Biddeford bar ruled accidental",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-28T18:18:33+00:00",
+      "url": "https://www.pressherald.com/2026/12/28/christmas-fire-that-destroyed-biddeford-bar-ruled-accidental/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c08bbf3a085c",
+      "title": "Are Maine rental property owners responsible for ensuring homes are heated? | Fact brief",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-28T17:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/28/are-maine-rental-property-owners-responsible-for-ensuring-homes-are-heated-fact-brief/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "10492f203f6c",
+      "title": "8 winter festivals, events in central Maine and beyond you don’t want to miss",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-28T01:34:45+00:00",
-      "url": "https://www.centralmaine.com/2026/12/27/biddefords-brady-fleurent-leads-thunder-past-maine-mariners/",
+      "published": "2026-12-28T18:14:06+00:00",
+      "url": "https://www.centralmaine.com/2026/12/28/8-winter-festivals-events-in-central-maine-and-beyond-you-dont-want-to-miss/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8095f89aa6a5",
+      "title": "House Republicans Question $52 Million “Heating” Welfare Checks Dems Want for Pingree’s Coronation",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-28T19:41:50+00:00",
+      "url": "https://www.themainewire.com/2026/12/house-republicans-question-52-million-heating-welfare-checks-dems-want-for-pingrees-coronation/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "675a8ce0ccc0",
+      "title": "Norway’s Hobbs Pond Dam is in poor condition, state inspection finds",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-28T17:11:04+00:00",
+      "url": "https://themainemonitor.org/hobbs-pond-dam-inspection-poor-conditions/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "27c76f310020",
+      "title": "There’s no method to Trump’s madness | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-28T17:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/28/theres-no-method-to-trumps-madness-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "574ad7ab57c2",
+      "title": "Varsity Maine Boys Soccer Player of the Year: Oliver Gorchoff, Brunswick",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-28T16:59:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/28/varsity-maine-boys-soccer-player-of-the-year-oliver-gorchoff-brunswick/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "Meet the 2026 Varsity Maine All-State boys soccer team",
+          "url": "https://www.centralmaine.com/2026/12/28/meet-the-2026-varsity-maine-all-state-boys-soccer-team/",
+          "published": "2026-12-28T16:36:00+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "2455c71edf33",
+      "title": "Lewiston police say car destroyed memorial to mass shooting victims",
+      "source": "Sun Journal",
+      "section": "Courts & Crime",
+      "published": "2026-12-28T15:33:23+00:00",
+      "url": "https://www.sunjournal.com/2026/12/28/police-say-an-accident-saturday-destroyed-lewistons-love-always-wins-memorial-to-mass-shooting-victims-2/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2e36d34d2f9c",
+      "title": "Meet the 2026 Central Maine All-Region boys soccer team",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-28T16:09:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/28/meet-the-2026-central-maine-all-region-boys-soccer-team/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2d3dc6978d79",
+      "title": "6 events this week include Maine Celtics, Polar Dip and George Michael film",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-28T16:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/28/6-events-this-week-include-maine-celtics-polar-dip-and-george-michael-film/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fe4d32223c01",
+      "title": "Maps: Where Maine immigrants have been arrested, detained and deported",
+      "source": "The Maine Monitor",
+      "section": "Courts & Crime",
+      "published": "2026-12-28T14:00:00+00:00",
+      "url": "https://themainemonitor.org/where-immigrants-have-been-arrested-detained-deported/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "294f03393233",
+      "title": "Kickstart 2027 with these New Year’s Eve celebrations in Maine",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-28T13:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/28/kickstart-2027-with-these-new-years-eve-celebrations-in-maine/",
+      "also_covered_by": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Vintage photos capture Maine’s New Year’s Eve and Day moments",
+          "url": "https://www.pressherald.com/2026/12/28/vintage-photos-capture-maines-new-years-eve-and-day-moments/",
+          "published": "2026-12-28T09:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "4d0789123c17",
+      "title": "Trump says US airstrikes on Cuba intended to ‘eliminate’ threat",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-28T11:08:28+00:00",
+      "url": "https://www.sunjournal.com/2026/12/28/us-launches-airstrikes-on-cuba/",
       "also_covered_by": []
     },
     {
@@ -121,105 +252,6 @@
       "section": "Budget & Taxes",
       "published": "2026-12-27T09:00:00+00:00",
       "url": "https://www.sunjournal.com/2026/12/27/lewiston-residents-express-concern-over-revaluations-as-officials-say-it-corrects-property-tax-inequities/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ed200b46f8d8",
-      "title": "Patriots get embarrassing reality check in defeat to Jets",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-28T01:17:29+00:00",
-      "url": "https://www.centralmaine.com/2026/12/27/patriots-get-embarrassing-reality-check-in-defeat-to-jets/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b1b2be7bac6e",
-      "title": "Patriots suffer holiday hangover with lopsided loss to Jets",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-27T21:35:30+00:00",
-      "url": "https://www.centralmaine.com/2026/12/27/patriots-suffer-a-holiday-hangover-with-a-lopsided-loss-to-jets/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8b531490f28d",
-      "title": "Incoming Monday nor’easter prompts flood watch across Maine",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-27T15:02:11+00:00",
-      "url": "https://www.sunjournal.com/2026/12/27/incoming-monday-noreaster-prompts-flood-watch-across-maine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2c7f458f7b8f",
-      "title": "This faithful volunteer is the ‘heart and soul’ of each year’s Toy Fund",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-27T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/27/this-faithful-volunteer-is-the-heart-and-soul-of-each-years-toy-fund/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "bafad15887b8",
-      "title": "Jay pursues $50K opportunity to revitalize local economy",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-27T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/27/jay-pursues-50000-opportunity-to-revitalize-local-economy/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "077fbdd4921c",
-      "title": "Family of Bath murder victims says Maine needs more intervention for domestic violence",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-27T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/27/family-of-bath-murder-victims-says-maine-needs-more-intervention-for-domestic-violence/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a99deed3fa8f",
-      "title": "Maine Midcoast Church Caught In The Middle Of A Legal Battle Amid Power Struggle Over Its Future",
-      "source": "The Maine Wire",
-      "section": "Energy",
-      "published": "2026-12-27T15:16:13+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-midcoast-church-caught-in-the-middle-of-a-legal-battle-amid-power-struggle-over-its-future/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b6c4045f93b5",
-      "title": "Just Hours After Christmas, Lewiston Faces Yet Another Reported Shooting",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-27T15:04:56+00:00",
-      "url": "https://www.themainewire.com/2026/12/just-hours-after-christmas-lewiston-faces-yet-another-reported-shooting/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d367eba3bb59",
-      "title": "Biddeford bar destroyed in Christmas fire",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-26T21:13:14+00:00",
-      "url": "https://www.pressherald.com/2026/12/26/biddeford-bar-destroyed-in-christmas-fire/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "692a0a90ce07",
-      "title": "A slow Christmas inside Scarborough’s Oak Hill fire station",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-25T20:55:57+00:00",
-      "url": "https://www.pressherald.com/2026/12/25/a-slow-christmas-inside-scarboroughs-oak-hill-fire-station/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "61c95a65c0ce",
-      "title": "Who made the tin foil sculptures scattered across Portland?",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-25T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/25/who-made-the-tin-foil-sculptures-scattered-across-portland/",
       "also_covered_by": []
     }
   ]
