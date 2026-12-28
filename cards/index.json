@@ -1,75 +1,70 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-27/01-study-details-outlook-for-geothermal-energy-in-m.png",
-      "headline": "Study details outlook for geothermal energy in Maine",
-      "source": "Maine Public",
-      "url": "https://www.mainepublic.org/climate/2026-12-27/for-sun-12-27-study-details-outlook-for-geothermal-energy-in-maine",
-      "towns": [],
-      "topics": [
-        "energy"
-      ],
-      "date": "2026-12-27",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-27/02-ellsworth-public-library-joins-libraries-with-he.png",
-      "headline": "Ellsworth Public Library joins \u2018Libraries With Heart\u2019 initiative to support community health",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/27/bdn-maine/ellsworth-public-library-joins-libraries-with-heart-initiative-to-support-community-health/",
-      "towns": [
-        "Ellsworth"
-      ],
-      "topics": [],
-      "date": "2026-12-27",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-27/03-one-of-nation-s-largest-malls-gets-a-scare-when.png",
-      "headline": "One of nation\u2019s largest malls gets a scare when gunfire sends visitors scurrying for cover",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/27/nation/one-of-nations-largest-malls-gets-a-scare-when-gunfire-sends-visitors-scurrying-for-cover/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-27",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-27/04-lewiston-residents-express-concern-over-revaluat.png",
-      "headline": "Lewiston residents express concern over revaluations, as officials say it corrects property tax inequities",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/27/lewiston-residents-express-concern-over-revaluations-as-officials-say-it-corrects-property-tax-inequities/",
-      "towns": [
-        "Lewiston"
-      ],
-      "topics": [
-        "tax"
-      ],
-      "date": "2026-12-27",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-27/05-incoming-monday-nor-easter-prompts-flood-watch-a.png",
-      "headline": "Incoming Monday nor\u2019easter prompts flood watch across Maine",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/27/incoming-monday-noreaster-prompts-flood-watch-across-maine/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-27",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-27/06-maine-midcoast-church-caught-in-the-middle-of-a.png",
-      "headline": "Maine Midcoast Church Caught In The Middle Of A Legal Battle Amid Power Struggle Over Its Future",
+      "file": "cards/2026-12-28/01-trump-moves-to-cut-off-money-transfers-to-somali.png",
+      "headline": "Trump Moves to Cut Off Money Transfers to Somalia, Bringing MaineCare Fraud Questions Back Into the National Spotlight",
       "source": "The Maine Wire",
-      "url": "https://www.themainewire.com/2026/12/maine-midcoast-church-caught-in-the-middle-of-a-legal-battle-amid-power-struggle-over-its-future/",
+      "url": "https://www.themainewire.com/2026/12/trump-moves-to-cut-off-money-transfers-to-somalia-bringing-mainecare-fraud-questions-back-into-the-national-spotlight/",
+      "towns": [],
+      "topics": [
+        "MaineCare",
+        "fraud"
+      ],
+      "date": "2026-12-28",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-28/02-maine-sex-offender-allegedly-confesses-to-abusin.png",
+      "headline": "Maine sex offender allegedly confesses to abusing 25 children",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/28/bangor/bangor-police-courts/maine-sex-offender-allegedly-confesses-to-abusing-25-children/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-27",
+      "date": "2026-12-28",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-28/03-holiday-weather-shatters-more-aroostook-records.png",
+      "headline": "Holiday weather shatters more Aroostook records",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/28/aroostook/holiday-weather-shatters-aroostook-records/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-28",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-28/04-storms-are-stranding-a-rarely-seen-seabird-in-ma.png",
+      "headline": "Storms are stranding a rarely seen seabird in Maine. Here\u2019s how to help if you see a dovekie.",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/28/storms-are-stranding-a-rarely-seen-seabird-in-maine-heres-how-to-help-if-you-see-a-dovekie/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-28",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-28/05-another-winter-rainstorm-begins-hitting-an-alrea.png",
+      "headline": "Another winter rainstorm begins hitting an already water-logged Maine",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/28/another-winter-rainstorm-begins-hitting-an-already-water-logged-maine-2/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-28",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-28/06-in-skowhegan-state-to-take-over-judicial-marshal.png",
+      "headline": "In Skowhegan, state to take over judicial marshals",
+      "source": "Central Maine",
+      "url": "https://www.centralmaine.com/2026/12/28/in-skowhegan-state-to-take-over-judicial-marshals/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-28",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-27.md"
+  "editorial_queue": "editorials/queue-2026-12-28.md"
 }

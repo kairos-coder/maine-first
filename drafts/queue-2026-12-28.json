@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T21:56:42+00:00",
+  "signals": {
+    "date": "2026-12-28",
+    "headlines_scanned": 29,
+    "town_hits": [],
+    "topic_hits": [
+      [
+        "lobster",
+        1
+      ],
+      [
+        "MaineCare",
+        1
+      ],
+      [
+        "fraud",
+        1
+      ],
+      [
+        "energy",
+        1
+      ],
+      [
+        "solar",
+        1
+      ],
+      [
+        "governor",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Trump Moves to Cut Off Money Transfers to Somalia, Bringing MaineCare Fraud Questions Back Into the National Spotlight",
+      "url": "https://www.themainewire.com/2026/12/trump-moves-to-cut-off-money-transfers-to-somalia-bringing-mainecare-fraud-questions-back-into-the-national-spotlight/",
+      "source": "The Maine Wire",
+      "published": "2026-12-28T19:04:46+00:00",
+      "towns": [],
+      "topics": [
+        "MaineCare",
+        "fraud"
+      ],
+      "draft_post": "Trump Moves to Cut Off Money Transfers to Somalia, Bringing MaineCare Fraud Questions Back Into the National Spotlight\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/trump-moves-to-cut-off-money-transfers-to-somalia-bringing-mainecare-fraud-questions-back-into-the-national-spotlight/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine sex offender allegedly confesses to abusing 25 children",
+      "url": "https://www.bangordailynews.com/2026/12/28/bangor/bangor-police-courts/maine-sex-offender-allegedly-confesses-to-abusing-25-children/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-28T21:26:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine sex offender allegedly confesses to abusing 25 children\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/28/bangor/bangor-police-courts/maine-sex-offender-allegedly-confesses-to-abusing-25-children/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Holiday weather shatters more Aroostook records",
+      "url": "https://www.bangordailynews.com/2026/12/28/aroostook/holiday-weather-shatters-aroostook-records/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-28T21:21:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Holiday weather shatters more Aroostook records\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/28/aroostook/holiday-weather-shatters-aroostook-records/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Storms are stranding a rarely seen seabird in Maine. Here’s how to help if you see a dovekie.",
+      "url": "https://www.sunjournal.com/2026/12/28/storms-are-stranding-a-rarely-seen-seabird-in-maine-heres-how-to-help-if-you-see-a-dovekie/",
+      "source": "Sun Journal",
+      "published": "2026-12-28T21:46:45+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Storms are stranding a rarely seen seabird in Maine. Here’s how to help if you see a dovekie.\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/28/storms-are-stranding-a-rarely-seen-seabird-in-maine-heres-how-to-help-if-you-see-a-dovekie/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Another winter rainstorm begins hitting an already water-logged Maine",
+      "url": "https://www.sunjournal.com/2026/12/28/another-winter-rainstorm-begins-hitting-an-already-water-logged-maine-2/",
+      "source": "Sun Journal",
+      "published": "2026-12-28T21:38:42+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Another winter rainstorm begins hitting an already water-logged Maine\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/28/another-winter-rainstorm-begins-hitting-an-already-water-logged-maine-2/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "In Skowhegan, state to take over judicial marshals",
+      "url": "https://www.centralmaine.com/2026/12/28/in-skowhegan-state-to-take-over-judicial-marshals/",
+      "source": "Central Maine",
+      "published": "2026-12-28T21:30:04+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "In Skowhegan, state to take over judicial marshals\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/28/in-skowhegan-state-to-take-over-judicial-marshals/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Oakland council set to establish Memorial Hall preservation foundation",
+      "url": "https://themainemonitor.org/oakland-establishing-memorial-hall-preservation-foundation/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-28T21:08:13+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Oakland council set to establish Memorial Hall preservation foundation\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/oakland-establishing-memorial-hall-preservation-foundation/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Pittman-Robertson Act makes big impact in Maine",
+      "url": "https://www.centralmaine.com/2026/12/28/pittman-robertson-act-makes-big-impact-in-maine/",
+      "source": "Central Maine",
+      "published": "2026-12-28T20:30:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Pittman-Robertson Act makes big impact in Maine\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/28/pittman-robertson-act-makes-big-impact-in-maine/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Governor-elect names Erin Herbig commissioner of the Department of Professional and Financial Regulation",
+      "url": "https://www.themainewire.com/2026/12/governor-elect-names-erin-herbig-commissioner-of-the-department-of-professional-and-financial-regulation/",
+      "source": "The Maine Wire",
+      "published": "2026-12-28T18:53:43+00:00",
+      "towns": [],
+      "topics": [
+        "governor"
+      ],
+      "draft_post": "Governor-elect names Erin Herbig commissioner of the Department of Professional and Financial Regulation\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/governor-elect-names-erin-herbig-commissioner-of-the-department-of-professional-and-financial-regulation/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "From trade to culture, Maine has long maintained ties with Cuba",
+      "url": "https://www.pressherald.com/2026/12/28/from-trade-to-culture-maine-has-long-maintained-ties-with-cuba/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-28T20:04:17+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "From trade to culture, Maine has long maintained ties with Cuba\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/28/from-trade-to-culture-maine-has-long-maintained-ties-with-cuba/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Former deputy tried to steal $320K from Mainers after their deaths",
+      "url": "https://www.pressherald.com/2026/12/28/former-cumberland-county-deputy-tried-to-steal-320k-from-people-whose-deaths-were-investigated-by-sheriffs-office/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-28T19:22:45+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Former deputy tried to steal $320K from Mainers after their deaths\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/28/former-cumberland-county-deputy-tried-to-steal-320k-from-people-whose-deaths-were-investigated-by-sheriffs-office/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Norway’s Hobbs Pond Dam is in poor condition, state inspection finds",
+      "url": "https://themainemonitor.org/hobbs-pond-dam-inspection-poor-conditions/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-28T17:11:04+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Norway’s Hobbs Pond Dam is in poor condition, state inspection finds\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/hobbs-pond-dam-inspection-poor-conditions/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
