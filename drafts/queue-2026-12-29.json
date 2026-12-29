@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T19:34:25+00:00",
+  "signals": {
+    "date": "2026-12-29",
+    "headlines_scanned": 28,
+    "town_hits": [
+      [
+        "Bangor",
+        1
+      ],
+      [
+        "Camden",
+        1
+      ],
+      [
+        "Rockland",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "energy",
+        1
+      ],
+      [
+        "budget",
+        1
+      ],
+      [
+        "immigration",
+        1
+      ],
+      [
+        "homeless",
+        1
+      ],
+      [
+        "mill",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services",
+      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-29T19:08:43+00:00",
+      "towns": [],
+      "topics": [
+        "budget"
+      ],
+      "draft_post": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Judge blocks key parts of Maine’s foreign election-spending ban",
+      "url": "https://www.sunjournal.com/2026/12/29/judge-blocks-key-parts-of-maines-foreign-election-spending-ban/",
+      "source": "Sun Journal",
+      "published": "2026-12-29T17:51:34+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Judge blocks key parts of Maine’s foreign election-spending ban\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/29/judge-blocks-key-parts-of-maines-foreign-election-spending-ban/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Chinese Getaway Driver, 53, Gets Time Served After Guilty Plea in Baileyville Illegal Immigration Case",
+      "url": "https://www.themainewire.com/2026/12/chinese-getaway-driver-53-gets-time-served-after-guilty-plea-in-baileyville-illegal-immigration-case/",
+      "source": "The Maine Wire",
+      "published": "2026-12-29T18:21:16+00:00",
+      "towns": [],
+      "topics": [
+        "immigration"
+      ],
+      "draft_post": "Chinese Getaway Driver, 53, Gets Time Served After Guilty Plea in Baileyville Illegal Immigration Case\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/chinese-getaway-driver-53-gets-time-served-after-guilty-plea-in-baileyville-illegal-immigration-case/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Free community concert to celebrate 40 years of the Bangor Area Homeless Shelter",
+      "url": "https://www.bangordailynews.com/2026/12/29/bdn-maine/free-community-concert-to-celebrate-40-years-of-the-bangor-area-homeless-shelter/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-29T19:16:38+00:00",
+      "towns": [
+        "Bangor"
+      ],
+      "topics": [
+        "homeless"
+      ],
+      "draft_post": "Free community concert to celebrate 40 years of the Bangor Area Homeless Shelter\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/29/bdn-maine/free-community-concert-to-celebrate-40-years-of-the-bangor-area-homeless-shelter/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Jackson Lab’s MDI childcare center still closed one year later",
+      "url": "https://www.bangordailynews.com/2026/12/29/hancock/hancock-business/jackson-labs-mdi-childcare-center-still-closed-one-year-later/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-29T18:25:14+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Jackson Lab’s MDI childcare center still closed one year later\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/29/hancock/hancock-business/jackson-labs-mdi-childcare-center-still-closed-one-year-later/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Jay backs data center as developers brace for moratorium fight",
+      "url": "https://www.sunjournal.com/2026/12/29/jay-backs-data-center-as-developers-brace-for-moratorium-fight/",
+      "source": "Sun Journal",
+      "published": "2026-12-29T18:21:51+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Jay backs data center as developers brace for moratorium fight\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/29/jay-backs-data-center-as-developers-brace-for-moratorium-fight/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Palmyra killing accomplice, witness gets further delay in sentencing",
+      "url": "https://www.centralmaine.com/2026/12/29/palmyra-killing-accomplice-witness-gets-further-delay-in-sentencing/",
+      "source": "Central Maine",
+      "published": "2026-12-29T19:23:30+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Palmyra killing accomplice, witness gets further delay in sentencing\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/29/palmyra-killing-accomplice-witness-gets-further-delay-in-sentencing/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Clock is ticking on a huge opportunity to help Maine students and families | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/29/clock-is-ticking-on-a-huge-opportunity-to-help-maine-students-and-families-opinion/",
+      "source": "Central Maine",
+      "published": "2026-12-29T19:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Clock is ticking on a huge opportunity to help Maine students and families | Opinion\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/29/clock-is-ticking-on-a-huge-opportunity-to-help-maine-students-and-families-opinion/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Cyberattacks on email systems jolt Washington County operations",
+      "url": "https://themainemonitor.org/washington-county-cyberattacks-jolt-operations/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-29T18:59:10+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Cyberattacks on email systems jolt Washington County operations\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/washington-county-cyberattacks-jolt-operations/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Former Southern Maine Harbor Chief Blasts Biddeford Officials For Alleged Illegalities Amid College Pier Battle",
+      "url": "https://www.themainewire.com/2026/12/former-southern-maine-harbor-chief-blasts-biddeford-officials-for-alleged-illegalities-amid-college-pier-battle/",
+      "source": "The Maine Wire",
+      "published": "2026-12-29T18:45:20+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Former Southern Maine Harbor Chief Blasts Biddeford Officials For Alleged Illegalities Amid College Pier Battle\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/former-southern-maine-harbor-chief-blasts-biddeford-officials-for-alleged-illegalities-amid-college-pier-battle/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Winter may be downtime for Maine gardeners, but there’s a lot still to do",
+      "url": "https://www.pressherald.com/2026/12/29/winter-may-be-downtime-for-maine-gardeners-but-theres-a-lot-still-to-do/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-29T14:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Winter may be downtime for Maine gardeners, but there’s a lot still to do\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/29/winter-may-be-downtime-for-maine-gardeners-but-theres-a-lot-still-to-do/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "3 people, 2 dogs rescued off Rockland after historic sailboat runs aground in storm",
+      "url": "https://www.pressherald.com/2026/12/29/3-people-2-dogs-rescued-off-rockland-after-historic-sailboat-runs-aground-in-storm/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-29T13:26:18+00:00",
+      "towns": [
+        "Rockland"
+      ],
+      "topics": [],
+      "draft_post": "3 people, 2 dogs rescued off Rockland after historic sailboat runs aground in storm\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/29/3-people-2-dogs-rescued-off-rockland-after-historic-sailboat-runs-aground-in-storm/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}

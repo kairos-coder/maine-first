@@ -1,70 +1,75 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-28/01-trump-moves-to-cut-off-money-transfers-to-somali.png",
-      "headline": "Trump Moves to Cut Off Money Transfers to Somalia, Bringing MaineCare Fraud Questions Back Into the National Spotlight",
-      "source": "The Maine Wire",
-      "url": "https://www.themainewire.com/2026/12/trump-moves-to-cut-off-money-transfers-to-somalia-bringing-mainecare-fraud-questions-back-into-the-national-spotlight/",
+      "file": "cards/2026-12-29/01-if-rumford-voters-approve-budget-cuts-the-oxford.png",
+      "headline": "If Rumford voters approve budget cuts, the Oxford County Sheriff\u2019s Office won\u2019t fill gaps in police services",
+      "source": "The Maine Monitor",
+      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
       "towns": [],
       "topics": [
-        "MaineCare",
-        "fraud"
+        "budget"
       ],
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-28/02-maine-sex-offender-allegedly-confesses-to-abusin.png",
-      "headline": "Maine sex offender allegedly confesses to abusing 25 children",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/28/bangor/bangor-police-courts/maine-sex-offender-allegedly-confesses-to-abusing-25-children/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-28",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-28/03-holiday-weather-shatters-more-aroostook-records.png",
-      "headline": "Holiday weather shatters more Aroostook records",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/28/aroostook/holiday-weather-shatters-aroostook-records/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-28",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-28/04-storms-are-stranding-a-rarely-seen-seabird-in-ma.png",
-      "headline": "Storms are stranding a rarely seen seabird in Maine. Here\u2019s how to help if you see a dovekie.",
+      "file": "cards/2026-12-29/02-judge-blocks-key-parts-of-maine-s-foreign-electi.png",
+      "headline": "Judge blocks key parts of Maine\u2019s foreign election-spending ban",
       "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/28/storms-are-stranding-a-rarely-seen-seabird-in-maine-heres-how-to-help-if-you-see-a-dovekie/",
+      "url": "https://www.sunjournal.com/2026/12/29/judge-blocks-key-parts-of-maines-foreign-election-spending-ban/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-28/05-another-winter-rainstorm-begins-hitting-an-alrea.png",
-      "headline": "Another winter rainstorm begins hitting an already water-logged Maine",
+      "file": "cards/2026-12-29/03-chinese-getaway-driver-53-gets-time-served-after.png",
+      "headline": "Chinese Getaway Driver, 53, Gets Time Served After Guilty Plea in Baileyville Illegal Immigration Case",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/chinese-getaway-driver-53-gets-time-served-after-guilty-plea-in-baileyville-illegal-immigration-case/",
+      "towns": [],
+      "topics": [
+        "immigration"
+      ],
+      "date": "2026-12-29",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-29/04-free-community-concert-to-celebrate-40-years-of.png",
+      "headline": "Free community concert to celebrate 40 years of the Bangor Area Homeless Shelter",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/29/bdn-maine/free-community-concert-to-celebrate-40-years-of-the-bangor-area-homeless-shelter/",
+      "towns": [
+        "Bangor"
+      ],
+      "topics": [
+        "homeless"
+      ],
+      "date": "2026-12-29",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-29/05-jackson-lab-s-mdi-childcare-center-still-closed.png",
+      "headline": "Jackson Lab\u2019s MDI childcare center still closed one year later",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/29/hancock/hancock-business/jackson-labs-mdi-childcare-center-still-closed-one-year-later/",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-29",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-29/06-jay-backs-data-center-as-developers-brace-for-mo.png",
+      "headline": "Jay backs data center as developers brace for moratorium fight",
       "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/28/another-winter-rainstorm-begins-hitting-an-already-water-logged-maine-2/",
+      "url": "https://www.sunjournal.com/2026/12/29/jay-backs-data-center-as-developers-brace-for-moratorium-fight/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-28",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-28/06-in-skowhegan-state-to-take-over-judicial-marshal.png",
-      "headline": "In Skowhegan, state to take over judicial marshals",
-      "source": "Central Maine",
-      "url": "https://www.centralmaine.com/2026/12/28/in-skowhegan-state-to-take-over-judicial-marshals/",
-      "towns": [],
-      "topics": [],
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-28.md"
+  "editorial_queue": "editorials/queue-2026-12-29.md"
 }
