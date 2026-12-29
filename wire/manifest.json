@@ -1,20 +1,11 @@
 {
-  "built": "2026-12-29T02:48:41+00:00",
-  "status": "Wire updated 2026-12-29T02:48:41+00:00 · 28 events from 29 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 28,
-  "total_items": 29,
+  "built": "2026-12-29T10:32:17+00:00",
+  "status": "Wire updated 2026-12-29T10:32:17+00:00 · 27 events from 27 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 27,
+  "total_items": 27,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
-    {
-      "dedupe_key": "e8dd45733b75",
-      "title": "Maine sued for a second time over lobster boat tracking rules",
-      "source": "Maine Public",
-      "section": "Land & Sea",
-      "published": "2026-12-26T10:00:00+00:00",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-26/maine-sued-for-a-second-time-over-lobster-boat-tracking-rules",
-      "also_covered_by": []
-    },
     {
       "dedupe_key": "580e79f844b5",
       "title": "Study details outlook for geothermal energy in Maine",
@@ -34,73 +25,129 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "84f07d09dee4",
-      "title": "Several dead as powerful storm hits East Coast with rain and snow",
-      "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-29T01:33:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/28/nation/powerful-storm-hits-east-coast-rain-snow/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "69ebcab40cdc",
-      "title": "Maine solar development plummets to 7-year low",
-      "source": "Maine Public",
-      "section": "Energy",
-      "published": "2026-12-26T10:00:00+00:00",
-      "url": "https://www.mainepublic.org/climate/2026-12-26/maine-solar-development-plummets-to-7-year-low",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e5bd8f897602",
-      "title": "Maine state offices to open late Tuesday due to storm",
+      "dedupe_key": "394d8ee51d96",
+      "title": "Maine’s 11 biggest cultural moments of 2026 | Column",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-29T02:26:23+00:00",
-      "url": "https://www.sunjournal.com/2026/12/28/maine-state-offices-to-open-late-tuesday-due-to-storm/",
-      "also_covered_by": [
-        {
-          "source": "Bangor Daily News",
-          "title": "Maine’s state offices will open late on Tuesday after storm",
-          "url": "https://www.bangordailynews.com/2026/12/28/politics/state-politics/maine-state-offices-open-late-after-storm/",
-          "published": "2026-12-28T22:23:00+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "4b856bf99372",
-      "title": "Waldo County on standby for more road closures after last week’s storm",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-28T22:33:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/28/midcoast/waldo-county-storm-preparation/",
+      "published": "2026-12-29T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/29/maines-11-biggest-cultural-moments-of-2026-column/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9fe298dbfb8e",
-      "title": "Inside St. Joseph’s College of Maine’s new sports communication minor: ‘Day-One’ broadcasts, industry icons, pro team access",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-28T22:18:21+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/28/bdn-maine/inside-st-josephs-college-of-maines-new-sports-communication-minor-day-one-broadcasts-industry-icons-pro-team-access/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d75d70091e16",
-      "title": "Maine sex offender allegedly confesses to abusing 25 children",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-28T21:26:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/28/bangor/bangor-police-courts/maine-sex-offender-allegedly-confesses-to-abusing-25-children/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "932692124711",
-      "title": "Working group recommends Wabanaki Nations gain access to federal beneficial laws",
+      "dedupe_key": "5fd1ec8baedc",
+      "title": "Most Maine kids who benefit from Press Herald Toy Fund donors’ generosity will never know",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-28T23:38:16+00:00",
-      "url": "https://www.sunjournal.com/2026/12/28/working-group-recommends-wabanaki-nations-gain-access-to-federal-beneficial-laws/",
+      "published": "2026-12-29T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/29/most-maine-kids-who-benefit-from-press-herald-toy-fund-donors-generosity-will-never-know/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "aa226e495f49",
+      "title": "Options available for Christmas tree disposal | Sun Spots",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-29T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/29/options-available-for-christmas-tree-disposal-sun-spots/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "131bdaa16378",
+      "title": "Bethel to hold special town meeting on airport grant",
+      "source": "Sun Journal",
+      "section": "Towns",
+      "published": "2026-12-29T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/29/bethel-to-hold-special-town-meeting-on-airport-grant/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9f0fd793fb6f",
+      "title": "Working from home and making the most of life | Column",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-29T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/29/working-from-home-and-making-the-most-of-life-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e77bad8d4bb3",
+      "title": "10 inspirational quotes from Joshua Chamberlain for a new year",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-29T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/29/opinion/editorials/inspirational-quotes-joshua-chamberlain-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1fa8d00d75f5",
+      "title": "Maine deer camps have a long tradition that has little to do with hunting",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-29T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/29/outdoors/outdoors-contributors/maine-deer-camps-cribbage-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5a7ddbd1340f",
+      "title": "The Maine winter ritual that keeps me sane",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-29T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/29/outdoors/outdoors-contributors/maine-winter-ritual-firewood-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a0e7eb4fa117",
+      "title": "5 trends that define Maine’s real estate market",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-29T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/29/business/business-housing/5-trends-that-define-maines-real-estate-market/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7f256325f66e",
+      "title": "Old Town police want to offer $25K hiring bonus to fully staff department",
+      "source": "Bangor Daily News",
+      "section": "Towns",
+      "published": "2026-12-29T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/29/bangor/bangor-police-courts/old-town-police-hiring-bonus-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2590bba055e3",
+      "title": "The choice is clear for Maine’s next Inland Fisheries and Wildlife commissioner | Opinion",
+      "source": "Central Maine",
+      "section": "Land & Sea",
+      "published": "2026-12-29T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/29/the-choice-is-clear-for-maines-next-inland-fisheries-and-wildlife-commissioner-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d1617088e008",
+      "title": "Thanks to some unsung heroes | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-29T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/29/thanks-to-some-unsung-heroes-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6039680d9ff2",
+      "title": "Death Notice: Evangeline Mae Davidson",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-29T06:01:01+00:00",
+      "url": "https://www.centralmaine.com/2026/12/29/obituaryevangeline-mae-davidson-2/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0837cb2fce9c",
+      "title": "Celtics pull away in 4th quarter to earn 12th straight win",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-29T04:04:13+00:00",
+      "url": "https://www.centralmaine.com/2026/12/28/celtics-pull-away-in-4th-quarter-to-earn-12th-straight-win/",
       "also_covered_by": []
     },
     {
@@ -113,51 +160,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d127a9b08bda",
-      "title": "Storms are stranding a rarely seen seabird in Maine. Here’s how to help if you see a dovekie.",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-28T21:46:45+00:00",
-      "url": "https://www.sunjournal.com/2026/12/28/storms-are-stranding-a-rarely-seen-seabird-in-maine-heres-how-to-help-if-you-see-a-dovekie/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4450bcf38464",
-      "title": "Another winter rainstorm hits an already water-logged Maine",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-28T21:38:42+00:00",
-      "url": "https://www.sunjournal.com/2026/12/28/another-winter-rainstorm-begins-hitting-an-already-water-logged-maine-2/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f11f506f0749",
-      "title": "Precise cause of deadly Acton fire unlikely to be determined",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-28T21:02:32+00:00",
-      "url": "https://www.sunjournal.com/2026/12/28/precise-cause-of-deadly-acton-fire-unlikely-to-be-determined/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3d83d6301970",
-      "title": "In Skowhegan, state to take over judicial marshals",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-28T21:30:04+00:00",
-      "url": "https://www.centralmaine.com/2026/12/28/in-skowhegan-state-to-take-over-judicial-marshals/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "96b6205985eb",
-      "title": "Oakland council set to establish Memorial Hall preservation foundation",
-      "source": "The Maine Monitor",
-      "section": "Towns",
-      "published": "2026-12-28T21:08:13+00:00",
-      "url": "https://themainemonitor.org/oakland-establishing-memorial-hall-preservation-foundation/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "486c1db6cf9e",
       "title": "Governor-elect names Erin Herbig commissioner of the Department of Professional and Financial Regulation",
       "source": "The Maine Wire",
@@ -167,12 +169,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d0d8c5a8a6f5",
-      "title": "Pittman-Robertson Act makes big impact in Maine",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-28T20:30:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/28/pittman-robertson-act-makes-big-impact-in-maine/",
+      "dedupe_key": "96b6205985eb",
+      "title": "Oakland council set to establish Memorial Hall preservation foundation",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-28T21:08:13+00:00",
+      "url": "https://themainemonitor.org/oakland-establishing-memorial-hall-preservation-foundation/",
       "also_covered_by": []
     },
     {
@@ -194,30 +196,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "50d06297acfa",
-      "title": "Pingree’s Cabinet Pick Herbig Leaves Behind Audit Mess in Belfast",
-      "source": "The Maine Wire",
-      "section": "Legislature",
-      "published": "2026-12-28T22:00:00+00:00",
-      "url": "https://www.themainewire.com/2026/12/pingrees-cabinet-pick-herbig-leaves-behind-audit-mess-in-belfast/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "93b04727e2d6",
       "title": "Christmas fire that destroyed Biddeford bar ruled accidental",
       "source": "Portland Press Herald",
       "section": "Maine",
       "published": "2026-12-28T18:18:33+00:00",
       "url": "https://www.pressherald.com/2026/12/28/christmas-fire-that-destroyed-biddeford-bar-ruled-accidental/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "10492f203f6c",
-      "title": "8 winter festivals, events in central Maine and beyond you don’t want to miss",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-28T18:14:06+00:00",
-      "url": "https://www.centralmaine.com/2026/12/28/8-winter-festivals-events-in-central-maine-and-beyond-you-dont-want-to-miss/",
       "also_covered_by": []
     },
     {
@@ -230,12 +214,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "27c76f310020",
-      "title": "There’s no method to Trump’s madness | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-28T17:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/28/theres-no-method-to-trumps-madness-opinion/",
+      "dedupe_key": "50d06297acfa",
+      "title": "Pingree’s Cabinet Pick Herbig Leaves Behind Audit Mess in Belfast",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-28T22:00:00+00:00",
+      "url": "https://www.themainewire.com/2026/12/pingrees-cabinet-pick-herbig-leaves-behind-audit-mess-in-belfast/",
       "also_covered_by": []
     },
     {
