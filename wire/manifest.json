@@ -1,11 +1,47 @@
 {
-  "built": "2026-12-30T07:00:39+00:00",
-  "status": "Wire updated 2026-12-30T07:00:39+00:00 · 28 events from 28 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 28,
-  "total_items": 28,
+  "built": "2026-12-30T15:27:11+00:00",
+  "status": "Wire updated 2026-12-30T15:27:11+00:00 · 27 events from 27 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 27,
+  "total_items": 27,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "d35c7b95415f",
+      "title": "Maine brewer Dan Kleban is Hannah Pingree’s choice to run state economic agency",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-30T15:13:43+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/politics/state-politics/maine-dan-kleban-economic-community-development-nomination/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "83f38c5e13c5",
+      "title": "University of New England offering End-of-Life Doula Certificate in Spanish",
+      "source": "Bangor Daily News",
+      "section": "Land & Sea",
+      "published": "2026-12-30T15:02:37+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/bdn-maine/university-of-new-england-offering-end-of-life-doula-certificate-in-spanish/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8131e8536df3",
+      "title": "NH highway tolls are about to double for Mainers",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T14:31:55+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/business/maine-interstate-95-new-hampshire-tolls/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5e12a3f8ac35",
+      "title": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no.",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T14:06:55+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/down-east/downeast-business/eastport-maine-underwater-data-center-opposition/",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "32b2e9b2f9bb",
       "title": "Letter: Maine should join federal scholarship tax credit program",
@@ -16,57 +52,75 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "580e79f844b5",
-      "title": "Study details outlook for geothermal energy in Maine",
-      "source": "Maine Public",
+      "dedupe_key": "938c66f8e7e8",
+      "title": "Maine Must Pay CMP $350,000 After Federal Judge Strikes Down Key Election Law Provisions Backed by 86% of Voters",
+      "source": "The Maine Wire",
       "section": "Energy",
-      "published": "2026-12-27T10:00:00+00:00",
-      "url": "https://www.mainepublic.org/climate/2026-12-27/for-sun-12-27-study-details-outlook-for-geothermal-energy-in-maine",
+      "published": "2026-12-30T12:37:41+00:00",
+      "url": "https://www.themainewire.com/2026/12/maine-must-pay-cmp-350000-after-federal-judge-strikes-down-key-election-law-provisions-backed-by-86-of-voters/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2532f64949a4",
-      "title": "Midcoast wells test high for PFAS contamination",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-30T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/midcoast/midcoast-environment/midcoast-wells-test-high-for-pfas-contamination/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "1574fe78af14",
-      "title": "Belfast will celebrate New Year’s Eve with local bands and annual bonfire",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-30T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/midcoast/midcoast-culture/belfast-new-years-eve-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0a0e411a7308",
-      "title": "Presque Isle bakery runs on rare nonprofit model",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-30T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/aroostook/aroostook-business/maple-bucket-nonprofit-bakery-presque-isle-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a7b255adebc9",
-      "title": "Here’s what Penobscot County did with $30M in COVID relief",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-30T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/penobscot/penobscot-government/how-penobscot-county-spent-covid-relief-money-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "383d9a924c01",
-      "title": "Let’s knit nests for baby birds | Sun Spots",
+      "dedupe_key": "da0ff00b896c",
+      "title": "Maine will receive $600K in settlement for Hyundai, Kia engine fires and failures",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-30T05:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/lets-knit-nests-for-baby-birds-sun-spots/",
+      "published": "2026-12-30T14:53:24+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/maine-will-receive-600k-in-settlement-for-hyundai-kia-engine-fires-and-failures/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "70a4278d63bd",
+      "title": "A look back inside 3 rooms that highlighted the unusual nature of Maine’s 2026 Senate race",
+      "source": "The Maine Monitor",
+      "section": "Legislature",
+      "published": "2026-12-30T14:00:00+00:00",
+      "url": "https://themainemonitor.org/2026-senate-race-retrospective/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "fa471ad640aa",
+      "title": "Augusta toddler makes the most of muddy winter weather | Photo",
+      "source": "Central Maine",
+      "section": "Legislature",
+      "published": "2026-12-30T13:32:59+00:00",
+      "url": "https://www.centralmaine.com/2026/12/30/augusta-toddler-makes-the-most-of-muddy-winter-weather-photo/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f1aeb191c657",
+      "title": "Billions Spent, Problems Remain: Maine Keeps Electing the Politicians Responsible",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-30T13:38:41+00:00",
+      "url": "https://www.themainewire.com/2026/12/billions-spent-problems-remain-maine-keeps-electing-the-politicians-responsible/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3cea96b6e90b",
+      "title": "Beyond Cuba: Portland Anti-Trump Rally Brings Revolutionary Socialists and Communists Into Monument Square",
+      "source": "The Maine Wire",
+      "section": "Land & Sea",
+      "published": "2026-12-30T13:34:49+00:00",
+      "url": "https://www.themainewire.com/2026/12/beyond-cuba-portland-anti-trump-rally-brings-revolutionary-socialists-and-communists-into-monument-square/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "633554741cad",
+      "title": "Celebrate New Year’s Eve in Gardiner, Irish fiddling in Lewiston, live music in Rumford | Get Out",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-30T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/celebrate-new-years-eve-in-gardiner-irish-fiddling-in-lewiston-live-music-in-rumford-get-out/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "79c3d6cc2a98",
+      "title": "Press Herald Toy Fund buoyed by longtime supporters, business community",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-30T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/press-herald-toy-fund-buoyed-by-longtime-supporters-business-community/",
       "also_covered_by": []
     },
     {
@@ -79,21 +133,57 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "084ad5bb61fe",
+      "title": "Looking back at Portland rock shows of the 1970s and 80s",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-30T09:10:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/30/looking-back-at-portland-rock-shows-of-the-1970s-and-80s/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e35b3aa32fdc",
+      "title": "Kittery Water District lifts some restrictions after heavy rains, shipyard improvements",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-30T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/30/kittery-water-district-lifts-some-restrictions-after-heavy-rains-shipyard-improvements/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a22601350f17",
+      "title": "What did America’s 250th anniversary teach us? | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-30T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/30/what-did-americas-250th-anniversary-teach-us-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ba493df67f2c",
+      "title": "A warning about data centers | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-30T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/30/a-warning-about-data-centers-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "8730c6d36635",
+      "title": "Requesting a follow-up on Kents Hill School | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-30T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/30/requesting-a-follow-up-on-kents-hill-school-letter/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "238591e7d8c3",
       "title": "Judge blocks key parts of Maine’s foreign election-spending ban",
       "source": "Sun Journal",
       "section": "Budget & Taxes",
       "published": "2026-12-29T17:51:34+00:00",
       "url": "https://www.sunjournal.com/2026/12/29/judge-blocks-key-parts-of-maines-foreign-election-spending-ban/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ab5bf724fcbc",
-      "title": "Flagg scores 39, posts triple-double as Mavs hold off Heat",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T04:25:06+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/flagg-scores-39-posts-triple-double-as-mavs-hold-off-heat/",
       "also_covered_by": []
     },
     {
@@ -106,39 +196,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "1465c9aafbb2",
-      "title": "Mariners slump continues with loss to Reading",
+      "dedupe_key": "ab5bf724fcbc",
+      "title": "Flagg scores 39, posts triple-double as Mavs hold off Heat",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-30T02:17:58+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/mariners-slump-continues-with-loss-to-reading/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "108f103b2332",
-      "title": "Spruce Mountain girls basketball routs Oak Hill to remain undefeated",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T02:06:04+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/spruce-mountain-girls-basketball-routs-oak-hill-to-remain-undefeated/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9f5465c49d6f",
-      "title": "Chinese Getaway Driver, 53, Gets Time Served After Guilty Plea in Baileyville Illegal Immigration Case",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-29T18:21:16+00:00",
-      "url": "https://www.themainewire.com/2026/12/chinese-getaway-driver-53-gets-time-served-after-guilty-plea-in-baileyville-illegal-immigration-case/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9a220b45c36c",
-      "title": "UMaine men’s basketball drops fifth in a row",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T01:09:45+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/umaine-mens-basketball-drops-fifth-in-a-row/",
+      "published": "2026-12-30T04:25:06+00:00",
+      "url": "https://www.centralmaine.com/2026/12/29/flagg-scores-39-posts-triple-double-as-mavs-hold-off-heat/",
       "also_covered_by": []
     },
     {
@@ -148,33 +211,6 @@
       "section": "Maine",
       "published": "2026-12-30T00:55:20+00:00",
       "url": "https://www.pressherald.com/2026/12/29/mainers-gather-to-protest-u-s-strikes-on-cuba/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "069e757240df",
-      "title": "Former Orono track standout Ruth White transfers to North Dakota",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T00:42:49+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/former-orono-track-standout-ruth-white-transfers-to-north-dakota/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b395f3090d9f",
-      "title": "Portland attorney, Bowdoin alum is a ‘Jeopardy!’ champ",
-      "source": "Sun Journal",
-      "section": "Land & Sea",
-      "published": "2026-12-29T21:27:28+00:00",
-      "url": "https://www.sunjournal.com/2026/12/29/portland-attorney-bowdoin-alum-is-a-jeopardy-champ-2/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "c24f711b1912",
-      "title": "New Hampshire tolls are doubling for Maine drivers in 2027",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-29T21:05:48+00:00",
-      "url": "https://www.sunjournal.com/2026/12/29/new-hampshire-tolls-are-doubling-for-maine-drivers-in-2027/",
       "also_covered_by": []
     },
     {
@@ -211,51 +247,6 @@
       "section": "Maine",
       "published": "2026-12-29T20:42:47+00:00",
       "url": "https://themainemonitor.org/jay-drafting-support-letter-data-center/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d6d45c2df4cf",
-      "title": "Maine’s Eeriest, Most Notorious Cult, Founded 130 Years Ago, Survived On Self-Reliance – Until It Literally Died Off",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-30T00:03:44+00:00",
-      "url": "https://www.themainewire.com/2026/12/maines-eeriest-most-notorious-cult-founded-130-years-ago-survived-on-self-reliance-until-it-literally-died-off/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7781d075d913",
-      "title": "Cyberattacks on email systems jolt Washington County operations",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-29T18:59:10+00:00",
-      "url": "https://themainemonitor.org/washington-county-cyberattacks-jolt-operations/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "98dc5c14a6ed",
-      "title": "Maine Sheriff’s Office Says People Are Entering Jail with Maggots in Infected Wounds",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-29T20:26:02+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-sheriffs-office-says-people-are-entering-jail-with-maggots-in-infected-wounds/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "19929002013f",
-      "title": "Portland therapist launches a weekly postpartum meal delivery service",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-29T15:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/29/portland-therapist-launches-a-weekly-postpartum-meal-delivery-service/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2d53787782b5",
-      "title": "Winter may be downtime for Maine gardeners, but there’s a lot still to do",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-29T14:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/29/winter-may-be-downtime-for-maine-gardeners-but-theres-a-lot-still-to-do/",
       "also_covered_by": []
     }
   ]
