@@ -1,72 +1,250 @@
 {
-  "built": "2026-12-30T15:27:11+00:00",
-  "status": "Wire updated 2026-12-30T15:27:11+00:00 · 27 events from 27 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 27,
-  "total_items": 27,
+  "built": "2026-12-30T21:36:30+00:00",
+  "status": "Wire updated 2026-12-30T21:36:30+00:00 · 28 events from 29 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 28,
+  "total_items": 29,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
     {
-      "dedupe_key": "d35c7b95415f",
-      "title": "Maine brewer Dan Kleban is Hannah Pingree’s choice to run state economic agency",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-30T15:13:43+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/politics/state-politics/maine-dan-kleban-economic-community-development-nomination/",
+      "dedupe_key": "8ec9fadf6c38",
+      "title": "Insurance companies to start covering PFAS blood tests ordered by doctors in Maine",
+      "source": "Maine Public",
+      "section": "Maine",
+      "published": "2026-12-30T20:58:30+00:00",
+      "url": "https://www.mainepublic.org/health/2026-12-30/insurance-companies-to-start-covering-pfas-blood-tests-ordered-by-doctors-in-maine",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "83f38c5e13c5",
-      "title": "University of New England offering End-of-Life Doula Certificate in Spanish",
-      "source": "Bangor Daily News",
-      "section": "Land & Sea",
-      "published": "2026-12-30T15:02:37+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/bdn-maine/university-of-new-england-offering-end-of-life-doula-certificate-in-spanish/",
+      "dedupe_key": "b3220f02daef",
+      "title": "Judge strikes down parts of Maine's foreign electioneering ban",
+      "source": "Maine Public",
+      "section": "Maine",
+      "published": "2026-12-30T16:14:15+00:00",
+      "url": "https://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8131e8536df3",
-      "title": "NH highway tolls are about to double for Mainers",
+      "dedupe_key": "ef63ba85f7db",
+      "title": "In Maine, healthcare is finding a new home: Catholic churches",
+      "source": "Bangor Daily News",
+      "section": "Health",
+      "published": "2026-12-30T21:02:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/state/state-health/maine-healthcare-catholic-churches/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3614506618d5",
+      "title": "Kingfield elects 5 to newly-formed school board",
+      "source": "Sun Journal",
+      "section": "Towns",
+      "published": "2026-12-30T17:27:52+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/kingfield-elects-5-to-newly-formed-school-board/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5ca06b3c15cc",
+      "title": "Verrill welcomes business law attorney Gorsky",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-30T14:31:55+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/business/maine-interstate-95-new-hampshire-tolls/",
+      "published": "2026-12-30T20:14:41+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/bdn-maine/verrill-welcomes-business-law-attorney-gorsky/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "5e12a3f8ac35",
-      "title": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no.",
+      "dedupe_key": "febd48cf8d23",
+      "title": "Holden-area schools hire Blue Hill superintendent ahead of Eddington school closure",
       "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-30T14:06:55+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/down-east/downeast-business/eastport-maine-underwater-data-center-opposition/",
+      "published": "2026-12-30T20:04:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/bangor/bangor-education/holden-area-schools-hire-blue-hill-superintendent-derek-perkins/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "32b2e9b2f9bb",
-      "title": "Letter: Maine should join federal scholarship tax credit program",
+      "dedupe_key": "3983668a5555",
+      "title": "Orono company buys 11-acre historic Dedham inn for $3M",
       "source": "Bangor Daily News",
-      "section": "Budget & Taxes",
-      "published": "2026-12-30T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/opinion/letters/letter-maine-should-join-federal-scholarship-tax-credit-program-joam40zk0w/",
+      "section": "Maine",
+      "published": "2026-12-30T19:53:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/hancock/hancock-business/muroff-hospitality-group-buys-lucerne-inn-dedham/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "938c66f8e7e8",
-      "title": "Maine Must Pay CMP $350,000 After Federal Judge Strikes Down Key Election Law Provisions Backed by 86% of Voters",
+      "dedupe_key": "aff24402ee03",
+      "title": "Snapchat parent company settles with Maine and other states over claims that addictive features harm children",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T19:42:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/politics/state-politics/snapchat-settlement-addictive-features/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d2e180f2dc2d",
+      "title": "Neighbors say teens, adults arrested by Lewiston police had taken over ‘vulnerable’ man’s apartment",
+      "source": "Sun Journal",
+      "section": "Courts & Crime",
+      "published": "2026-12-30T21:13:30+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/neighbors-say-teens-adults-arrested-by-lewiston-police-had-taken-over-vulnerable-mans-apartment/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "bea544951097",
+      "title": "Bipartisan Heating Bill Becomes Welfare Cluster as Augusta Steers Nearly $11 Million to Electric Discounts Regulators Just Cut",
       "source": "The Maine Wire",
       "section": "Energy",
-      "published": "2026-12-30T12:37:41+00:00",
-      "url": "https://www.themainewire.com/2026/12/maine-must-pay-cmp-350000-after-federal-judge-strikes-down-key-election-law-provisions-backed-by-86-of-voters/",
+      "published": "2026-12-30T18:32:47+00:00",
+      "url": "https://www.themainewire.com/2026/12/mills-heating-aid-bill-would-steer-nearly-11-million-to-electric-bill-discounts-regulators-just-slashed/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "da0ff00b896c",
-      "title": "Maine will receive $600K in settlement for Hyundai, Kia engine fires and failures",
+      "dedupe_key": "93d586714803",
+      "title": "Maine enrollment in federal SNAP program continues to fall",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-30T14:53:24+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/maine-will-receive-600k-in-settlement-for-hyundai-kia-engine-fires-and-failures/",
+      "published": "2026-12-30T19:50:24+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/maine-enrollment-in-federal-snap-program-continues-to-fall/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6b659a2d553a",
+      "title": "Maine’s sports story of 2026? It leads with its heart",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-30T20:54:31+00:00",
+      "url": "https://www.centralmaine.com/2026/12/30/maines-sports-story-of-2026-it-leads-with-its-heart/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a44197abcdd4",
+      "title": "Maine Beer Co. founder tapped to lead economic development agency",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-30T18:42:46+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/maine-beer-co-founder-tapped-to-lead-economic-development-agency/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d34c30fb59f9",
+      "title": "How a small Eliot farm became a colorful winter destination",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-30T20:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/30/how-a-small-eliot-farm-became-a-colorful-winter-destination/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4fa3523dccfa",
+      "title": "A proposal for an undersea data center came to a tiny Maine city. Locals are saying no.",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-30T18:10:26+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/a-proposal-for-an-undersea-data-center-came-to-a-tiny-maine-city-locals-are-saying-no/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3b6f223bf6a2",
+      "title": "Skowhegan awards $67,500 in downtown TIF funding, but tensions emerge over what projects qualify",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-30T18:18:40+00:00",
+      "url": "https://themainemonitor.org/skowhegan-awards-tif-funding-despite-tensions/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "602770c03f16",
+      "title": "Mexican Citizen, 33, Pleads Guilty to Illegal Reentry in Maine After Four Prior Removals",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-30T20:49:15+00:00",
+      "url": "https://www.themainewire.com/2026/12/mexican-citizen-33-pleads-guilty-to-illegal-reentry-in-maine-after-four-prior-removals/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "13acc5183402",
+      "title": "Lincolnville board pushes for completion of outstanding school audits",
+      "source": "The Maine Monitor",
+      "section": "Maine",
+      "published": "2026-12-30T17:52:20+00:00",
+      "url": "https://themainemonitor.org/lincolnville-pushes-school-audits-completion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7bf266eec9d1",
+      "title": "Brunswick’s migrating fish are dammed both ways | Column",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-30T17:52:12+00:00",
+      "url": "https://www.pressherald.com/2026/12/30/brunswicks-migrating-fish-are-dammed-both-ways-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e84340c53102",
+      "title": "How Mainers can make simple New Year’s resolutions to benefit the planet | Column",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-30T17:38:15+00:00",
+      "url": "https://www.pressherald.com/2026/12/30/how-mainers-can-make-simple-new-years-resolutions-to-benefit-the-planet-column/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "bc47b5208989",
+      "title": "Portland, Lewiston Somali Money Transfer Shops Face Trump Remittance Ban",
+      "source": "The Maine Wire",
+      "section": "Land & Sea",
+      "published": "2026-12-30T20:08:14+00:00",
+      "url": "https://www.themainewire.com/2026/12/portland-lewiston-somali-money-transfer-shops-face-trump-remittance-ban/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a03e299efae7",
+      "title": "Skowhegan special town meeting to decide future of clerk, treasurer positions",
+      "source": "Central Maine",
+      "section": "Towns",
+      "published": "2026-12-30T17:05:59+00:00",
+      "url": "https://www.centralmaine.com/2026/12/30/skowhegan-special-town-meeting-to-decide-future-of-clerk-treasurer-positions/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6973d1775662",
+      "title": "Varsity Maine Field Hockey Player of the Year: Sydney Brunelle, Cheverus",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-30T17:03:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/30/varsity-maine-field-hockey-player-of-the-year-sydney-brunelle-cheverus/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "Meet the 2026 Varsity Maine All-State field hockey team",
+          "url": "https://www.centralmaine.com/2026/12/30/meet-the-2026-varsity-maine-all-state-field-hockey-team/",
+          "published": "2026-12-30T16:37:00+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "0e397a7c6671",
+      "title": "Let’s give peace a chance in 2027 | Douglas Rooks",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-30T17:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/30/in-2027-lets-give-peace-a-chance-douglas-rooks/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6f7b96905fbe",
+      "title": "West Newfield man serving 50 years for death of Freeport woman",
+      "source": "Portland Press Herald",
+      "section": "Maine",
+      "published": "2026-12-30T16:43:08+00:00",
+      "url": "https://www.pressherald.com/2026/12/30/west-newfield-man-serving-50-years-for-death-of-freeport-woman/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3bfd4227f507",
+      "title": "Maine hospitality promotion Winter Weekdays returns in January",
+      "source": "Portland Press Herald",
+      "section": "Health",
+      "published": "2026-12-30T16:00:33+00:00",
+      "url": "https://www.pressherald.com/2026/12/30/maine-hospitality-promotion-winter-weekdays-returns-in-january/",
       "also_covered_by": []
     },
     {
@@ -79,174 +257,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "fa471ad640aa",
-      "title": "Augusta toddler makes the most of muddy winter weather | Photo",
-      "source": "Central Maine",
-      "section": "Legislature",
-      "published": "2026-12-30T13:32:59+00:00",
-      "url": "https://www.centralmaine.com/2026/12/30/augusta-toddler-makes-the-most-of-muddy-winter-weather-photo/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f1aeb191c657",
-      "title": "Billions Spent, Problems Remain: Maine Keeps Electing the Politicians Responsible",
-      "source": "The Maine Wire",
-      "section": "Legislature",
-      "published": "2026-12-30T13:38:41+00:00",
-      "url": "https://www.themainewire.com/2026/12/billions-spent-problems-remain-maine-keeps-electing-the-politicians-responsible/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3cea96b6e90b",
-      "title": "Beyond Cuba: Portland Anti-Trump Rally Brings Revolutionary Socialists and Communists Into Monument Square",
-      "source": "The Maine Wire",
-      "section": "Land & Sea",
-      "published": "2026-12-30T13:34:49+00:00",
-      "url": "https://www.themainewire.com/2026/12/beyond-cuba-portland-anti-trump-rally-brings-revolutionary-socialists-and-communists-into-monument-square/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "633554741cad",
-      "title": "Celebrate New Year’s Eve in Gardiner, Irish fiddling in Lewiston, live music in Rumford | Get Out",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-30T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/celebrate-new-years-eve-in-gardiner-irish-fiddling-in-lewiston-live-music-in-rumford-get-out/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "79c3d6cc2a98",
-      "title": "Press Herald Toy Fund buoyed by longtime supporters, business community",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-30T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/press-herald-toy-fund-buoyed-by-longtime-supporters-business-community/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "663c7a7ec25b",
-      "title": "Maine veterans to see biggest benefit in property tax changes",
-      "source": "Sun Journal",
-      "section": "Budget & Taxes",
-      "published": "2026-12-29T19:47:49+00:00",
-      "url": "https://www.sunjournal.com/2026/12/29/veterans-to-see-biggest-benefit-from-changes-to-maines-property-tax-exemptions/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "084ad5bb61fe",
-      "title": "Looking back at Portland rock shows of the 1970s and 80s",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-30T09:10:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/30/looking-back-at-portland-rock-shows-of-the-1970s-and-80s/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e35b3aa32fdc",
-      "title": "Kittery Water District lifts some restrictions after heavy rains, shipyard improvements",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-30T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/30/kittery-water-district-lifts-some-restrictions-after-heavy-rains-shipyard-improvements/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a22601350f17",
-      "title": "What did America’s 250th anniversary teach us? | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/30/what-did-americas-250th-anniversary-teach-us-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ba493df67f2c",
-      "title": "A warning about data centers | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/30/a-warning-about-data-centers-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8730c6d36635",
-      "title": "Requesting a follow-up on Kents Hill School | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/30/requesting-a-follow-up-on-kents-hill-school-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "238591e7d8c3",
-      "title": "Judge blocks key parts of Maine’s foreign election-spending ban",
-      "source": "Sun Journal",
-      "section": "Budget & Taxes",
-      "published": "2026-12-29T17:51:34+00:00",
-      "url": "https://www.sunjournal.com/2026/12/29/judge-blocks-key-parts-of-maines-foreign-election-spending-ban/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "d5e671bc5fee",
       "title": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services",
       "source": "The Maine Monitor",
       "section": "Budget & Taxes",
       "published": "2026-12-29T19:08:43+00:00",
       "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ab5bf724fcbc",
-      "title": "Flagg scores 39, posts triple-double as Mavs hold off Heat",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T04:25:06+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/flagg-scores-39-posts-triple-double-as-mavs-hold-off-heat/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "997050529bb9",
-      "title": "Mainers gather to protest U.S. strikes on Cuba",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-30T00:55:20+00:00",
-      "url": "https://www.pressherald.com/2026/12/29/mainers-gather-to-protest-u-s-strikes-on-cuba/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4e41166668ae",
-      "title": "Veterinary dental practice moving from Windham to Gray",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-29T22:56:33+00:00",
-      "url": "https://www.pressherald.com/2026/12/29/veterinary-dental-practice-moves-from-windham-to-gray/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4e3b5672f435",
-      "title": "South Portland and Cape Elizabeth to improve trails",
-      "source": "Portland Press Herald",
-      "section": "Land & Sea",
-      "published": "2026-12-29T21:02:17+00:00",
-      "url": "https://www.pressherald.com/2026/12/29/south-portland-and-cape-elizabeth-to-improve-trails/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "cedf7b469e01",
-      "title": "Report: Financial problems at Loring require immediate action",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-29T20:55:14+00:00",
-      "url": "https://themainemonitor.org/loring-financial-problems-report/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d180f1ab49b4",
-      "title": "Jay officials to draft letter supporting proposed data center at former Androscoggin Mill site",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-29T20:42:47+00:00",
-      "url": "https://themainemonitor.org/jay-drafting-support-letter-data-center/",
       "also_covered_by": []
     }
   ]
