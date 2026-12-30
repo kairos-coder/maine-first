@@ -1,75 +1,76 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-29/01-if-rumford-voters-approve-budget-cuts-the-oxford.png",
-      "headline": "If Rumford voters approve budget cuts, the Oxford County Sheriff\u2019s Office won\u2019t fill gaps in police services",
-      "source": "The Maine Monitor",
-      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
-      "towns": [],
-      "topics": [
-        "budget"
-      ],
-      "date": "2026-12-29",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-29/02-judge-blocks-key-parts-of-maine-s-foreign-electi.png",
-      "headline": "Judge blocks key parts of Maine\u2019s foreign election-spending ban",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/29/judge-blocks-key-parts-of-maines-foreign-election-spending-ban/",
+      "file": "cards/2026-12-30/01-judge-strikes-down-parts-of-maine-s-foreign-elec.png",
+      "headline": "Judge strikes down parts of Maine's foreign electioneering ban",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
       "towns": [],
       "topics": [],
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-29/03-chinese-getaway-driver-53-gets-time-served-after.png",
-      "headline": "Chinese Getaway Driver, 53, Gets Time Served After Guilty Plea in Baileyville Illegal Immigration Case",
-      "source": "The Maine Wire",
-      "url": "https://www.themainewire.com/2026/12/chinese-getaway-driver-53-gets-time-served-after-guilty-plea-in-baileyville-illegal-immigration-case/",
+      "file": "cards/2026-12-30/02-kingfield-elects-5-to-newly-formed-school-board.png",
+      "headline": "Kingfield elects 5 to newly-formed school board",
+      "source": "Sun Journal",
+      "url": "https://www.sunjournal.com/2026/12/30/kingfield-elects-5-to-newly-formed-school-board/",
       "towns": [],
       "topics": [
-        "immigration"
+        "school board"
       ],
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-29/04-free-community-concert-to-celebrate-40-years-of.png",
-      "headline": "Free community concert to celebrate 40 years of the Bangor Area Homeless Shelter",
+      "file": "cards/2026-12-30/03-still-no-cause-more-than-2-months-after-deadly-b.png",
+      "headline": "Still no cause more than 2 months after deadly Bangor blaze",
       "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/29/bdn-maine/free-community-concert-to-celebrate-40-years-of-the-bangor-area-homeless-shelter/",
+      "url": "https://www.bangordailynews.com/2026/12/30/bangor/bangor-police-courts/bangor-maine-cedar-street-house-fire-death-investigation-2/",
       "towns": [
         "Bangor"
       ],
-      "topics": [
-        "homeless"
-      ],
-      "date": "2026-12-29",
+      "topics": [],
+      "date": "2026-12-30",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-29/05-jackson-lab-s-mdi-childcare-center-still-closed.png",
-      "headline": "Jackson Lab\u2019s MDI childcare center still closed one year later",
+      "file": "cards/2026-12-30/04-storms-cause-flooding-inside-mdi-library.png",
+      "headline": "Storms cause flooding inside MDI library",
       "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/29/hancock/hancock-business/jackson-labs-mdi-childcare-center-still-closed-one-year-later/",
+      "url": "https://www.bangordailynews.com/2026/12/30/hancock/hancock-culture/storms-cause-flooding-inside-mdi-library/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-29/06-jay-backs-data-center-as-developers-brace-for-mo.png",
-      "headline": "Jay backs data center as developers brace for moratorium fight",
+      "file": "cards/2026-12-30/05-bipartisan-heating-bill-becomes-welfare-cluster.png",
+      "headline": "Bipartisan Heating Bill Becomes Welfare Cluster as Augusta Steers Nearly $11 Million to Electric Discounts Regulators Just Cut",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/mills-heating-aid-bill-would-steer-nearly-11-million-to-electric-bill-discounts-regulators-just-slashed/",
+      "towns": [
+        "Augusta"
+      ],
+      "topics": [
+        "electric",
+        "mill"
+      ],
+      "date": "2026-12-30",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-30/06-maine-beer-co-founder-tapped-to-lead-economic-de.png",
+      "headline": "Maine Beer Co. founder tapped to lead economic development agency",
       "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/29/jay-backs-data-center-as-developers-brace-for-moratorium-fight/",
+      "url": "https://www.sunjournal.com/2026/12/30/maine-beer-co-founder-tapped-to-lead-economic-development-agency/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-29.md"
+  "editorial_queue": "editorials/queue-2026-12-30.md"
 }

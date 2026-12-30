@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-30",
+  "generated": "2026-12-30T18:58:51+00:00",
+  "signals": {
+    "date": "2026-12-30",
+    "headlines_scanned": 28,
+    "town_hits": [
+      [
+        "Bangor",
+        1
+      ],
+      [
+        "Augusta",
+        1
+      ],
+      [
+        "Lewiston",
+        1
+      ],
+      [
+        "Portland",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "school board",
+        1
+      ],
+      [
+        "electric",
+        1
+      ],
+      [
+        "budget",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Judge strikes down parts of Maine's foreign electioneering ban",
+      "url": "https://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
+      "source": "Maine Public",
+      "published": "2026-12-30T16:14:15+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Judge strikes down parts of Maine's foreign electioneering ban\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Kingfield elects 5 to newly-formed school board",
+      "url": "https://www.sunjournal.com/2026/12/30/kingfield-elects-5-to-newly-formed-school-board/",
+      "source": "Sun Journal",
+      "published": "2026-12-30T17:27:52+00:00",
+      "towns": [],
+      "topics": [
+        "school board"
+      ],
+      "draft_post": "Kingfield elects 5 to newly-formed school board\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/30/kingfield-elects-5-to-newly-formed-school-board/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Still no cause more than 2 months after deadly Bangor blaze",
+      "url": "https://www.bangordailynews.com/2026/12/30/bangor/bangor-police-courts/bangor-maine-cedar-street-house-fire-death-investigation-2/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-30T18:45:49+00:00",
+      "towns": [
+        "Bangor"
+      ],
+      "topics": [],
+      "draft_post": "Still no cause more than 2 months after deadly Bangor blaze\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/30/bangor/bangor-police-courts/bangor-maine-cedar-street-house-fire-death-investigation-2/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Storms cause flooding inside MDI library",
+      "url": "https://www.bangordailynews.com/2026/12/30/hancock/hancock-culture/storms-cause-flooding-inside-mdi-library/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-30T18:39:25+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Storms cause flooding inside MDI library\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/30/hancock/hancock-culture/storms-cause-flooding-inside-mdi-library/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Bipartisan Heating Bill Becomes Welfare Cluster as Augusta Steers Nearly $11 Million to Electric Discounts Regulators Just Cut",
+      "url": "https://www.themainewire.com/2026/12/mills-heating-aid-bill-would-steer-nearly-11-million-to-electric-bill-discounts-regulators-just-slashed/",
+      "source": "The Maine Wire",
+      "published": "2026-12-30T18:32:47+00:00",
+      "towns": [
+        "Augusta"
+      ],
+      "topics": [
+        "electric",
+        "mill"
+      ],
+      "draft_post": "Bipartisan Heating Bill Becomes Welfare Cluster as Augusta Steers Nearly $11 Million to Electric Discounts Regulators Just Cut\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/mills-heating-aid-bill-would-steer-nearly-11-million-to-electric-bill-discounts-regulators-just-slashed/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Beer Co. founder tapped to lead economic development agency",
+      "url": "https://www.sunjournal.com/2026/12/30/maine-beer-co-founder-tapped-to-lead-economic-development-agency/",
+      "source": "Sun Journal",
+      "published": "2026-12-30T18:42:46+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine Beer Co. founder tapped to lead economic development agency\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/30/maine-beer-co-founder-tapped-to-lead-economic-development-agency/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Skowhegan awards $67,500 in downtown TIF funding, but tensions emerge over what projects qualify",
+      "url": "https://themainemonitor.org/skowhegan-awards-tif-funding-despite-tensions/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-30T18:18:40+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Skowhegan awards $67,500 in downtown TIF funding, but tensions emerge over what projects qualify\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/skowhegan-awards-tif-funding-despite-tensions/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Lincolnville board pushes for completion of outstanding school audits",
+      "url": "https://themainemonitor.org/lincolnville-pushes-school-audits-completion/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-30T17:52:20+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Lincolnville board pushes for completion of outstanding school audits\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/lincolnville-pushes-school-audits-completion/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Skowhegan special town meeting to decide future of clerk, treasurer positions",
+      "url": "https://www.centralmaine.com/2026/12/30/skowhegan-special-town-meeting-to-decide-future-of-clerk-treasurer-positions/",
+      "source": "Central Maine",
+      "published": "2026-12-30T17:05:59+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Skowhegan special town meeting to decide future of clerk, treasurer positions\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/30/skowhegan-special-town-meeting-to-decide-future-of-clerk-treasurer-positions/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Varsity Maine Field Hockey Player of the Year: Sydney Brunelle, Cheverus",
+      "url": "https://www.centralmaine.com/2026/12/30/varsity-maine-field-hockey-player-of-the-year-sydney-brunelle-cheverus/",
+      "source": "Central Maine",
+      "published": "2026-12-30T17:03:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Varsity Maine Field Hockey Player of the Year: Sydney Brunelle, Cheverus\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/30/varsity-maine-field-hockey-player-of-the-year-sydney-brunelle-cheverus/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "West Newfield man serving 50 years for death of Freeport woman",
+      "url": "https://www.pressherald.com/2026/12/30/west-newfield-man-serving-50-years-for-death-of-freeport-woman/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-30T16:43:08+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "West Newfield man serving 50 years for death of Freeport woman\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/30/west-newfield-man-serving-50-years-for-death-of-freeport-woman/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "High-risk Drug Raid at Saco Home Results in Four Arrests and 19 People Detained",
+      "url": "https://www.themainewire.com/2026/12/high-risk-drug-raid-at-saco-home-results-in-four-arrests-and-19-people-detained/",
+      "source": "The Maine Wire",
+      "published": "2026-12-30T18:33:55+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "High-risk Drug Raid at Saco Home Results in Four Arrests and 19 People Detained\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/high-risk-drug-raid-at-saco-home-results-in-four-arrests-and-19-people-detained/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
