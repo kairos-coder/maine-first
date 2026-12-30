@@ -1,11 +1,20 @@
 {
-  "built": "2026-12-30T00:11:56+00:00",
-  "status": "Wire updated 2026-12-30T00:11:56+00:00 · 28 events from 28 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-30T07:00:39+00:00",
+  "status": "Wire updated 2026-12-30T07:00:39+00:00 · 28 events from 28 items · 0 pending link check · curated by hand and by rule",
   "total_events": 28,
   "total_items": 28,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "32b2e9b2f9bb",
+      "title": "Letter: Maine should join federal scholarship tax credit program",
+      "source": "Bangor Daily News",
+      "section": "Budget & Taxes",
+      "published": "2026-12-30T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/opinion/letters/letter-maine-should-join-federal-scholarship-tax-credit-program-joam40zk0w/",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "580e79f844b5",
       "title": "Study details outlook for geothermal energy in Maine",
@@ -13,6 +22,51 @@
       "section": "Energy",
       "published": "2026-12-27T10:00:00+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-27/for-sun-12-27-study-details-outlook-for-geothermal-energy-in-maine",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2532f64949a4",
+      "title": "Midcoast wells test high for PFAS contamination",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/midcoast/midcoast-environment/midcoast-wells-test-high-for-pfas-contamination/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1574fe78af14",
+      "title": "Belfast will celebrate New Year’s Eve with local bands and annual bonfire",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/midcoast/midcoast-culture/belfast-new-years-eve-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0a0e411a7308",
+      "title": "Presque Isle bakery runs on rare nonprofit model",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/aroostook/aroostook-business/maple-bucket-nonprofit-bakery-presque-isle-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a7b255adebc9",
+      "title": "Here’s what Penobscot County did with $30M in COVID relief",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/penobscot/penobscot-government/how-penobscot-county-spent-covid-relief-money-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "383d9a924c01",
+      "title": "Let’s knit nests for baby birds | Sun Spots",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-30T05:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/lets-knit-nests-for-baby-birds-sun-spots/",
       "also_covered_by": []
     },
     {
@@ -25,21 +79,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8b21db16ec4e",
-      "title": "Houlton goes back to court for allegedly withholding public records",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2026-12-29T23:20:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/29/aroostook/aroostook-police-courts/houlton-lawsuit-withholding-public-records-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "238591e7d8c3",
       "title": "Judge blocks key parts of Maine’s foreign election-spending ban",
       "source": "Sun Journal",
       "section": "Budget & Taxes",
       "published": "2026-12-29T17:51:34+00:00",
       "url": "https://www.sunjournal.com/2026/12/29/judge-blocks-key-parts-of-maines-foreign-election-spending-ban/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ab5bf724fcbc",
+      "title": "Flagg scores 39, posts triple-double as Mavs hold off Heat",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-30T04:25:06+00:00",
+      "url": "https://www.centralmaine.com/2026/12/29/flagg-scores-39-posts-triple-double-as-mavs-hold-off-heat/",
       "also_covered_by": []
     },
     {
@@ -52,39 +106,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e15b926cdea2",
-      "title": "Submerged schooner latest among historic Maine vessels with sad chapters",
-      "source": "Bangor Daily News",
+      "dedupe_key": "1465c9aafbb2",
+      "title": "Mariners slump continues with loss to Reading",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-29T22:37:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/29/midcoast/midcoast-culture/submerged-schooner-latest-among-historic-maine-vessels-with-sad-chapters/",
+      "published": "2026-12-30T02:17:58+00:00",
+      "url": "https://www.centralmaine.com/2026/12/29/mariners-slump-continues-with-loss-to-reading/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "02db038cfb7c",
-      "title": "Maine will get $600K in settlement with Hyundai and Kia over spontaneous engine fires",
-      "source": "Bangor Daily News",
+      "dedupe_key": "108f103b2332",
+      "title": "Spruce Mountain girls basketball routs Oak Hill to remain undefeated",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-29T22:19:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/29/state/state-police-courts/maine-settlement-hyundai-kia-engine-fires/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "4108191a75d1",
-      "title": "The hard line on softwood lumber: How NH and Canada arrived at a timber divide",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-29T21:25:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/29/new-england/new-hampshire/how-nh-and-canada-arrived-at-a-timber-divide/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5b19fb7365ff",
-      "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-29T21:02:08+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/29/nation/judge-president-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street/",
+      "published": "2026-12-30T02:06:04+00:00",
+      "url": "https://www.centralmaine.com/2026/12/29/spruce-mountain-girls-basketball-routs-oak-hill-to-remain-undefeated/",
       "also_covered_by": []
     },
     {
@@ -97,21 +133,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "5cd25d1e75e3",
-      "title": "High schools Tuesday: Valley girls basketball stays undefeated",
+      "dedupe_key": "9a220b45c36c",
+      "title": "UMaine men’s basketball drops fifth in a row",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-29T23:40:14+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/high-schools-tuesday-valley-girls-basketball-stays-undefeated-2/",
+      "published": "2026-12-30T01:09:45+00:00",
+      "url": "https://www.centralmaine.com/2026/12/29/umaine-mens-basketball-drops-fifth-in-a-row/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4e41166668ae",
-      "title": "Veterinary dental practice moving from Windham to Gray",
+      "dedupe_key": "997050529bb9",
+      "title": "Mainers gather to protest U.S. strikes on Cuba",
       "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-29T22:56:33+00:00",
-      "url": "https://www.pressherald.com/2026/12/29/veterinary-dental-practice-moves-from-windham-to-gray/",
+      "published": "2026-12-30T00:55:20+00:00",
+      "url": "https://www.pressherald.com/2026/12/29/mainers-gather-to-protest-u-s-strikes-on-cuba/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "069e757240df",
+      "title": "Former Orono track standout Ruth White transfers to North Dakota",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-30T00:42:49+00:00",
+      "url": "https://www.centralmaine.com/2026/12/29/former-orono-track-standout-ruth-white-transfers-to-north-dakota/",
       "also_covered_by": []
     },
     {
@@ -133,21 +178,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f543d0cb0a31",
-      "title": "Lisbon community rallies for contractor after theft of trailer",
-      "source": "Sun Journal",
+      "dedupe_key": "4e41166668ae",
+      "title": "Veterinary dental practice moving from Windham to Gray",
+      "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-29T21:02:01+00:00",
-      "url": "https://www.sunjournal.com/2026/12/29/community-rallies-after-trailer-stolen-from-lisbon-construction-site/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d6d45c2df4cf",
-      "title": "Maine’s Eeriest, Most Notorious Cult, Founded 130 Years Ago, Survived On Self-Reliance – Until It Literally Died Off",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-30T00:03:44+00:00",
-      "url": "https://www.themainewire.com/2026/12/maines-eeriest-most-notorious-cult-founded-130-years-ago-survived-on-self-reliance-until-it-literally-died-off/",
+      "published": "2026-12-29T22:56:33+00:00",
+      "url": "https://www.pressherald.com/2026/12/29/veterinary-dental-practice-moves-from-windham-to-gray/",
       "also_covered_by": []
     },
     {
@@ -178,39 +214,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4566f77286d3",
-      "title": "Edward Little boys hockey turns back Cony co-op",
-      "source": "Central Maine",
+      "dedupe_key": "d6d45c2df4cf",
+      "title": "Maine’s Eeriest, Most Notorious Cult, Founded 130 Years Ago, Survived On Self-Reliance – Until It Literally Died Off",
+      "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-29T20:03:12+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/edward-little-boys-hockey-turns-back-cony-co-op/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ffa4bc799576",
-      "title": "Hearts of Pine bolster midfield with signing of Bailey Sparks",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-29T19:28:50+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/hearts-of-pine-bolster-midfield-with-signing-of-bailey-sparks/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e24dbaf9d0ce",
-      "title": "Palmyra killing accomplice, witness gets further delay in sentencing",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-29T19:23:30+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/palmyra-killing-accomplice-witness-gets-further-delay-in-sentencing/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "239e9c318c5c",
-      "title": "Clock is ticking on a huge opportunity to help Maine students and families | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-29T19:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/29/clock-is-ticking-on-a-huge-opportunity-to-help-maine-students-and-families-opinion/",
+      "published": "2026-12-30T00:03:44+00:00",
+      "url": "https://www.themainewire.com/2026/12/maines-eeriest-most-notorious-cult-founded-130-years-ago-survived-on-self-reliance-until-it-literally-died-off/",
       "also_covered_by": []
     },
     {
@@ -247,15 +256,6 @@
       "section": "Maine",
       "published": "2026-12-29T14:00:00+00:00",
       "url": "https://www.pressherald.com/2026/12/29/winter-may-be-downtime-for-maine-gardeners-but-theres-a-lot-still-to-do/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "dbea14db9d58",
-      "title": "Coast Guard makes dramatic rescue but historic schooner sinks off Maine",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-29T13:26:18+00:00",
-      "url": "https://www.pressherald.com/2026/12/29/3-people-2-dogs-rescued-off-rockland-after-historic-sailboat-runs-aground-in-storm/",
       "also_covered_by": []
     }
   ]
