@@ -1,11 +1,20 @@
 {
-  "built": "2026-12-30T21:36:30+00:00",
-  "status": "Wire updated 2026-12-30T21:36:30+00:00 · 28 events from 29 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 28,
-  "total_items": 29,
+  "built": "2026-12-31T02:15:04+00:00",
+  "status": "Wire updated 2026-12-31T02:15:04+00:00 · 29 events from 30 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 29,
+  "total_items": 30,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "bb673ba54b36",
+      "title": "New Maine electric rates go into effect Jan. 1",
+      "source": "Maine Public",
+      "section": "Energy",
+      "published": "2026-12-30T22:43:40+00:00",
+      "url": "https://www.mainepublic.org/climate/2026-12-30/new-maine-electric-rates-go-into-effect-jan-1",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "8ec9fadf6c38",
       "title": "Insurance companies to start covering PFAS blood tests ordered by doctors in Maine",
@@ -25,12 +34,64 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ef63ba85f7db",
-      "title": "In Maine, healthcare is finding a new home: Catholic churches",
+      "dedupe_key": "e6010f002567",
+      "title": "Man accidentally shoots himself in Portland’s Monument Square",
       "source": "Bangor Daily News",
-      "section": "Health",
-      "published": "2026-12-30T21:02:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/state/state-health/maine-healthcare-catholic-churches/",
+      "section": "Land & Sea",
+      "published": "2026-12-31T01:14:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/portland/portland-police-courts/man-accidentally-shoots-himself-portland/",
+      "also_covered_by": [
+        {
+          "source": "Portland Press Herald",
+          "title": "Portland police seek witnesses to accidental shooting in Monument Square",
+          "url": "https://www.pressherald.com/2026/12/30/portland-police-seek-witnesses-to-accidental-shooting-in-monument-square/",
+          "published": "2026-12-31T00:54:54+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "abccf067736a",
+      "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+      "source": "Bangor Daily News",
+      "section": "Energy",
+      "published": "2026-12-30T23:49:21+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/nation/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d8b7b1dcf1de",
+      "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T23:11:33+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/nation/judge-allows-planning-commission-meeting-to-move-forward-to-approve-trump-supported-projects/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "099c72998491",
+      "title": "Ms. Rachel sued by former business partners",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-31T00:32:22+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/ms-rachel-sued-by-former-business-partners/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cac1a0cc2198",
+      "title": "Maine native Ms. Rachel accused of cutting ex-partners out of ‘Songs for Littles’",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T22:29:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/bangor/bangor-police-courts/ms-rachel-funfit-lawsuit-songs-for-littles/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0062594e46c5",
+      "title": "Maine’s ‘ghost gun’ ban and other new laws taking effect in US states",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-30T21:54:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/30/politics/state-politics/maine-ghost-gun-ban-new-laws-in-us-states-joam40zk0w/",
       "also_covered_by": []
     },
     {
@@ -43,39 +104,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "5ca06b3c15cc",
-      "title": "Verrill welcomes business law attorney Gorsky",
-      "source": "Bangor Daily News",
+      "dedupe_key": "4ffd1f1143ff",
+      "title": "Thornton boys basketball pulls away from Falmouth, stays unbeaten",
+      "source": "Portland Press Herald",
       "section": "Maine",
-      "published": "2026-12-30T20:14:41+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/bdn-maine/verrill-welcomes-business-law-attorney-gorsky/",
+      "published": "2026-12-31T00:35:08+00:00",
+      "url": "https://www.pressherald.com/2026/12/30/thornton-boys-basketball-pulls-away-from-falmouth-stays-unbeaten/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "febd48cf8d23",
-      "title": "Holden-area schools hire Blue Hill superintendent ahead of Eddington school closure",
-      "source": "Bangor Daily News",
+      "dedupe_key": "4c5f29aea23b",
+      "title": "Lewiston boys basketball downs Skowhegan in A North clash",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-30T20:04:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/bangor/bangor-education/holden-area-schools-hire-blue-hill-superintendent-derek-perkins/",
+      "published": "2026-12-31T00:06:49+00:00",
+      "url": "https://www.centralmaine.com/2026/12/30/lewiston-boys-basketball-downs-skowhegan-in-a-north-clash/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "3983668a5555",
-      "title": "Orono company buys 11-acre historic Dedham inn for $3M",
-      "source": "Bangor Daily News",
+      "dedupe_key": "909b8af9bd12",
+      "title": "3 takeaways from Maine lawmakers’ emergency heating aid work session",
+      "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-30T19:53:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/hancock/hancock-business/muroff-hospitality-group-buys-lucerne-inn-dedham/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "aff24402ee03",
-      "title": "Snapchat parent company settles with Maine and other states over claims that addictive features harm children",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-30T19:42:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/politics/state-politics/snapchat-settlement-addictive-features/",
+      "published": "2026-12-30T22:19:59+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/3-takeaways-from-maine-lawmakers-emergency-heating-aid-work-session/",
       "also_covered_by": []
     },
     {
@@ -115,12 +167,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a44197abcdd4",
-      "title": "Maine Beer Co. founder tapped to lead economic development agency",
-      "source": "Sun Journal",
+      "dedupe_key": "50006f428ad2",
+      "title": "Three Juveniles Already on Conditions of Release Detained in Lewiston Drug and Gun Investigation",
+      "source": "The Maine Wire",
       "section": "Maine",
-      "published": "2026-12-30T18:42:46+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/maine-beer-co-founder-tapped-to-lead-economic-development-agency/",
+      "published": "2026-12-30T23:08:31+00:00",
+      "url": "https://www.themainewire.com/2026/12/three-juveniles-already-on-conditions-of-release-detained-in-lewiston-drug-and-gun-investigation/",
       "also_covered_by": []
     },
     {
@@ -133,30 +185,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4fa3523dccfa",
-      "title": "A proposal for an undersea data center came to a tiny Maine city. Locals are saying no.",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-30T18:10:26+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/a-proposal-for-an-undersea-data-center-came-to-a-tiny-maine-city-locals-are-saying-no/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "3b6f223bf6a2",
       "title": "Skowhegan awards $67,500 in downtown TIF funding, but tensions emerge over what projects qualify",
       "source": "The Maine Monitor",
       "section": "Towns",
       "published": "2026-12-30T18:18:40+00:00",
       "url": "https://themainemonitor.org/skowhegan-awards-tif-funding-despite-tensions/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "602770c03f16",
-      "title": "Mexican Citizen, 33, Pleads Guilty to Illegal Reentry in Maine After Four Prior Removals",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-30T20:49:15+00:00",
-      "url": "https://www.themainewire.com/2026/12/mexican-citizen-33-pleads-guilty-to-illegal-reentry-in-maine-after-four-prior-removals/",
       "also_covered_by": []
     },
     {
@@ -187,12 +221,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "bc47b5208989",
-      "title": "Portland, Lewiston Somali Money Transfer Shops Face Trump Remittance Ban",
+      "dedupe_key": "602770c03f16",
+      "title": "Mexican Citizen, 33, Pleads Guilty to Illegal Reentry in Maine After Four Prior Removals",
       "source": "The Maine Wire",
-      "section": "Land & Sea",
-      "published": "2026-12-30T20:08:14+00:00",
-      "url": "https://www.themainewire.com/2026/12/portland-lewiston-somali-money-transfer-shops-face-trump-remittance-ban/",
+      "section": "Maine",
+      "published": "2026-12-30T20:49:15+00:00",
+      "url": "https://www.themainewire.com/2026/12/mexican-citizen-33-pleads-guilty-to-illegal-reentry-in-maine-after-four-prior-removals/",
       "also_covered_by": []
     },
     {
@@ -211,14 +245,7 @@
       "section": "Maine",
       "published": "2026-12-30T17:03:00+00:00",
       "url": "https://www.centralmaine.com/2026/12/30/varsity-maine-field-hockey-player-of-the-year-sydney-brunelle-cheverus/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "Meet the 2026 Varsity Maine All-State field hockey team",
-          "url": "https://www.centralmaine.com/2026/12/30/meet-the-2026-varsity-maine-all-state-field-hockey-team/",
-          "published": "2026-12-30T16:37:00+00:00"
-        }
-      ]
+      "also_covered_by": []
     },
     {
       "dedupe_key": "0e397a7c6671",
@@ -230,21 +257,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6f7b96905fbe",
-      "title": "West Newfield man serving 50 years for death of Freeport woman",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-30T16:43:08+00:00",
-      "url": "https://www.pressherald.com/2026/12/30/west-newfield-man-serving-50-years-for-death-of-freeport-woman/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3bfd4227f507",
-      "title": "Maine hospitality promotion Winter Weekdays returns in January",
-      "source": "Portland Press Herald",
-      "section": "Health",
-      "published": "2026-12-30T16:00:33+00:00",
-      "url": "https://www.pressherald.com/2026/12/30/maine-hospitality-promotion-winter-weekdays-returns-in-january/",
+      "dedupe_key": "d5e671bc5fee",
+      "title": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-29T19:08:43+00:00",
+      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
       "also_covered_by": []
     },
     {
@@ -254,15 +272,6 @@
       "section": "Legislature",
       "published": "2026-12-30T14:00:00+00:00",
       "url": "https://themainemonitor.org/2026-senate-race-retrospective/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d5e671bc5fee",
-      "title": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-29T19:08:43+00:00",
-      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
       "also_covered_by": []
     }
   ]
