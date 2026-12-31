@@ -1,76 +1,74 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "status": "awaiting_tap",
   "cards": [
     {
-      "file": "cards/2026-12-30/01-judge-strikes-down-parts-of-maine-s-foreign-elec.png",
-      "headline": "Judge strikes down parts of Maine's foreign electioneering ban",
+      "file": "cards/2026-12-31/01-new-maine-electric-rates-go-into-effect-jan-1.png",
+      "headline": "New Maine electric rates go into effect Jan. 1",
       "source": "Maine Public",
-      "url": "https://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
+      "url": "https://www.mainepublic.org/climate/2026-12-30/new-maine-electric-rates-go-into-effect-jan-1",
       "towns": [],
-      "topics": [],
-      "date": "2026-12-30",
+      "topics": [
+        "electric"
+      ],
+      "date": "2026-12-31",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-30/02-kingfield-elects-5-to-newly-formed-school-board.png",
-      "headline": "Kingfield elects 5 to newly-formed school board",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/30/kingfield-elects-5-to-newly-formed-school-board/",
+      "file": "cards/2026-12-31/02-trump-makes-it-official-executive-order-bans-mon.png",
+      "headline": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
+      "source": "The Maine Wire",
+      "url": "https://www.themainewire.com/2026/12/trump-makes-it-official-executive-order-bans-money-transfers-to-somalia-as-mainecare-fraud-questions-mount/",
+      "towns": [],
+      "topics": [
+        "MaineCare",
+        "fraud"
+      ],
+      "date": "2026-12-31",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-31/03-insurance-companies-to-start-covering-pfas-blood.png",
+      "headline": "Insurance companies to start covering PFAS blood tests ordered by doctors in Maine",
+      "source": "Maine Public",
+      "url": "https://www.mainepublic.org/health/2026-12-30/insurance-companies-to-start-covering-pfas-blood-tests-ordered-by-doctors-in-maine",
+      "towns": [],
+      "topics": [],
+      "date": "2026-12-31",
+      "status": "awaiting_tap"
+    },
+    {
+      "file": "cards/2026-12-31/04-rsu-73-sees-modest-progress-on-several-issues-as.png",
+      "headline": "RSU 73 sees modest progress on several issues, as voters sought fresh leadership on school board",
+      "source": "The Maine Monitor",
+      "url": "https://themainemonitor.org/rsu73-modest-progress-several-issues/",
       "towns": [],
       "topics": [
         "school board"
       ],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-30/03-still-no-cause-more-than-2-months-after-deadly-b.png",
-      "headline": "Still no cause more than 2 months after deadly Bangor blaze",
+      "file": "cards/2026-12-31/05-maine-workers-compensation-board-veteran-tapped.png",
+      "headline": "Maine Workers\u2019 Compensation Board veteran tapped to be its next leader",
       "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/30/bangor/bangor-police-courts/bangor-maine-cedar-street-house-fire-death-investigation-2/",
-      "towns": [
-        "Bangor"
-      ],
-      "topics": [],
-      "date": "2026-12-30",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-30/04-storms-cause-flooding-inside-mdi-library.png",
-      "headline": "Storms cause flooding inside MDI library",
-      "source": "Bangor Daily News",
-      "url": "https://www.bangordailynews.com/2026/12/30/hancock/hancock-culture/storms-cause-flooding-inside-mdi-library/",
+      "url": "https://www.bangordailynews.com/2026/12/31/politics/state-politics/hannah-pingree-maine-workers-compensation-board-nomination-seanna-crasnick/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "awaiting_tap"
     },
     {
-      "file": "cards/2026-12-30/05-bipartisan-heating-bill-becomes-welfare-cluster.png",
-      "headline": "Bipartisan Heating Bill Becomes Welfare Cluster as Augusta Steers Nearly $11 Million to Electric Discounts Regulators Just Cut",
-      "source": "The Maine Wire",
-      "url": "https://www.themainewire.com/2026/12/mills-heating-aid-bill-would-steer-nearly-11-million-to-electric-bill-discounts-regulators-just-slashed/",
-      "towns": [
-        "Augusta"
-      ],
-      "topics": [
-        "electric",
-        "mill"
-      ],
-      "date": "2026-12-30",
-      "status": "awaiting_tap"
-    },
-    {
-      "file": "cards/2026-12-30/06-maine-beer-co-founder-tapped-to-lead-economic-de.png",
-      "headline": "Maine Beer Co. founder tapped to lead economic development agency",
-      "source": "Sun Journal",
-      "url": "https://www.sunjournal.com/2026/12/30/maine-beer-co-founder-tapped-to-lead-economic-development-agency/",
+      "file": "cards/2026-12-31/06-hannah-pingree-names-her-pick-for-maine-s-next-l.png",
+      "headline": "Hannah Pingree names her pick for Maine\u2019s next labor commissioner",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/31/politics/state-politics/maine-hannah-pingree-labor-commissioner-nomination-ben-grant/",
       "towns": [],
       "topics": [],
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "awaiting_tap"
     }
   ],
-  "editorial_queue": "editorials/queue-2026-12-30.md"
+  "editorial_queue": "editorials/queue-2026-12-31.md"
 }

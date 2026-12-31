@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-31T19:27:42+00:00",
+  "signals": {
+    "date": "2026-12-31",
+    "headlines_scanned": 30,
+    "town_hits": [
+      [
+        "Camden",
+        1
+      ],
+      [
+        "Auburn",
+        1
+      ],
+      [
+        "Waterville",
+        1
+      ],
+      [
+        "Lewiston",
+        1
+      ]
+    ],
+    "topic_hits": [
+      [
+        "electric",
+        1
+      ],
+      [
+        "MaineCare",
+        1
+      ],
+      [
+        "fraud",
+        1
+      ],
+      [
+        "school board",
+        1
+      ],
+      [
+        "tax",
+        1
+      ],
+      [
+        "budget",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "New Maine electric rates go into effect Jan. 1",
+      "url": "https://www.mainepublic.org/climate/2026-12-30/new-maine-electric-rates-go-into-effect-jan-1",
+      "source": "Maine Public",
+      "published": "2026-12-30T22:43:40+00:00",
+      "towns": [],
+      "topics": [
+        "electric"
+      ],
+      "draft_post": "New Maine electric rates go into effect Jan. 1\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/climate/2026-12-30/new-maine-electric-rates-go-into-effect-jan-1",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
+      "url": "https://www.themainewire.com/2026/12/trump-makes-it-official-executive-order-bans-money-transfers-to-somalia-as-mainecare-fraud-questions-mount/",
+      "source": "The Maine Wire",
+      "published": "2026-12-31T14:54:32+00:00",
+      "towns": [],
+      "topics": [
+        "MaineCare",
+        "fraud"
+      ],
+      "draft_post": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2026/12/trump-makes-it-official-executive-order-bans-money-transfers-to-somalia-as-mainecare-fraud-questions-mount/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Insurance companies to start covering PFAS blood tests ordered by doctors in Maine",
+      "url": "https://www.mainepublic.org/health/2026-12-30/insurance-companies-to-start-covering-pfas-blood-tests-ordered-by-doctors-in-maine",
+      "source": "Maine Public",
+      "published": "2026-12-30T20:58:30+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Insurance companies to start covering PFAS blood tests ordered by doctors in Maine\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/health/2026-12-30/insurance-companies-to-start-covering-pfas-blood-tests-ordered-by-doctors-in-maine",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "RSU 73 sees modest progress on several issues, as voters sought fresh leadership on school board",
+      "url": "https://themainemonitor.org/rsu73-modest-progress-several-issues/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-31T17:14:22+00:00",
+      "towns": [],
+      "topics": [
+        "school board"
+      ],
+      "draft_post": "RSU 73 sees modest progress on several issues, as voters sought fresh leadership on school board\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/rsu73-modest-progress-several-issues/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Workers’ Compensation Board veteran tapped to be its next leader",
+      "url": "https://www.bangordailynews.com/2026/12/31/politics/state-politics/hannah-pingree-maine-workers-compensation-board-nomination-seanna-crasnick/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-31T18:47:04+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine Workers’ Compensation Board veteran tapped to be its next leader\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/31/politics/state-politics/hannah-pingree-maine-workers-compensation-board-nomination-seanna-crasnick/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Hannah Pingree names her pick for Maine’s next labor commissioner",
+      "url": "https://www.bangordailynews.com/2026/12/31/politics/state-politics/maine-hannah-pingree-labor-commissioner-nomination-ben-grant/",
+      "source": "Bangor Daily News",
+      "published": "2026-12-31T18:28:56+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Hannah Pingree names her pick for Maine’s next labor commissioner\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2026/12/31/politics/state-politics/maine-hannah-pingree-labor-commissioner-nomination-ben-grant/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "What you need to know to hike Mount Washington safely during the winter",
+      "url": "https://www.sunjournal.com/2026/12/31/what-you-need-to-know-to-hike-mount-washington-safely-during-the-winter/",
+      "source": "Sun Journal",
+      "published": "2026-12-31T18:27:58+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "What you need to know to hike Mount Washington safely during the winter\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/31/what-you-need-to-know-to-hike-mount-washington-safely-during-the-winter/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Auburn man sentenced to 6 years for shooting, stabbing 3 men",
+      "url": "https://www.sunjournal.com/2026/12/31/auburn-man-sentenced-following-smith-street-shooting/",
+      "source": "Sun Journal",
+      "published": "2026-12-31T16:35:25+00:00",
+      "towns": [
+        "Auburn"
+      ],
+      "topics": [],
+      "draft_post": "Auburn man sentenced to 6 years for shooting, stabbing 3 men\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2026/12/31/auburn-man-sentenced-following-smith-street-shooting/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Windham mother calls for stronger anti-bullying polices in school district",
+      "url": "https://www.pressherald.com/2026/12/31/windham-mother-calls-for-stronger-anti-bullying-polices-in-school-district/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-31T17:32:46+00:00",
+      "towns": [],
+      "topics": [
+        "wind"
+      ],
+      "draft_post": "Windham mother calls for stronger anti-bullying polices in school district\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/31/windham-mother-calls-for-stronger-anti-bullying-polices-in-school-district/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Some South Berwick residents could get property tax assistance — if the town can afford it",
+      "url": "https://www.pressherald.com/2026/12/31/some-south-berwick-residents-could-soon-get-property-tax-assistance-if-the-town-can-afford-it/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-31T09:00:00+00:00",
+      "towns": [],
+      "topics": [
+        "tax"
+      ],
+      "draft_post": "Some South Berwick residents could get property tax assistance — if the town can afford it\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/31/some-south-berwick-residents-could-soon-get-property-tax-assistance-if-the-town-can-afford-it/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "America should be bigger than the ‘Don-roe Doctrine’ | Opinion",
+      "url": "https://www.centralmaine.com/2026/12/31/america-should-be-bigger-than-the-don-roe-doctrine-opinion/",
+      "source": "Central Maine",
+      "published": "2026-12-31T17:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "America should be bigger than the ‘Don-roe Doctrine’ | Opinion\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/31/america-should-be-bigger-than-the-don-roe-doctrine-opinion/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Peace on Earth begins with leadership | Letter",
+      "url": "https://www.centralmaine.com/2026/12/31/peace-on-earth-begins-with-leadership-letter/",
+      "source": "Central Maine",
+      "published": "2026-12-31T16:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Peace on Earth begins with leadership | Letter\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2026/12/31/peace-on-earth-begins-with-leadership-letter/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
