@@ -1,6 +1,6 @@
 {
-  "built": "2026-12-31T02:15:04+00:00",
-  "status": "Wire updated 2026-12-31T02:15:04+00:00 · 29 events from 30 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-31T09:44:14+00:00",
+  "status": "Wire updated 2026-12-31T09:44:14+00:00 · 29 events from 30 items · 0 pending link check · curated by hand and by rule",
   "total_events": 29,
   "total_items": 30,
   "pending": 0,
@@ -34,73 +34,163 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "e6010f002567",
-      "title": "Man accidentally shoots himself in Portland’s Monument Square",
+      "dedupe_key": "a87ce915dbe3",
+      "title": "Some South Berwick residents could get property tax assistance — if the town can afford it",
+      "source": "Portland Press Herald",
+      "section": "Budget & Taxes",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/31/some-south-berwick-residents-could-soon-get-property-tax-assistance-if-the-town-can-afford-it/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "aca8219ded69",
+      "title": "Judge refuses to toss veteran’s discrimination lawsuit against Gouldsboro police",
       "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-31T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/bangor/bangor-police-courts/discrimination-lawsuit-gouldsboro-police-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "4be3530d4d09",
+      "title": "Heavily armed police secure Sydney’s biggest New Year’s Eve fireworks",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2026-12-31T08:12:06+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/nation/heavily-armed-police-secure-sydneys-biggest-new-years-eve-fireworks/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b45d0baa010d",
+      "title": "Greenwood to vote on data center moratorium",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/31/greenwood-to-vote-on-data-center-moratorium/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b00398f4486c",
+      "title": "Inauguration for new Lewiston city officials takes place Monday at Clarion Hotel",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/31/inauguration-for-new-lewiston-city-officials-takes-place-monday-at-clarion-hotel/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7c33d62e86b5",
+      "title": "Finding a new cash crop: Agritourism helps Maine farmers boost income",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/31/finding-a-new-cash-crop-agritourism-helps-maine-farmers-boost-income/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a374be76f251",
+      "title": "Trump’s plan to paint D.C. landmark targets Maine granite",
+      "source": "Sun Journal",
       "section": "Land & Sea",
-      "published": "2026-12-31T01:14:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/portland/portland-police-courts/man-accidentally-shoots-himself-portland/",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/31/trumps-plan-to-paint-d-c-landmark-targets-maine-granite/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3897de01db06",
+      "title": "Oxford Hills schools starting 2027 with no resource officers",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/31/oxford-hills-schools-starting-2027-with-no-resource-officers/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6e1f6a93c4f3",
+      "title": "The phone call that sent 750 boxes of Susan Collins’ records to Colby College",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-31T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/phone-call-susan-collins-records-to-colby-college-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "bc26d4bd4528",
+      "title": "Newcomer Malachi McKinnon counting down the minutes to UMaine men’s hockey debut",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-31T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/sports/college-ice-hockey/umaine-mens-hockey-malachi-mckinnon-debut-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "1877c2cd4705",
+      "title": "How a small southern Maine farm became a colorful winter destination",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-31T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/york/york-culture/sandy-hill-farm-maine-colorful-winter-destination-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "48490fb87649",
+      "title": "A look back at some notable Mainers who left us this year | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/a-look-back-at-some-notable-mainers-who-left-us-this-year-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ba2effec2c00",
+      "title": "Federal order on Kennebec River dams was no ‘defeat’ | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/federal-order-on-kennebec-dams-was-no-defeat-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "68c28ed37f1d",
+      "title": "It’s Groundhog Day in Cuba | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/its-groundhog-day-in-cuba-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b7b6398f43df",
+      "title": "Trump’s war on Somali community is still raging | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/trumps-war-on-somali-community-is-still-raging-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "96b18b68aa89",
+      "title": "Central Maine in 2026: A look back at our top stories",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/central-maine-in-2026-a-look-back-at-our-top-stories/",
       "also_covered_by": [
         {
-          "source": "Portland Press Herald",
-          "title": "Portland police seek witnesses to accidental shooting in Monument Square",
-          "url": "https://www.pressherald.com/2026/12/30/portland-police-seek-witnesses-to-accidental-shooting-in-monument-square/",
-          "published": "2026-12-31T00:54:54+00:00"
+          "source": "The Maine Monitor",
+          "title": "A look back inside 3 rooms that highlighted the unusual nature of Maine’s 2026 Senate race",
+          "url": "https://themainemonitor.org/2026-senate-race-retrospective/",
+          "published": "2026-12-30T14:00:00+00:00"
         }
       ]
     },
     {
-      "dedupe_key": "abccf067736a",
-      "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
-      "source": "Bangor Daily News",
-      "section": "Energy",
-      "published": "2026-12-30T23:49:21+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/nation/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d8b7b1dcf1de",
-      "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-30T23:11:33+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/nation/judge-allows-planning-commission-meeting-to-move-forward-to-approve-trump-supported-projects/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "099c72998491",
-      "title": "Ms. Rachel sued by former business partners",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-31T00:32:22+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/ms-rachel-sued-by-former-business-partners/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "cac1a0cc2198",
-      "title": "Maine native Ms. Rachel accused of cutting ex-partners out of ‘Songs for Littles’",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-30T22:29:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/bangor/bangor-police-courts/ms-rachel-funfit-lawsuit-songs-for-littles/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0062594e46c5",
-      "title": "Maine’s ‘ghost gun’ ban and other new laws taking effect in US states",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-30T21:54:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/30/politics/state-politics/maine-ghost-gun-ban-new-laws-in-us-states-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3614506618d5",
-      "title": "Kingfield elects 5 to newly-formed school board",
-      "source": "Sun Journal",
-      "section": "Towns",
-      "published": "2026-12-30T17:27:52+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/kingfield-elects-5-to-newly-formed-school-board/",
+      "dedupe_key": "83253f65bb22",
+      "title": "Portland police seek witnesses to accidental shooting in Monument Square",
+      "source": "Portland Press Herald",
+      "section": "Courts & Crime",
+      "published": "2026-12-31T00:54:54+00:00",
+      "url": "https://www.pressherald.com/2026/12/30/portland-police-seek-witnesses-to-accidental-shooting-in-monument-square/",
       "also_covered_by": []
     },
     {
@@ -113,33 +203,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "4c5f29aea23b",
-      "title": "Lewiston boys basketball downs Skowhegan in A North clash",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-31T00:06:49+00:00",
-      "url": "https://www.centralmaine.com/2026/12/30/lewiston-boys-basketball-downs-skowhegan-in-a-north-clash/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "909b8af9bd12",
-      "title": "3 takeaways from Maine lawmakers’ emergency heating aid work session",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-30T22:19:59+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/3-takeaways-from-maine-lawmakers-emergency-heating-aid-work-session/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d2e180f2dc2d",
-      "title": "Neighbors say teens, adults arrested by Lewiston police had taken over ‘vulnerable’ man’s apartment",
-      "source": "Sun Journal",
-      "section": "Courts & Crime",
-      "published": "2026-12-30T21:13:30+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/neighbors-say-teens-adults-arrested-by-lewiston-police-had-taken-over-vulnerable-mans-apartment/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "bea544951097",
       "title": "Bipartisan Heating Bill Becomes Welfare Cluster as Augusta Steers Nearly $11 Million to Electric Discounts Regulators Just Cut",
       "source": "The Maine Wire",
@@ -149,39 +212,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "93d586714803",
-      "title": "Maine enrollment in federal SNAP program continues to fall",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-30T19:50:24+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/maine-enrollment-in-federal-snap-program-continues-to-fall/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6b659a2d553a",
-      "title": "Maine’s sports story of 2026? It leads with its heart",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T20:54:31+00:00",
-      "url": "https://www.centralmaine.com/2026/12/30/maines-sports-story-of-2026-it-leads-with-its-heart/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "50006f428ad2",
-      "title": "Three Juveniles Already on Conditions of Release Detained in Lewiston Drug and Gun Investigation",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-30T23:08:31+00:00",
-      "url": "https://www.themainewire.com/2026/12/three-juveniles-already-on-conditions-of-release-detained-in-lewiston-drug-and-gun-investigation/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d34c30fb59f9",
-      "title": "How a small Eliot farm became a colorful winter destination",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-30T20:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/30/how-a-small-eliot-farm-became-a-colorful-winter-destination/",
+      "dedupe_key": "d5e671bc5fee",
+      "title": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-29T19:08:43+00:00",
+      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
       "also_covered_by": []
     },
     {
@@ -191,6 +227,15 @@
       "section": "Towns",
       "published": "2026-12-30T18:18:40+00:00",
       "url": "https://themainemonitor.org/skowhegan-awards-tif-funding-despite-tensions/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "50006f428ad2",
+      "title": "Three Juveniles Already on Conditions of Release Detained in Lewiston Drug and Gun Investigation",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-30T23:08:31+00:00",
+      "url": "https://www.themainewire.com/2026/12/three-juveniles-already-on-conditions-of-release-detained-in-lewiston-drug-and-gun-investigation/",
       "also_covered_by": []
     },
     {
@@ -227,51 +272,6 @@
       "section": "Maine",
       "published": "2026-12-30T20:49:15+00:00",
       "url": "https://www.themainewire.com/2026/12/mexican-citizen-33-pleads-guilty-to-illegal-reentry-in-maine-after-four-prior-removals/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a03e299efae7",
-      "title": "Skowhegan special town meeting to decide future of clerk, treasurer positions",
-      "source": "Central Maine",
-      "section": "Towns",
-      "published": "2026-12-30T17:05:59+00:00",
-      "url": "https://www.centralmaine.com/2026/12/30/skowhegan-special-town-meeting-to-decide-future-of-clerk-treasurer-positions/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6973d1775662",
-      "title": "Varsity Maine Field Hockey Player of the Year: Sydney Brunelle, Cheverus",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T17:03:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/30/varsity-maine-field-hockey-player-of-the-year-sydney-brunelle-cheverus/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0e397a7c6671",
-      "title": "Let’s give peace a chance in 2027 | Douglas Rooks",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-30T17:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/30/in-2027-lets-give-peace-a-chance-douglas-rooks/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d5e671bc5fee",
-      "title": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-29T19:08:43+00:00",
-      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "70a4278d63bd",
-      "title": "A look back inside 3 rooms that highlighted the unusual nature of Maine’s 2026 Senate race",
-      "source": "The Maine Monitor",
-      "section": "Legislature",
-      "published": "2026-12-30T14:00:00+00:00",
-      "url": "https://themainemonitor.org/2026-senate-race-retrospective/",
       "also_covered_by": []
     }
   ]
