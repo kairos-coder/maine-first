@@ -1,11 +1,20 @@
 {
-  "built": "2026-12-31T17:44:17+00:00",
-  "status": "Wire updated 2026-12-31T17:44:17+00:00 · 30 events from 30 items · 0 pending link check · curated by hand and by rule",
+  "built": "2026-12-31T23:14:11+00:00",
+  "status": "Wire updated 2026-12-31T23:14:11+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
   "total_events": 30,
-  "total_items": 30,
+  "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "1baccd3bec11",
+      "title": "Kittery Water District customers vote to raise the debt ceiling to $75M",
+      "source": "Maine Public",
+      "section": "Maine",
+      "published": "2026-12-31T21:18:07+00:00",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-31/kittery-water-district-customers-vote-to-raise-the-debt-ceiling-to-75m",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "bb673ba54b36",
       "title": "New Maine electric rates go into effect Jan. 1",
@@ -13,15 +22,6 @@
       "section": "Energy",
       "published": "2026-12-30T22:43:40+00:00",
       "url": "https://www.mainepublic.org/climate/2026-12-30/new-maine-electric-rates-go-into-effect-jan-1",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6dc710aaacec",
-      "title": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-31T14:54:32+00:00",
-      "url": "https://www.themainewire.com/2026/12/trump-makes-it-official-executive-order-bans-money-transfers-to-somalia-as-mainecare-fraud-questions-mount/",
       "also_covered_by": []
     },
     {
@@ -34,12 +34,82 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "6dc710aaacec",
+      "title": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-31T14:54:32+00:00",
+      "url": "https://www.themainewire.com/2026/12/trump-makes-it-official-executive-order-bans-money-transfers-to-somalia-as-mainecare-fraud-questions-mount/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "b3220f02daef",
       "title": "Judge strikes down parts of Maine's foreign electioneering ban",
       "source": "Maine Public",
       "section": "Maine",
       "published": "2026-12-30T16:14:15+00:00",
       "url": "https://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7c85befe07e1",
+      "title": "Kaliyah Sain leads UMaine women’s basketball to league-opening win over defending champ UVM",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-31T22:43:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/sports/college-basketball/umaine-womens-basketball-win-uvm/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "e4fb32b43a7b",
+      "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-31T21:45:32+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/nation/john-connolly-jr-the-ex-fbi-agent-convicted-of-tipping-off-whitey-bulger-dies/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0ab3aaaa6b5b",
+      "title": "Donald Trump signs bill to expand North Woods national monument access",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2026-12-31T21:02:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/donald-trump-signs-bill-expand-maine-north-woods-national-monument-access/",
+      "also_covered_by": [
+        {
+          "source": "The Maine Wire",
+          "title": "Katahdin Woods and Waters National Monument Access Bill Signed Into Law By President Trump",
+          "url": "https://www.themainewire.com/2026/12/katahdin-woods-and-waters-national-monument-access-bill-signed-into-law-by-president-trump/",
+          "published": "2026-12-31T22:00:27+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "e756aa1edd30",
+      "title": "Coast Guard removes potential pollutants from schooner that sank off Rockland during nor’easter",
+      "source": "Sun Journal",
+      "section": "Land & Sea",
+      "published": "2026-12-31T22:53:00+00:00",
+      "url": "https://www.sunjournal.com/2026/12/31/coast-guard-removes-potential-pollutants-from-schooner-that-sank-off-rockland-during-noreaster/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "f59543509f83",
+      "title": "Donald Trump’s plan to paint Washington landmark targets Maine granite",
+      "source": "Bangor Daily News",
+      "section": "Land & Sea",
+      "published": "2026-12-31T20:06:00+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/trump-plan-paint-eisenhower-executive-building-maine-granite/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "23dad6adbef0",
+      "title": "Cony girls basketball outlasts Maranacook in 2026 finale",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-31T22:48:07+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/cony-girls-basketball-outlasts-maranacook-in-2026-finale/",
       "also_covered_by": []
     },
     {
@@ -52,66 +122,93 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9668a0b398d9",
-      "title": "Firefly the Hybrid brings an immersive celebration of Wabanaki culture to Camden Opera House",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-31T16:55:39+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/bdn-maine/firefly-the-hybrid-brings-an-immersive-celebration-of-wabanaki-culture-to-camden-opera-house/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "28badafcb665",
-      "title": "Officials monitoring sunken schooner in Rockland for pollution",
-      "source": "Bangor Daily News",
-      "section": "Land & Sea",
-      "published": "2026-12-31T16:38:53+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/midcoast/midcoast-environment/officials-monitoring-sunken-schooner-in-rockland-for-pollution/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "06a883f98df4",
-      "title": "Third Friday contra dance at Rockport’s Pascal Hall",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-31T16:12:58+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/bdn-maine/third-friday-contra-dance-at-rockports-pascal-hall/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "dc7cb917b410",
-      "title": "3 Maine hunting laws I hope change in the new year",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-31T15:54:29+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/outdoors/outdoors-contributors/maine-hunting-laws-change-new-year/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "791acbb1a218",
-      "title": "Jackson Lab to demolish historic summer estate on MDI",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-31T15:38:04+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/hancock/hancock-culture/jackson-lab-to-demolish-historic-summer-estate-on-mdi/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b1e17e51bcff",
-      "title": "Auburn man sentenced following Smith Street shooting",
+      "dedupe_key": "f4284e5cd432",
+      "title": "Maine’s drought conditions rapidly improve after back-to-back rainstorms",
       "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-31T16:35:25+00:00",
-      "url": "https://www.sunjournal.com/2026/12/31/auburn-man-sentenced-following-smith-street-shooting/",
+      "published": "2026-12-31T21:32:57+00:00",
+      "url": "https://www.sunjournal.com/2026/12/31/maines-drought-conditions-rapidly-improve-after-back-to-back-rainstorms/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "3500c0aa1ee2",
-      "title": "America should be bigger than the ‘Don-roe Doctrine’ | Opinion",
+      "dedupe_key": "8675f9732228",
+      "title": "Maine Workers’ Compensation Board veteran tapped to be its next leader",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-31T18:47:04+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/politics/state-politics/hannah-pingree-maine-workers-compensation-board-nomination-seanna-crasnick/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "74bd4bb765a2",
+      "title": "Maine Mariners beat Trenton Ironhawks in overtime",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-31T17:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/america-should-be-bigger-than-the-don-roe-doctrine-opinion/",
+      "published": "2026-12-31T21:42:52+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/maine-mariners-beat-trenton-ironhawks-in-overtime/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "539798a2d5c2",
+      "title": "Maine Celtics cruise to 6th straight win",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-31T21:34:54+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/maine-celtics-cruise-to-6th-straight-win/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "70c319579693",
+      "title": "With proposed changes to housing rules, Harpswell seeks to balance state law with local priorities",
+      "source": "Portland Press Herald",
+      "section": "Land & Sea",
+      "published": "2026-12-31T21:19:52+00:00",
+      "url": "https://www.pressherald.com/2026/12/31/with-proposed-changes-to-housing-rules-harpswell-seeks-to-balance-state-law-with-local-priorities/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5fd8dea8b388",
+      "title": "Clearing out the mud after flooding in Gardiner | Photo",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-31T20:47:07+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/clearing-out-the-mud-after-flooding-in-gardiner-photo/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5a2c6bc66d32",
+      "title": "Maine women’s basketball snaps 3-game losing streak with win over Vermont",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2026-12-31T20:28:54+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/maine-womens-basketball-snaps-3-game-losing-streak-with-win-over-vermont/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "d6ad68224705",
+      "title": "Harpswell pays $107K to settle cyberfraud case",
+      "source": "Portland Press Herald",
+      "section": "Courts & Crime",
+      "published": "2026-12-31T20:20:22+00:00",
+      "url": "https://www.pressherald.com/2026/12/31/harpswell-pays-107k-to-settle-cyberfraud-case/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "512f60a3fabf",
+      "title": "What you need to know to hike Mount Washington safely during the winter",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2026-12-31T18:27:58+00:00",
+      "url": "https://www.sunjournal.com/2026/12/31/what-you-need-to-know-to-hike-mount-washington-safely-during-the-winter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "59faa35a96db",
+      "title": "Ex-Maine Addict’s Bloody Murder of Famous Parents Detailed In New Report",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-31T21:41:50+00:00",
+      "url": "https://www.themainewire.com/2026/12/ex-maine-addicts-bloody-murder-of-famous-parents-detailed-in-new-report/",
       "also_covered_by": []
     },
     {
@@ -124,12 +221,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2d7b61585523",
-      "title": "Peace on Earth begins with leadership | Letter",
-      "source": "Central Maine",
+      "dedupe_key": "9db0a21a57db",
+      "title": "Auburn man sentenced to 6 years for shooting, stabbing 3 men",
+      "source": "Sun Journal",
       "section": "Maine",
-      "published": "2026-12-31T16:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/peace-on-earth-begins-with-leadership-letter/",
+      "published": "2026-12-31T16:35:25+00:00",
+      "url": "https://www.sunjournal.com/2026/12/31/auburn-man-sentenced-following-smith-street-shooting/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7bfc8ad5248b",
+      "title": "Windham mother calls for stronger anti-bullying polices in school district",
+      "source": "Portland Press Herald",
+      "section": "Courts & Crime",
+      "published": "2026-12-31T17:32:46+00:00",
+      "url": "https://www.pressherald.com/2026/12/31/windham-mother-calls-for-stronger-anti-bullying-polices-in-school-district/",
       "also_covered_by": []
     },
     {
@@ -142,48 +248,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9924dc57f055",
-      "title": "Black Cow Burgers closes in the Old Port",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-31T15:49:26+00:00",
-      "url": "https://www.pressherald.com/2026/12/31/black-cow-burgers-closes-in-the-old-port/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "aefb2b5cbc21",
       "title": "AOS 77 withdrawal on the table in Lubec and Eastport",
       "source": "The Maine Monitor",
       "section": "Maine",
       "published": "2026-12-31T15:37:31+00:00",
       "url": "https://themainemonitor.org/lubec-eastport-weigh-aos77-withdrawal/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a71793bc178c",
-      "title": "Several pets killed in Greenbush house fire",
-      "source": "Portland Press Herald",
-      "section": "Legislature",
-      "published": "2026-12-31T15:05:04+00:00",
-      "url": "https://www.pressherald.com/2026/12/31/several-pets-killed-in-greenbush-house-fire/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2c01bfc32efd",
-      "title": "A rare return to New Hampshire’s Bald Cap Peak | Column",
-      "source": "Portland Press Herald",
-      "section": "Maine",
-      "published": "2026-12-31T14:06:54+00:00",
-      "url": "https://www.pressherald.com/2026/12/31/a-rare-return-to-new-hampshires-bald-cap-peak-column/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "8fc99faaee95",
-      "title": "2026 in news and photos from The Maine Monitor",
-      "source": "The Maine Monitor",
-      "section": "Maine",
-      "published": "2026-12-31T14:00:00+00:00",
-      "url": "https://themainemonitor.org/maine-monitor-biggest-stories-2026/",
       "also_covered_by": []
     },
     {
@@ -196,75 +266,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0f166fb8a7b1",
-      "title": "In Waterville, the gift of giving continues | Column",
-      "source": "Central Maine",
+      "dedupe_key": "8fc99faaee95",
+      "title": "2026 in news and photos from The Maine Monitor",
+      "source": "The Maine Monitor",
       "section": "Maine",
-      "published": "2026-12-31T13:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/in-waterville-the-gift-of-giving-continues-column/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e01b3038022c",
-      "title": "Roseway’s Glory Days As A TV Movie Prop: A Reporter Remembers A Gallon Of Wine…",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-31T14:51:54+00:00",
-      "url": "https://www.themainewire.com/2026/12/roseways-glory-days-as-a-tv-movie-prop-a-reporter-remembers-a-gallon-of-wine/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "db7ed9d691f9",
-      "title": "Quality Care Access Officer Blames Maine Wire as His $849,000 Gorham Group Home and Wisconsin Healthcare Registration Raise New Questions",
-      "source": "The Maine Wire",
-      "section": "Health",
-      "published": "2026-12-31T14:45:03+00:00",
-      "url": "https://www.themainewire.com/2026/12/quality-care-access-officer-blames-maine-wire-as-his-849000-gorham-group-home-and-wisconsin-healthcare-registration-raise-new-questions/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b45d0baa010d",
-      "title": "Greenwood to vote on data center moratorium",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-31T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/31/greenwood-to-vote-on-data-center-moratorium/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "b00398f4486c",
-      "title": "Inauguration for new Lewiston city officials takes place Monday at Clarion Hotel",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-31T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/31/inauguration-for-new-lewiston-city-officials-takes-place-monday-at-clarion-hotel/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7c33d62e86b5",
-      "title": "Finding a new cash crop: Agritourism helps Maine farmers boost income",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-31T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/31/finding-a-new-cash-crop-agritourism-helps-maine-farmers-boost-income/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "48490fb87649",
-      "title": "A look back at some notable Mainers who left us this year | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-31T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/a-look-back-at-some-notable-mainers-who-left-us-this-year-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ba2effec2c00",
-      "title": "Federal order on Kennebec River dams was no ‘defeat’ | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-31T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/federal-order-on-kennebec-dams-was-no-defeat-letter/",
+      "published": "2026-12-31T14:00:00+00:00",
+      "url": "https://themainemonitor.org/maine-monitor-biggest-stories-2026/",
       "also_covered_by": []
     },
     {
