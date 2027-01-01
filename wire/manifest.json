@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-31T23:14:11+00:00",
-  "status": "Wire updated 2026-12-31T23:14:11+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 30,
+  "built": "2027-01-01T03:55:31+00:00",
+  "status": "Wire updated 2027-01-01T03:55:31+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 31,
   "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -34,6 +34,15 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "b3220f02daef",
+      "title": "Judge strikes down parts of Maine's foreign electioneering ban",
+      "source": "Maine Public",
+      "section": "Maine",
+      "published": "2026-12-30T16:14:15+00:00",
+      "url": "https://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "6dc710aaacec",
       "title": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
       "source": "The Maine Wire",
@@ -43,12 +52,30 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "b3220f02daef",
-      "title": "Judge strikes down parts of Maine's foreign electioneering ban",
-      "source": "Maine Public",
+      "dedupe_key": "bbb90c42f833",
+      "title": "Narrow Gauge Snowmobile Club awarded $76,500 Maine Trails Program Grant for groomer garage",
+      "source": "Bangor Daily News",
       "section": "Maine",
-      "published": "2026-12-30T16:14:15+00:00",
-      "url": "https://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
+      "published": "2027-01-01T01:45:53+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/bdn-maine/narrow-gauge-snowmobile-club-awarded-76500-maine-trails-program-grant-for-groomer-garage/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9c3395e8bdfb",
+      "title": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2027-01-01T01:21:32+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/nation/confessed-idaho-killer-bryan-kohbergers-sister-tells-fbi-he-was-acting-weird-before-arrest/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "60c7fa7643ca",
+      "title": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2026-12-31T23:45:58+00:00",
+      "url": "https://www.bangordailynews.com/2026/12/31/nation/norfolk-southern-settles-with-ohio-and-pennsylvania-over-2023-east-palestine-train-derailment/",
       "also_covered_by": []
     },
     {
@@ -70,46 +97,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "0ab3aaaa6b5b",
-      "title": "Donald Trump signs bill to expand North Woods national monument access",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2026-12-31T21:02:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/donald-trump-signs-bill-expand-maine-north-woods-national-monument-access/",
-      "also_covered_by": [
-        {
-          "source": "The Maine Wire",
-          "title": "Katahdin Woods and Waters National Monument Access Bill Signed Into Law By President Trump",
-          "url": "https://www.themainewire.com/2026/12/katahdin-woods-and-waters-national-monument-access-bill-signed-into-law-by-president-trump/",
-          "published": "2026-12-31T22:00:27+00:00"
-        }
-      ]
-    },
-    {
       "dedupe_key": "e756aa1edd30",
       "title": "Coast Guard removes potential pollutants from schooner that sank off Rockland during nor’easter",
       "source": "Sun Journal",
       "section": "Land & Sea",
       "published": "2026-12-31T22:53:00+00:00",
       "url": "https://www.sunjournal.com/2026/12/31/coast-guard-removes-potential-pollutants-from-schooner-that-sank-off-rockland-during-noreaster/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "f59543509f83",
-      "title": "Donald Trump’s plan to paint Washington landmark targets Maine granite",
-      "source": "Bangor Daily News",
-      "section": "Land & Sea",
-      "published": "2026-12-31T20:06:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/politics/washington/trump-plan-paint-eisenhower-executive-building-maine-granite/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "23dad6adbef0",
-      "title": "Cony girls basketball outlasts Maranacook in 2026 finale",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-31T22:48:07+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/cony-girls-basketball-outlasts-maranacook-in-2026-finale/",
       "also_covered_by": []
     },
     {
@@ -131,12 +124,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8675f9732228",
-      "title": "Maine Workers’ Compensation Board veteran tapped to be its next leader",
-      "source": "Bangor Daily News",
+      "dedupe_key": "23dad6adbef0",
+      "title": "Cony girls basketball outlasts Maranacook in 2026 finale",
+      "source": "Central Maine",
       "section": "Maine",
-      "published": "2026-12-31T18:47:04+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/politics/state-politics/hannah-pingree-maine-workers-compensation-board-nomination-seanna-crasnick/",
+      "published": "2026-12-31T22:48:07+00:00",
+      "url": "https://www.centralmaine.com/2026/12/31/cony-girls-basketball-outlasts-maranacook-in-2026-finale/",
       "also_covered_by": []
     },
     {
@@ -167,6 +160,15 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "a87ce915dbe3",
+      "title": "Some South Berwick residents could get property tax assistance — if the town can afford it",
+      "source": "Portland Press Herald",
+      "section": "Budget & Taxes",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/31/some-south-berwick-residents-could-soon-get-property-tax-assistance-if-the-town-can-afford-it/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "5fd8dea8b388",
       "title": "Clearing out the mud after flooding in Gardiner | Photo",
       "source": "Central Maine",
@@ -185,15 +187,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d6ad68224705",
-      "title": "Harpswell pays $107K to settle cyberfraud case",
-      "source": "Portland Press Herald",
-      "section": "Courts & Crime",
-      "published": "2026-12-31T20:20:22+00:00",
-      "url": "https://www.pressherald.com/2026/12/31/harpswell-pays-107k-to-settle-cyberfraud-case/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "512f60a3fabf",
       "title": "What you need to know to hike Mount Washington safely during the winter",
       "source": "Sun Journal",
@@ -203,21 +196,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "59faa35a96db",
-      "title": "Ex-Maine Addict’s Bloody Murder of Famous Parents Detailed In New Report",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-31T21:41:50+00:00",
-      "url": "https://www.themainewire.com/2026/12/ex-maine-addicts-bloody-murder-of-famous-parents-detailed-in-new-report/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a87ce915dbe3",
-      "title": "Some South Berwick residents could get property tax assistance — if the town can afford it",
+      "dedupe_key": "d6ad68224705",
+      "title": "Harpswell pays $107K to settle cyberfraud case",
       "source": "Portland Press Herald",
-      "section": "Budget & Taxes",
-      "published": "2026-12-31T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/31/some-south-berwick-residents-could-soon-get-property-tax-assistance-if-the-town-can-afford-it/",
+      "section": "Courts & Crime",
+      "published": "2026-12-31T20:20:22+00:00",
+      "url": "https://www.pressherald.com/2026/12/31/harpswell-pays-107k-to-settle-cyberfraud-case/",
       "also_covered_by": []
     },
     {
@@ -227,6 +211,24 @@
       "section": "Maine",
       "published": "2026-12-31T16:35:25+00:00",
       "url": "https://www.sunjournal.com/2026/12/31/auburn-man-sentenced-following-smith-street-shooting/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "745caa29d0e9",
+      "title": "Katahdin Woods and Waters National Monument Access Bill Signed Into Law By President Trump",
+      "source": "The Maine Wire",
+      "section": "Legislature",
+      "published": "2026-12-31T22:00:27+00:00",
+      "url": "https://www.themainewire.com/2026/12/katahdin-woods-and-waters-national-monument-access-bill-signed-into-law-by-president-trump/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "59faa35a96db",
+      "title": "Ex-Maine Addict’s Bloody Murder of Famous Parents Detailed In New Report",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-31T21:41:50+00:00",
+      "url": "https://www.themainewire.com/2026/12/ex-maine-addicts-bloody-murder-of-famous-parents-detailed-in-new-report/",
       "also_covered_by": []
     },
     {
@@ -257,12 +259,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "86aae286a0f7",
-      "title": "Downy woodpecker finds easy pickings after heavy rain in Minot | Photos",
+      "dedupe_key": "3614506618d5",
+      "title": "Kingfield elects 5 to newly-formed school board",
       "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-31T12:00:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/31/downy-woodpecker-finds-easy-pickings-after-heavy-rain-in-minot-photos/",
+      "section": "Towns",
+      "published": "2026-12-30T17:27:52+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/kingfield-elects-5-to-newly-formed-school-board/",
       "also_covered_by": []
     },
     {
