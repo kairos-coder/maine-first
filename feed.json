@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:24:08+00:00",
+  "updated": "2027-01-01T20:16:55+00:00",
   "splash": {
     "title": "New Maine electric rates go into effect Jan. 1",
     "url": "https://www.mainepublic.org/climate/2026-12-30/new-maine-electric-rates-go-into-effect-jan-1",
@@ -8,16 +8,34 @@
   },
   "items": [
     {
+      "title": "Kittery Water District customers vote to raise the debt ceiling to $75M",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-31/kittery-water-district-customers-vote-to-raise-the-debt-ceiling-to-75m",
+      "source": "Maine Public",
+      "published": "2026-12-31T21:18:07+00:00"
+    },
+    {
       "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
       "url": "https://www.bangordailynews.com/2027/01/01/nation/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
       "source": "Bangor Daily News",
       "published": "2027-01-01T18:57:37+00:00"
     },
     {
-      "title": "Kittery Water District customers vote to raise the debt ceiling to $75M",
-      "url": "https://www.mainepublic.org/business-and-economy/2026-12-31/kittery-water-district-customers-vote-to-raise-the-debt-ceiling-to-75m",
+      "title": "Veterans claim firm appeals court ruling that “claim sharks” law doesn’t violate 1st Amendment",
+      "url": "https://www.bangordailynews.com/2027/01/01/news/top-stories/veterans-claim-firm-appeals-court-ruling-that-claim-sharks-law-doesnt-violate-1st-amendment/",
+      "source": "Bangor Daily News",
+      "published": "2027-01-01T20:14:15+00:00"
+    },
+    {
+      "title": "Insurance companies to start covering PFAS blood tests ordered by doctors in Maine",
+      "url": "https://www.mainepublic.org/health/2026-12-30/insurance-companies-to-start-covering-pfas-blood-tests-ordered-by-doctors-in-maine",
       "source": "Maine Public",
-      "published": "2026-12-31T21:18:07+00:00"
+      "published": "2026-12-30T20:58:30+00:00"
+    },
+    {
+      "title": "Judge strikes down parts of Maine's foreign electioneering ban",
+      "url": "https://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
+      "source": "Maine Public",
+      "published": "2026-12-30T16:14:15+00:00"
     },
     {
       "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
@@ -32,22 +50,16 @@
       "published": "2027-01-01T18:14:50+00:00"
     },
     {
-      "title": "Insurance companies to start covering PFAS blood tests ordered by doctors in Maine",
-      "url": "https://www.mainepublic.org/health/2026-12-30/insurance-companies-to-start-covering-pfas-blood-tests-ordered-by-doctors-in-maine",
-      "source": "Maine Public",
-      "published": "2026-12-30T20:58:30+00:00"
-    },
-    {
       "title": "Maine scientists work to uncover why some baby lobsters aren’t surviving",
       "url": "https://www.bangordailynews.com/2027/01/01/state/state-environment/maine-scientists-study-baby-lobster-survival/",
       "source": "Bangor Daily News",
       "published": "2027-01-01T18:03:00+00:00"
     },
     {
-      "title": "Judge strikes down parts of Maine's foreign electioneering ban",
-      "url": "https://www.mainepublic.org/politics/2026-12-30/judge-strikes-down-parts-of-maines-foreign-electioneering-ban",
-      "source": "Maine Public",
-      "published": "2026-12-30T16:14:15+00:00"
+      "title": "As they start 2027, Mainers put a focus on kindness and slowing down",
+      "url": "https://www.centralmaine.com/2027/01/01/as-they-start-2027-mainers-put-a-focus-on-kindness-and-slowing-down/",
+      "source": "Central Maine",
+      "published": "2027-01-01T20:03:21+00:00"
     },
     {
       "title": "‘Baby Snowflake’ among 1st babies of 2027 in Maine",
@@ -62,22 +74,10 @@
       "published": "2027-01-01T18:28:21+00:00"
     },
     {
-      "title": "1st baby announced in Maine in 2027 completes a family of 5",
-      "url": "https://www.pressherald.com/2027/01/01/first-baby-announced-in-maine-in-2027-completes-a-family-of-5/",
-      "source": "Portland Press Herald",
-      "published": "2027-01-01T18:41:30+00:00"
-    },
-    {
       "title": "Maine Rings in 2027 With Higher Minimum Wages, New Gun Restrictions and Delayed MaineCare Work Requirement Enforcement",
       "url": "https://www.themainewire.com/2027/01/maine-rings-in-2027-with-higher-minimum-wages-new-gun-restrictions-and-delayed-mainecare-work-requirement-enforcement/",
       "source": "The Maine Wire",
       "published": "2027-01-01T14:36:14+00:00"
-    },
-    {
-      "title": "Brown Bag Lunch Series returns to Watts Hall",
-      "url": "https://www.bangordailynews.com/2027/01/01/bdn-maine/brown-bag-lunch-series-returns-to-watts-hall/",
-      "source": "Bangor Daily News",
-      "published": "2027-01-01T15:16:55+00:00"
     },
     {
       "title": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
@@ -134,12 +134,6 @@
       "published": "2027-01-01T09:00:00+00:00"
     },
     {
-      "title": "Another Trump war of deflection is underway | Letter",
-      "url": "https://www.centralmaine.com/2027/01/01/another-trump-war-of-deflection-is-underway-letter/",
-      "source": "Central Maine",
-      "published": "2027-01-01T09:00:00+00:00"
-    },
-    {
       "title": "RSU 73 sees modest progress on several issues, as voters sought fresh leadership on school board",
       "url": "https://themainemonitor.org/rsu73-modest-progress-several-issues/",
       "source": "The Maine Monitor",
@@ -168,6 +162,12 @@
       "url": "https://www.pressherald.com/2026/12/31/windham-mother-calls-for-stronger-anti-bullying-polices-in-school-district/",
       "source": "Portland Press Herald",
       "published": "2026-12-31T17:32:46+00:00"
+    },
+    {
+      "title": "Newcastle vegan restaurant Salt + Pepper Social to close",
+      "url": "https://www.pressherald.com/2026/12/31/newcastle-vegan-restaurant-salt-pepper-social-to-close/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-31T15:56:58+00:00"
     },
     {
       "title": "AOS 77 withdrawal on the table in Lubec and Eastport",

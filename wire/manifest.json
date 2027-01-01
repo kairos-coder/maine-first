@@ -1,11 +1,20 @@
 {
-  "built": "2027-01-01T12:17:52+00:00",
-  "status": "Wire updated 2027-01-01T12:17:52+00:00 · 29 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 29,
+  "built": "2027-01-01T20:16:55+00:00",
+  "status": "Wire updated 2027-01-01T20:16:55+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 30,
   "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
   "events": [
+    {
+      "dedupe_key": "bb673ba54b36",
+      "title": "New Maine electric rates go into effect Jan. 1",
+      "source": "Maine Public",
+      "section": "Energy",
+      "published": "2026-12-30T22:43:40+00:00",
+      "url": "https://www.mainepublic.org/climate/2026-12-30/new-maine-electric-rates-go-into-effect-jan-1",
+      "also_covered_by": []
+    },
     {
       "dedupe_key": "1baccd3bec11",
       "title": "Kittery Water District customers vote to raise the debt ceiling to $75M",
@@ -16,12 +25,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "bb673ba54b36",
-      "title": "New Maine electric rates go into effect Jan. 1",
-      "source": "Maine Public",
-      "section": "Energy",
-      "published": "2026-12-30T22:43:40+00:00",
-      "url": "https://www.mainepublic.org/climate/2026-12-30/new-maine-electric-rates-go-into-effect-jan-1",
+      "dedupe_key": "8bb741faf8f7",
+      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2027-01-01T18:57:37+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/nation/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2978257d1d2f",
+      "title": "Veterans claim firm appeals court ruling that “claim sharks” law doesn’t violate 1st Amendment",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2027-01-01T20:14:15+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/news/top-stories/veterans-claim-firm-appeals-court-ruling-that-claim-sharks-law-doesnt-violate-1st-amendment/",
       "also_covered_by": []
     },
     {
@@ -43,6 +61,87 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "3ac702dc0b23",
+      "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2027-01-01T18:18:19+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6f1b6e21420d",
+      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2027-01-01T18:14:50+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/nation/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "133372d434fb",
+      "title": "Maine scientists work to uncover why some baby lobsters aren’t surviving",
+      "source": "Bangor Daily News",
+      "section": "Land & Sea",
+      "published": "2027-01-01T18:03:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/state/state-environment/maine-scientists-study-baby-lobster-survival/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "65a15449618f",
+      "title": "As they start 2027, Mainers put a focus on kindness and slowing down",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-01T20:03:21+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/as-they-start-2027-mainers-put-a-focus-on-kindness-and-slowing-down/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ac34910bc83d",
+      "title": "‘Baby Snowflake’ among 1st babies of 2027 in Maine",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2027-01-01T18:41:30+00:00",
+      "url": "https://www.sunjournal.com/2027/01/01/first-baby-announced-in-maine-in-2027-completes-a-family-of-5/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a0e4ac7d2a9f",
+      "title": "Mills seemingly opts out of federal school voucher program",
+      "source": "Sun Journal",
+      "section": "Legislature",
+      "published": "2027-01-01T18:28:21+00:00",
+      "url": "https://www.sunjournal.com/2027/01/01/mills-seemingly-opts-out-of-federal-school-voucher-program/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "48dff6bf2fbb",
+      "title": "Maine Rings in 2027 With Higher Minimum Wages, New Gun Restrictions and Delayed MaineCare Work Requirement Enforcement",
+      "source": "The Maine Wire",
+      "section": "Health",
+      "published": "2027-01-01T14:36:14+00:00",
+      "url": "https://www.themainewire.com/2027/01/maine-rings-in-2027-with-higher-minimum-wages-new-gun-restrictions-and-delayed-mainecare-work-requirement-enforcement/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "6dc710aaacec",
+      "title": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
+      "source": "The Maine Wire",
+      "section": "Courts & Crime",
+      "published": "2026-12-31T14:54:32+00:00",
+      "url": "https://www.themainewire.com/2026/12/trump-makes-it-official-executive-order-bans-money-transfers-to-somalia-as-mainecare-fraud-questions-mount/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "7a0a20f303ac",
+      "title": "Equal access to resources benefits us all | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-01T13:00:00+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/equal-access-to-resources-benefits-us-all-letter/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "cb417ba7d276",
       "title": "Basketball, storm activity, window art focus of week in photos",
       "source": "Sun Journal",
@@ -57,6 +156,15 @@
           "published": "2027-01-01T09:19:00+00:00"
         }
       ]
+    },
+    {
+      "dedupe_key": "3d3f1b519a28",
+      "title": "Maine Suffers The Fallout After Democrat U.S. Sen.-elect Troy Jackson Opposed Chuck Schumer For Majority Leader",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2027-01-01T14:42:18+00:00",
+      "url": "https://www.themainewire.com/2027/01/maine-suffers-the-fallout-after-democrat-u-s-sen-elect-troy-jackson-opposed-chuck-schumer-for-majority-leader/",
+      "also_covered_by": []
     },
     {
       "dedupe_key": "89033cb9ca4c",
@@ -77,85 +185,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "936c65359184",
-      "title": "Trump signs bill to improve access to Katahdin Woods and Waters",
-      "source": "Sun Journal",
-      "section": "Legislature",
-      "published": "2027-01-01T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2027/01/01/trump-signs-bill-to-improve-access-to-katahdin-woods-and-waters/",
-      "also_covered_by": [
-        {
-          "source": "The Maine Wire",
-          "title": "Katahdin Woods and Waters National Monument Access Bill Signed Into Law By President Trump",
-          "url": "https://www.themainewire.com/2026/12/katahdin-woods-and-waters-national-monument-access-bill-signed-into-law-by-president-trump/",
-          "published": "2026-12-31T22:00:27+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "feced10c5168",
-      "title": "Maine engineering firm makes a tradition of supporting Press Herald Toy Fund",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2027-01-01T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2027/01/01/maine-engineering-firm-makes-a-tradition-of-supporting-press-herald-toy-fund/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "6dc710aaacec",
-      "title": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
-      "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-31T14:54:32+00:00",
-      "url": "https://www.themainewire.com/2026/12/trump-makes-it-official-executive-order-bans-money-transfers-to-somalia-as-mainecare-fraud-questions-mount/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2a46571d25a9",
-      "title": "Former owner says sinking of historic schooner in Rockland was preventable",
-      "source": "Bangor Daily News",
-      "section": "Land & Sea",
-      "published": "2027-01-01T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/midcoast/midcoast-culture/former-owner-says-sinking-of-historic-schooner-in-rockland-was-preventable/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "0161bb7d869f",
-      "title": "Letter: The Postal Service is a symptom of our times",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2027-01-01T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/opinion/letters/postal-service-symptom-of-times-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "05a322ac06f4",
-      "title": "The notable Mainers we lost in 2026",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2027-01-01T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/state/state-culture/maine-notable-deaths-2026-obituaries-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "af8bd73be54c",
-      "title": "Maine hunting regulations see few changes heading into 2027",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2027-01-01T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/outdoors/hunting/maine-hunting-regulations-changes-2027-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "72891f4cc2fa",
-      "title": "8 Maine outdoor shows to put on your 2027 calendar",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2027-01-01T06:00:00+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/outdoors/recreation/maine-outdoor-shows-2027-joam40zk0w/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "646e716a7f0b",
       "title": "From ambition to advantage: A look at Maine’s climate economy in 2027 | Opinion",
       "source": "Central Maine",
@@ -171,24 +200,6 @@
       "section": "Maine",
       "published": "2027-01-01T09:00:00+00:00",
       "url": "https://www.centralmaine.com/2027/01/01/bully-trump-must-be-impeached-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2572d7fa8859",
-      "title": "Another Trump war of deflection is underway | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2027-01-01T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2027/01/01/another-trump-war-of-deflection-is-underway-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "da8521401753",
-      "title": "A call for accountability on fluoride in Maine water | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2027-01-01T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2027/01/01/a-call-for-accountability-on-fluoride-in-maine-water-letter/",
       "also_covered_by": []
     },
     {
@@ -228,15 +239,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "d5e671bc5fee",
-      "title": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-29T19:08:43+00:00",
-      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "7bfc8ad5248b",
       "title": "Windham mother calls for stronger anti-bullying polices in school district",
       "source": "Portland Press Herald",
@@ -264,21 +266,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "59faa35a96db",
-      "title": "Ex-Maine Addict’s Bloody Murder of Famous Parents Detailed In New Report",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-31T21:41:50+00:00",
-      "url": "https://www.themainewire.com/2026/12/ex-maine-addicts-bloody-murder-of-famous-parents-detailed-in-new-report/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "8fc99faaee95",
       "title": "2026 in news and photos from The Maine Monitor",
       "source": "The Maine Monitor",
       "section": "Maine",
       "published": "2026-12-31T14:00:00+00:00",
       "url": "https://themainemonitor.org/maine-monitor-biggest-stories-2026/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3b6f223bf6a2",
+      "title": "Skowhegan awards $67,500 in downtown TIF funding, but tensions emerge over what projects qualify",
+      "source": "The Maine Monitor",
+      "section": "Towns",
+      "published": "2026-12-30T18:18:40+00:00",
+      "url": "https://themainemonitor.org/skowhegan-awards-tif-funding-despite-tensions/",
       "also_covered_by": []
     }
   ]
