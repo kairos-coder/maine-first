@@ -1,0 +1,218 @@
+{
+  "date": "2027-01-01",
+  "generated": "2027-01-01T19:24:11+00:00",
+  "signals": {
+    "date": "2027-01-01",
+    "headlines_scanned": 31,
+    "town_hits": [],
+    "topic_hits": [
+      [
+        "MaineCare",
+        2
+      ],
+      [
+        "electric",
+        1
+      ],
+      [
+        "governor",
+        1
+      ],
+      [
+        "fraud",
+        1
+      ],
+      [
+        "school board",
+        1
+      ],
+      [
+        "tax",
+        1
+      ],
+      [
+        "housing",
+        1
+      ]
+    ],
+    "trends_mode": "seed",
+    "trends_live": null,
+    "seed_signals": [
+      {
+        "term": "doomscrolling",
+        "note": "Maine #2 nationally (EarthLink study, Dec 2026)",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "Bangor pronunciation",
+        "note": "Maine's most-mispronounced word",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "christmas market / festive",
+        "note": "Maine top-ten festive holiday searches",
+        "kind": "published_analysis"
+      },
+      {
+        "term": "winterization",
+        "note": "seasonal hypothesis, unverified live",
+        "kind": "seasonal_hypothesis"
+      }
+    ]
+  },
+  "drafts": [
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "url": "https://www.bangordailynews.com/2027/01/01/nation/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
+      "source": "Bangor Daily News",
+      "published": "2027-01-01T18:57:37+00:00",
+      "towns": [],
+      "topics": [
+        "governor"
+      ],
+      "draft_post": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2027/01/01/nation/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Kittery Water District customers vote to raise the debt ceiling to $75M",
+      "url": "https://www.mainepublic.org/business-and-economy/2026-12-31/kittery-water-district-customers-vote-to-raise-the-debt-ceiling-to-75m",
+      "source": "Maine Public",
+      "published": "2026-12-31T21:18:07+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Kittery Water District customers vote to raise the debt ceiling to $75M\n\nMaine Public reports. What do you make of it, Maine?\nhttps://www.mainepublic.org/business-and-economy/2026-12-31/kittery-water-district-customers-vote-to-raise-the-debt-ceiling-to-75m",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+      "url": "https://www.bangordailynews.com/2027/01/01/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+      "source": "Bangor Daily News",
+      "published": "2027-01-01T18:18:19+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Trump signs a bill to tackle the repair backlog at national parks and forests\n\nBangor Daily News reports. What do you make of it, Maine?\nhttps://www.bangordailynews.com/2027/01/01/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "‘Baby Snowflake’ among 1st babies of 2027 in Maine",
+      "url": "https://www.sunjournal.com/2027/01/01/first-baby-announced-in-maine-in-2027-completes-a-family-of-5/",
+      "source": "Sun Journal",
+      "published": "2027-01-01T18:41:30+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "‘Baby Snowflake’ among 1st babies of 2027 in Maine\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2027/01/01/first-baby-announced-in-maine-in-2027-completes-a-family-of-5/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Mills seemingly opts out of federal school voucher program",
+      "url": "https://www.sunjournal.com/2027/01/01/mills-seemingly-opts-out-of-federal-school-voucher-program/",
+      "source": "Sun Journal",
+      "published": "2027-01-01T18:28:21+00:00",
+      "towns": [],
+      "topics": [
+        "mill"
+      ],
+      "draft_post": "Mills seemingly opts out of federal school voucher program\n\nSun Journal reports. What do you make of it, Maine?\nhttps://www.sunjournal.com/2027/01/01/mills-seemingly-opts-out-of-federal-school-voucher-program/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "1st baby announced in Maine in 2027 completes a family of 5",
+      "url": "https://www.pressherald.com/2027/01/01/first-baby-announced-in-maine-in-2027-completes-a-family-of-5/",
+      "source": "Portland Press Herald",
+      "published": "2027-01-01T18:41:30+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "1st baby announced in Maine in 2027 completes a family of 5\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2027/01/01/first-baby-announced-in-maine-in-2027-completes-a-family-of-5/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Rings in 2027 With Higher Minimum Wages, New Gun Restrictions and Delayed MaineCare Work Requirement Enforcement",
+      "url": "https://www.themainewire.com/2027/01/maine-rings-in-2027-with-higher-minimum-wages-new-gun-restrictions-and-delayed-mainecare-work-requirement-enforcement/",
+      "source": "The Maine Wire",
+      "published": "2027-01-01T14:36:14+00:00",
+      "towns": [],
+      "topics": [
+        "MaineCare"
+      ],
+      "draft_post": "Maine Rings in 2027 With Higher Minimum Wages, New Gun Restrictions and Delayed MaineCare Work Requirement Enforcement\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2027/01/maine-rings-in-2027-with-higher-minimum-wages-new-gun-restrictions-and-delayed-mainecare-work-requirement-enforcement/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Equal access to resources benefits us all | Letter",
+      "url": "https://www.centralmaine.com/2027/01/01/equal-access-to-resources-benefits-us-all-letter/",
+      "source": "Central Maine",
+      "published": "2027-01-01T13:00:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Equal access to resources benefits us all | Letter\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2027/01/01/equal-access-to-resources-benefits-us-all-letter/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Maine Suffers The Fallout After Democrat U.S. Sen.-elect Troy Jackson Opposed Chuck Schumer For Majority Leader",
+      "url": "https://www.themainewire.com/2027/01/maine-suffers-the-fallout-after-democrat-u-s-sen-elect-troy-jackson-opposed-chuck-schumer-for-majority-leader/",
+      "source": "The Maine Wire",
+      "published": "2027-01-01T14:42:18+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Maine Suffers The Fallout After Democrat U.S. Sen.-elect Troy Jackson Opposed Chuck Schumer For Majority Leader\n\nThe Maine Wire reports. What do you make of it, Maine?\nhttps://www.themainewire.com/2027/01/maine-suffers-the-fallout-after-democrat-u-s-sen-elect-troy-jackson-opposed-chuck-schumer-for-majority-leader/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "Flooding, downtown lights, hockey focus of this week in photos",
+      "url": "https://www.centralmaine.com/2027/01/01/flooding-downtown-lights-hockey-focus-of-this-week-in-photos/",
+      "source": "Central Maine",
+      "published": "2027-01-01T09:19:00+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "Flooding, downtown lights, hockey focus of this week in photos\n\nCentral Maine reports. What do you make of it, Maine?\nhttps://www.centralmaine.com/2027/01/01/flooding-downtown-lights-hockey-focus-of-this-week-in-photos/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "With proposed changes to housing rules, Harpswell seeks to balance state law with local priorities",
+      "url": "https://www.pressherald.com/2026/12/31/with-proposed-changes-to-housing-rules-harpswell-seeks-to-balance-state-law-with-local-priorities/",
+      "source": "Portland Press Herald",
+      "published": "2026-12-31T21:19:52+00:00",
+      "towns": [],
+      "topics": [
+        "housing"
+      ],
+      "draft_post": "With proposed changes to housing rules, Harpswell seeks to balance state law with local priorities\n\nPortland Press Herald reports. What do you make of it, Maine?\nhttps://www.pressherald.com/2026/12/31/with-proposed-changes-to-housing-rules-harpswell-seeks-to-balance-state-law-with-local-priorities/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    },
+    {
+      "status": "awaiting_tap",
+      "page": "Maine First (Facebook)",
+      "headline": "AOS 77 withdrawal on the table in Lubec and Eastport",
+      "url": "https://themainemonitor.org/lubec-eastport-weigh-aos77-withdrawal/",
+      "source": "The Maine Monitor",
+      "published": "2026-12-31T15:37:31+00:00",
+      "towns": [],
+      "topics": [],
+      "draft_post": "AOS 77 withdrawal on the table in Lubec and Eastport\n\nThe Maine Monitor reports. What do you make of it, Maine?\nhttps://themainemonitor.org/lubec-eastport-weigh-aos77-withdrawal/",
+      "framing_note": "Headline + source + question. Add Matthew's line before posting if he wants one; never auto-post."
+    }
+  ],
+  "publish_law": "awaiting_tap: nothing posts without Matthew's tap"
+}
