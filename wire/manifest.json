@@ -1,7 +1,7 @@
 {
-  "built": "2027-01-01T03:55:31+00:00",
-  "status": "Wire updated 2027-01-01T03:55:31+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 31,
+  "built": "2027-01-01T12:17:52+00:00",
+  "status": "Wire updated 2027-01-01T12:17:52+00:00 · 29 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 29,
   "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -43,6 +43,65 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "cb417ba7d276",
+      "title": "Basketball, storm activity, window art focus of week in photos",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2027-01-01T09:54:00+00:00",
+      "url": "https://www.sunjournal.com/2027/01/01/basketball-storm-activity-window-art-focus-of-week-in-photos/",
+      "also_covered_by": [
+        {
+          "source": "Central Maine",
+          "title": "Flooding, downtown lights, hockey focus of this week in photos",
+          "url": "https://www.centralmaine.com/2027/01/01/flooding-downtown-lights-hockey-focus-of-this-week-in-photos/",
+          "published": "2027-01-01T09:19:00+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "89033cb9ca4c",
+      "title": "Maine had the most power outages in the US on Christmas. It’s nothing new.",
+      "source": "Sun Journal",
+      "section": "Energy",
+      "published": "2027-01-01T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2027/01/01/maine-had-the-most-power-outages-in-the-us-on-christmas-its-nothing-new-here/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c12e62bc4fa5",
+      "title": "A big fish, a singing soldier and wild election results: These are the Sun Journal’s most popular stories of 2026",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2027-01-01T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2027/01/01/a-big-fish-a-singing-soldier-and-wild-election-results-these-are-the-sun-journals-most-popular-stories-of-2026/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "936c65359184",
+      "title": "Trump signs bill to improve access to Katahdin Woods and Waters",
+      "source": "Sun Journal",
+      "section": "Legislature",
+      "published": "2027-01-01T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2027/01/01/trump-signs-bill-to-improve-access-to-katahdin-woods-and-waters/",
+      "also_covered_by": [
+        {
+          "source": "The Maine Wire",
+          "title": "Katahdin Woods and Waters National Monument Access Bill Signed Into Law By President Trump",
+          "url": "https://www.themainewire.com/2026/12/katahdin-woods-and-waters-national-monument-access-bill-signed-into-law-by-president-trump/",
+          "published": "2026-12-31T22:00:27+00:00"
+        }
+      ]
+    },
+    {
+      "dedupe_key": "feced10c5168",
+      "title": "Maine engineering firm makes a tradition of supporting Press Herald Toy Fund",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2027-01-01T09:00:00+00:00",
+      "url": "https://www.sunjournal.com/2027/01/01/maine-engineering-firm-makes-a-tradition-of-supporting-press-herald-toy-fund/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "6dc710aaacec",
       "title": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
       "source": "The Maine Wire",
@@ -52,57 +111,84 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "bbb90c42f833",
-      "title": "Narrow Gauge Snowmobile Club awarded $76,500 Maine Trails Program Grant for groomer garage",
+      "dedupe_key": "2a46571d25a9",
+      "title": "Former owner says sinking of historic schooner in Rockland was preventable",
       "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2027-01-01T01:45:53+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/bdn-maine/narrow-gauge-snowmobile-club-awarded-76500-maine-trails-program-grant-for-groomer-garage/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9c3395e8bdfb",
-      "title": "Confessed Idaho killer Bryan Kohberger’s sister tells FBI he was ‘acting weird’ before arrest",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2027-01-01T01:21:32+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/nation/confessed-idaho-killer-bryan-kohbergers-sister-tells-fbi-he-was-acting-weird-before-arrest/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "60c7fa7643ca",
-      "title": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-31T23:45:58+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/nation/norfolk-southern-settles-with-ohio-and-pennsylvania-over-2023-east-palestine-train-derailment/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7c85befe07e1",
-      "title": "Kaliyah Sain leads UMaine women’s basketball to league-opening win over defending champ UVM",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-31T22:43:00+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/sports/college-basketball/umaine-womens-basketball-win-uvm/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e4fb32b43a7b",
-      "title": "John Connolly Jr., the ex-FBI agent convicted of tipping off ‘Whitey’ Bulger, dies",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2026-12-31T21:45:32+00:00",
-      "url": "https://www.bangordailynews.com/2026/12/31/nation/john-connolly-jr-the-ex-fbi-agent-convicted-of-tipping-off-whitey-bulger-dies/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "e756aa1edd30",
-      "title": "Coast Guard removes potential pollutants from schooner that sank off Rockland during nor’easter",
-      "source": "Sun Journal",
       "section": "Land & Sea",
-      "published": "2026-12-31T22:53:00+00:00",
-      "url": "https://www.sunjournal.com/2026/12/31/coast-guard-removes-potential-pollutants-from-schooner-that-sank-off-rockland-during-noreaster/",
+      "published": "2027-01-01T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/midcoast/midcoast-culture/former-owner-says-sinking-of-historic-schooner-in-rockland-was-preventable/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "0161bb7d869f",
+      "title": "Letter: The Postal Service is a symptom of our times",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2027-01-01T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/opinion/letters/postal-service-symptom-of-times-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "05a322ac06f4",
+      "title": "The notable Mainers we lost in 2026",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2027-01-01T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/state/state-culture/maine-notable-deaths-2026-obituaries-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "af8bd73be54c",
+      "title": "Maine hunting regulations see few changes heading into 2027",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2027-01-01T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/outdoors/hunting/maine-hunting-regulations-changes-2027-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "72891f4cc2fa",
+      "title": "8 Maine outdoor shows to put on your 2027 calendar",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2027-01-01T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/outdoors/recreation/maine-outdoor-shows-2027-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "646e716a7f0b",
+      "title": "From ambition to advantage: A look at Maine’s climate economy in 2027 | Opinion",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-01T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/from-ambition-to-advantage-a-look-at-maines-climate-economy-in-2027-opinion/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "ba9f7a51f981",
+      "title": "Bully Trump must be impeached | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-01T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/bully-trump-must-be-impeached-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2572d7fa8859",
+      "title": "Another Trump war of deflection is underway | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-01T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/another-trump-war-of-deflection-is-underway-letter/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "da8521401753",
+      "title": "A call for accountability on fluoride in Maine water | Letter",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-01T09:00:00+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/a-call-for-accountability-on-fluoride-in-maine-water-letter/",
       "also_covered_by": []
     },
     {
@@ -115,39 +201,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "f4284e5cd432",
-      "title": "Maine’s drought conditions rapidly improve after back-to-back rainstorms",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-31T21:32:57+00:00",
-      "url": "https://www.sunjournal.com/2026/12/31/maines-drought-conditions-rapidly-improve-after-back-to-back-rainstorms/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "23dad6adbef0",
-      "title": "Cony girls basketball outlasts Maranacook in 2026 finale",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-31T22:48:07+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/cony-girls-basketball-outlasts-maranacook-in-2026-finale/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "74bd4bb765a2",
-      "title": "Maine Mariners beat Trenton Ironhawks in overtime",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-31T21:42:52+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/maine-mariners-beat-trenton-ironhawks-in-overtime/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "539798a2d5c2",
-      "title": "Maine Celtics cruise to 6th straight win",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-31T21:34:54+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/maine-celtics-cruise-to-6th-straight-win/",
+      "dedupe_key": "a87ce915dbe3",
+      "title": "Some South Berwick residents could get property tax assistance — if the town can afford it",
+      "source": "Portland Press Herald",
+      "section": "Budget & Taxes",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/31/some-south-berwick-residents-could-soon-get-property-tax-assistance-if-the-town-can-afford-it/",
       "also_covered_by": []
     },
     {
@@ -160,42 +219,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "a87ce915dbe3",
-      "title": "Some South Berwick residents could get property tax assistance — if the town can afford it",
-      "source": "Portland Press Herald",
-      "section": "Budget & Taxes",
-      "published": "2026-12-31T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/31/some-south-berwick-residents-could-soon-get-property-tax-assistance-if-the-town-can-afford-it/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5fd8dea8b388",
-      "title": "Clearing out the mud after flooding in Gardiner | Photo",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-31T20:47:07+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/clearing-out-the-mud-after-flooding-in-gardiner-photo/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5a2c6bc66d32",
-      "title": "Maine women’s basketball snaps 3-game losing streak with win over Vermont",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2026-12-31T20:28:54+00:00",
-      "url": "https://www.centralmaine.com/2026/12/31/maine-womens-basketball-snaps-3-game-losing-streak-with-win-over-vermont/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "512f60a3fabf",
-      "title": "What you need to know to hike Mount Washington safely during the winter",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-31T18:27:58+00:00",
-      "url": "https://www.sunjournal.com/2026/12/31/what-you-need-to-know-to-hike-mount-washington-safely-during-the-winter/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "d6ad68224705",
       "title": "Harpswell pays $107K to settle cyberfraud case",
       "source": "Portland Press Herald",
@@ -205,30 +228,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "9db0a21a57db",
-      "title": "Auburn man sentenced to 6 years for shooting, stabbing 3 men",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2026-12-31T16:35:25+00:00",
-      "url": "https://www.sunjournal.com/2026/12/31/auburn-man-sentenced-following-smith-street-shooting/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "745caa29d0e9",
-      "title": "Katahdin Woods and Waters National Monument Access Bill Signed Into Law By President Trump",
-      "source": "The Maine Wire",
-      "section": "Legislature",
-      "published": "2026-12-31T22:00:27+00:00",
-      "url": "https://www.themainewire.com/2026/12/katahdin-woods-and-waters-national-monument-access-bill-signed-into-law-by-president-trump/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "59faa35a96db",
-      "title": "Ex-Maine Addict’s Bloody Murder of Famous Parents Detailed In New Report",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2026-12-31T21:41:50+00:00",
-      "url": "https://www.themainewire.com/2026/12/ex-maine-addicts-bloody-murder-of-famous-parents-detailed-in-new-report/",
+      "dedupe_key": "d5e671bc5fee",
+      "title": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services",
+      "source": "The Maine Monitor",
+      "section": "Budget & Taxes",
+      "published": "2026-12-29T19:08:43+00:00",
+      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
       "also_covered_by": []
     },
     {
@@ -259,12 +264,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "3614506618d5",
-      "title": "Kingfield elects 5 to newly-formed school board",
-      "source": "Sun Journal",
-      "section": "Towns",
-      "published": "2026-12-30T17:27:52+00:00",
-      "url": "https://www.sunjournal.com/2026/12/30/kingfield-elects-5-to-newly-formed-school-board/",
+      "dedupe_key": "59faa35a96db",
+      "title": "Ex-Maine Addict’s Bloody Murder of Famous Parents Detailed In New Report",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2026-12-31T21:41:50+00:00",
+      "url": "https://www.themainewire.com/2026/12/ex-maine-addicts-bloody-murder-of-famous-parents-detailed-in-new-report/",
       "also_covered_by": []
     },
     {
@@ -274,15 +279,6 @@
       "section": "Maine",
       "published": "2026-12-31T14:00:00+00:00",
       "url": "https://themainemonitor.org/maine-monitor-biggest-stories-2026/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "d5e671bc5fee",
-      "title": "If Rumford voters approve budget cuts, the Oxford County Sheriff’s Office won’t fill gaps in police services",
-      "source": "The Maine Monitor",
-      "section": "Budget & Taxes",
-      "published": "2026-12-29T19:08:43+00:00",
-      "url": "https://themainemonitor.org/oxford-sheriff-will-not-fill-potential-rumford-gaps/",
       "also_covered_by": []
     }
   ]
