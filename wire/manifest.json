@@ -1,7 +1,7 @@
 {
-  "built": "2027-01-02T01:28:06+00:00",
-  "status": "Wire updated 2027-01-02T01:28:06+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
-  "total_events": 30,
+  "built": "2027-01-02T08:21:31+00:00",
+  "status": "Wire updated 2027-01-02T08:21:31+00:00 · 31 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "total_events": 31,
   "total_items": 31,
   "pending": 0,
   "curation": "Curated by hand and by rule · sources listed in config.json",
@@ -43,21 +43,66 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8bb741faf8f7",
-      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "dedupe_key": "c5c0d308cb39",
+      "title": "Details lacking on how National Park Service plan will affect Acadia",
       "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2027-01-01T18:57:37+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/nation/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
+      "section": "Maine",
+      "published": "2027-01-02T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/02/hancock/hancock-government/details-lacking-on-how-national-park-service-plan-will-affect-acadia/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "29932e9c66db",
-      "title": "5 taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+      "dedupe_key": "b3eb4d817f8d",
+      "title": "Midcoast man known nationwide for restoring antique fire engines",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2027-01-02T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/02/midcoast/midcoast-culture/midcoast-man-known-nationwide-for-restoring-antique-fire-engines/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "c948689f397f",
+      "title": "Nurse anesthetists are essential to Maine’s rural healthcare",
       "source": "Bangor Daily News",
       "section": "Health",
-      "published": "2027-01-01T23:18:49+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/nation/5-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/",
+      "published": "2027-01-02T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/02/opinion/opinion-contributor/nurse-anesthetists-are-essential-to-maines-rural-healthcare-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "14370965439d",
+      "title": "Letter: You should run for office",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2027-01-02T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/02/opinion/opinion-contributor/letter-you-should-run-for-office-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "68d27efd9946",
+      "title": "Hampden’s revived trash plant aims to recycle half its waste by end of 2027",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2027-01-02T06:00:00+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/02/bangor/bangor-business/hampdens-trash-plant-recycling-goal-joam40zk0w/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "bc10bae25d15",
+      "title": "Cooper Flagg misses Mavs game against Rocket with arm injury",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-02T02:57:12+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/cooper-flagg-misses-mavs-game-against-rocket-with-arm-injury/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "a0884e8e3256",
+      "title": "Maine men’s hockey falls to No. 14 Miami",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-02T02:55:11+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/maine-mens-hockey-falls-to-no-14-miami/",
       "also_covered_by": []
     },
     {
@@ -70,15 +115,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "2978257d1d2f",
-      "title": "Veterans claim firm appeals court ruling that “claim sharks” law doesn’t violate 1st Amendment",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2027-01-01T20:14:15+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/news/top-stories/veterans-claim-firm-appeals-court-ruling-that-claim-sharks-law-doesnt-violate-1st-amendment/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "cfaab541b185",
       "title": "Bruins come up short against Blackhawks",
       "source": "Central Maine",
@@ -88,30 +124,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "66f547157c16",
-      "title": "U.S. and Israel Launch Fresh Strikes on Iran; Tehran Retaliates With Missile Attacks on Israel",
+      "dedupe_key": "48dff6bf2fbb",
+      "title": "Maine Rings in 2027 With Higher Minimum Wages, New Gun Restrictions and Delayed MaineCare Work Requirement Enforcement",
       "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2027-01-02T01:20:03+00:00",
-      "url": "https://www.themainewire.com/2027/01/u-s-and-israel-launch-fresh-strikes-on-iran-tehran-retaliates-with-missile-attacks-on-israel/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "9b37cc7018d0",
-      "title": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8",
-      "source": "Bangor Daily News",
-      "section": "Maine",
-      "published": "2027-01-01T18:30:17+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/nation/propane-tank-on-trucks-makeshift-stove-blamed-for-nyc-explosion-that-injured-8/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "3ac702dc0b23",
-      "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2027-01-01T18:18:19+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests/",
+      "section": "Health",
+      "published": "2027-01-01T14:36:14+00:00",
+      "url": "https://www.themainewire.com/2027/01/maine-rings-in-2027-with-higher-minimum-wages-new-gun-restrictions-and-delayed-mainecare-work-requirement-enforcement/",
       "also_covered_by": []
     },
     {
@@ -121,6 +139,15 @@
       "section": "Maine",
       "published": "2027-01-01T22:07:29+00:00",
       "url": "https://www.centralmaine.com/2027/01/01/cooper-flagg-among-nbas-biggest-stories-as-calendar-flips-to-2027/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "66f547157c16",
+      "title": "U.S. and Israel Launch Fresh Strikes on Iran; Tehran Retaliates With Missile Attacks on Israel",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2027-01-02T01:20:03+00:00",
+      "url": "https://www.themainewire.com/2027/01/u-s-and-israel-launch-fresh-strikes-on-iran-tehran-retaliates-with-missile-attacks-on-israel/",
       "also_covered_by": []
     },
     {
@@ -142,64 +169,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "48dff6bf2fbb",
-      "title": "Maine Rings in 2027 With Higher Minimum Wages, New Gun Restrictions and Delayed MaineCare Work Requirement Enforcement",
-      "source": "The Maine Wire",
-      "section": "Health",
-      "published": "2027-01-01T14:36:14+00:00",
-      "url": "https://www.themainewire.com/2027/01/maine-rings-in-2027-with-higher-minimum-wages-new-gun-restrictions-and-delayed-mainecare-work-requirement-enforcement/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "65a15449618f",
       "title": "As they start 2027, Mainers put a focus on kindness and slowing down",
       "source": "Central Maine",
       "section": "Maine",
       "published": "2027-01-01T20:03:21+00:00",
       "url": "https://www.centralmaine.com/2027/01/01/as-they-start-2027-mainers-put-a-focus-on-kindness-and-slowing-down/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "5a875d258a2e",
-      "title": "The Final Days of the Roseway: A Deckhand’s Experience Days Before She Sank",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2027-01-01T20:52:51+00:00",
-      "url": "https://www.themainewire.com/2027/01/the-final-days-of-the-roseway-a-deckhands-experience-days-before-she-sank/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "7a0a20f303ac",
-      "title": "Equal access to resources benefits us all | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2027-01-01T13:00:00+00:00",
-      "url": "https://www.centralmaine.com/2027/01/01/equal-access-to-resources-benefits-us-all-letter/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "cb417ba7d276",
-      "title": "Basketball, storm activity, window art focus of week in photos",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2027-01-01T09:54:00+00:00",
-      "url": "https://www.sunjournal.com/2027/01/01/basketball-storm-activity-window-art-focus-of-week-in-photos/",
-      "also_covered_by": [
-        {
-          "source": "Central Maine",
-          "title": "Flooding, downtown lights, hockey focus of this week in photos",
-          "url": "https://www.centralmaine.com/2027/01/01/flooding-downtown-lights-hockey-focus-of-this-week-in-photos/",
-          "published": "2027-01-01T09:19:00+00:00"
-        }
-      ]
-    },
-    {
-      "dedupe_key": "89033cb9ca4c",
-      "title": "Maine had the most power outages in the US on Christmas. It’s nothing new.",
-      "source": "Sun Journal",
-      "section": "Energy",
-      "published": "2027-01-01T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2027/01/01/maine-had-the-most-power-outages-in-the-us-on-christmas-its-nothing-new-here/",
       "also_covered_by": []
     },
     {
@@ -212,12 +187,39 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "5a875d258a2e",
+      "title": "The Final Days of the Roseway: A Deckhand’s Experience Days Before She Sank",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2027-01-01T20:52:51+00:00",
+      "url": "https://www.themainewire.com/2027/01/the-final-days-of-the-roseway-a-deckhands-experience-days-before-she-sank/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "1cd6abdc8bc9",
       "title": "RSU 73 sees modest progress on several issues, as voters sought fresh leadership on school board",
       "source": "The Maine Monitor",
       "section": "Towns",
       "published": "2026-12-31T17:14:22+00:00",
       "url": "https://themainemonitor.org/rsu73-modest-progress-several-issues/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "3614506618d5",
+      "title": "Kingfield elects 5 to newly-formed school board",
+      "source": "Sun Journal",
+      "section": "Towns",
+      "published": "2026-12-30T17:27:52+00:00",
+      "url": "https://www.sunjournal.com/2026/12/30/kingfield-elects-5-to-newly-formed-school-board/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cb417ba7d276",
+      "title": "Basketball, storm activity, window art focus of week in photos",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2027-01-01T09:54:00+00:00",
+      "url": "https://www.sunjournal.com/2027/01/01/basketball-storm-activity-window-art-focus-of-week-in-photos/",
       "also_covered_by": []
     },
     {
