@@ -1,6 +1,6 @@
 {
-  "built": "2027-01-01T20:16:55+00:00",
-  "status": "Wire updated 2027-01-01T20:16:55+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
+  "built": "2027-01-02T01:28:06+00:00",
+  "status": "Wire updated 2027-01-02T01:28:06+00:00 · 30 events from 31 items · 0 pending link check · curated by hand and by rule",
   "total_events": 30,
   "total_items": 31,
   "pending": 0,
@@ -25,24 +25,6 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "8bb741faf8f7",
-      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2027-01-01T18:57:37+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/nation/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "2978257d1d2f",
-      "title": "Veterans claim firm appeals court ruling that “claim sharks” law doesn’t violate 1st Amendment",
-      "source": "Bangor Daily News",
-      "section": "Courts & Crime",
-      "published": "2027-01-01T20:14:15+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/news/top-stories/veterans-claim-firm-appeals-court-ruling-that-claim-sharks-law-doesnt-violate-1st-amendment/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "8ec9fadf6c38",
       "title": "Insurance companies to start covering PFAS blood tests ordered by doctors in Maine",
       "source": "Maine Public",
@@ -61,6 +43,69 @@
       "also_covered_by": []
     },
     {
+      "dedupe_key": "8bb741faf8f7",
+      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "source": "Bangor Daily News",
+      "section": "Legislature",
+      "published": "2027-01-01T18:57:37+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/nation/making-a-murderer-subject-gets-life-prison-sentence-commuted-by-lame-duck-wisconsin-governor/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "29932e9c66db",
+      "title": "5 taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+      "source": "Bangor Daily News",
+      "section": "Health",
+      "published": "2027-01-01T23:18:49+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/nation/5-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "b30c57e43e95",
+      "title": "Trump says US, Israel have launched joint campaign against Iran",
+      "source": "Sun Journal",
+      "section": "Maine",
+      "published": "2027-01-02T00:21:23+00:00",
+      "url": "https://www.sunjournal.com/2027/01/01/trump-says-us-israel-have-launched-joint-campaign-against-iran/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "2978257d1d2f",
+      "title": "Veterans claim firm appeals court ruling that “claim sharks” law doesn’t violate 1st Amendment",
+      "source": "Bangor Daily News",
+      "section": "Courts & Crime",
+      "published": "2027-01-01T20:14:15+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/news/top-stories/veterans-claim-firm-appeals-court-ruling-that-claim-sharks-law-doesnt-violate-1st-amendment/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "cfaab541b185",
+      "title": "Bruins come up short against Blackhawks",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-01T23:01:13+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/bruins-come-up-short-against-blackhawks/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "66f547157c16",
+      "title": "U.S. and Israel Launch Fresh Strikes on Iran; Tehran Retaliates With Missile Attacks on Israel",
+      "source": "The Maine Wire",
+      "section": "Maine",
+      "published": "2027-01-02T01:20:03+00:00",
+      "url": "https://www.themainewire.com/2027/01/u-s-and-israel-launch-fresh-strikes-on-iran-tehran-retaliates-with-missile-attacks-on-israel/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "9b37cc7018d0",
+      "title": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8",
+      "source": "Bangor Daily News",
+      "section": "Maine",
+      "published": "2027-01-01T18:30:17+00:00",
+      "url": "https://www.bangordailynews.com/2027/01/01/nation/propane-tank-on-trucks-makeshift-stove-blamed-for-nyc-explosion-that-injured-8/",
+      "also_covered_by": []
+    },
+    {
       "dedupe_key": "3ac702dc0b23",
       "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
       "source": "Bangor Daily News",
@@ -70,35 +115,17 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6f1b6e21420d",
-      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-      "source": "Bangor Daily News",
-      "section": "Legislature",
-      "published": "2027-01-01T18:14:50+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/nation/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "133372d434fb",
-      "title": "Maine scientists work to uncover why some baby lobsters aren’t surviving",
-      "source": "Bangor Daily News",
-      "section": "Land & Sea",
-      "published": "2027-01-01T18:03:00+00:00",
-      "url": "https://www.bangordailynews.com/2027/01/01/state/state-environment/maine-scientists-study-baby-lobster-survival/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "65a15449618f",
-      "title": "As they start 2027, Mainers put a focus on kindness and slowing down",
+      "dedupe_key": "363a245bd69f",
+      "title": "Cooper Flagg among NBA’s biggest stories as calendar flips to 2027",
       "source": "Central Maine",
       "section": "Maine",
-      "published": "2027-01-01T20:03:21+00:00",
-      "url": "https://www.centralmaine.com/2027/01/01/as-they-start-2027-mainers-put-a-focus-on-kindness-and-slowing-down/",
+      "published": "2027-01-01T22:07:29+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/cooper-flagg-among-nbas-biggest-stories-as-calendar-flips-to-2027/",
       "also_covered_by": []
     },
     {
-      "dedupe_key": "ac34910bc83d",
-      "title": "‘Baby Snowflake’ among 1st babies of 2027 in Maine",
+      "dedupe_key": "d8a8a15f97b1",
+      "title": "‘Baby Snowflake’ among first newborns of 2027 in Maine",
       "source": "Sun Journal",
       "section": "Maine",
       "published": "2027-01-01T18:41:30+00:00",
@@ -124,12 +151,21 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "6dc710aaacec",
-      "title": "Trump Makes It Official: Executive Order Bans Money Transfers to Somalia as MaineCare Fraud Questions Mount",
+      "dedupe_key": "65a15449618f",
+      "title": "As they start 2027, Mainers put a focus on kindness and slowing down",
+      "source": "Central Maine",
+      "section": "Maine",
+      "published": "2027-01-01T20:03:21+00:00",
+      "url": "https://www.centralmaine.com/2027/01/01/as-they-start-2027-mainers-put-a-focus-on-kindness-and-slowing-down/",
+      "also_covered_by": []
+    },
+    {
+      "dedupe_key": "5a875d258a2e",
+      "title": "The Final Days of the Roseway: A Deckhand’s Experience Days Before She Sank",
       "source": "The Maine Wire",
-      "section": "Courts & Crime",
-      "published": "2026-12-31T14:54:32+00:00",
-      "url": "https://www.themainewire.com/2026/12/trump-makes-it-official-executive-order-bans-money-transfers-to-somalia-as-mainecare-fraud-questions-mount/",
+      "section": "Maine",
+      "published": "2027-01-01T20:52:51+00:00",
+      "url": "https://www.themainewire.com/2027/01/the-final-days-of-the-roseway-a-deckhands-experience-days-before-she-sank/",
       "also_covered_by": []
     },
     {
@@ -158,15 +194,6 @@
       ]
     },
     {
-      "dedupe_key": "3d3f1b519a28",
-      "title": "Maine Suffers The Fallout After Democrat U.S. Sen.-elect Troy Jackson Opposed Chuck Schumer For Majority Leader",
-      "source": "The Maine Wire",
-      "section": "Maine",
-      "published": "2027-01-01T14:42:18+00:00",
-      "url": "https://www.themainewire.com/2027/01/maine-suffers-the-fallout-after-democrat-u-s-sen-elect-troy-jackson-opposed-chuck-schumer-for-majority-leader/",
-      "also_covered_by": []
-    },
-    {
       "dedupe_key": "89033cb9ca4c",
       "title": "Maine had the most power outages in the US on Christmas. It’s nothing new.",
       "source": "Sun Journal",
@@ -176,30 +203,12 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "c12e62bc4fa5",
-      "title": "A big fish, a singing soldier and wild election results: These are the Sun Journal’s most popular stories of 2026",
-      "source": "Sun Journal",
-      "section": "Maine",
-      "published": "2027-01-01T09:00:00+00:00",
-      "url": "https://www.sunjournal.com/2027/01/01/a-big-fish-a-singing-soldier-and-wild-election-results-these-are-the-sun-journals-most-popular-stories-of-2026/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "646e716a7f0b",
-      "title": "From ambition to advantage: A look at Maine’s climate economy in 2027 | Opinion",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2027-01-01T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2027/01/01/from-ambition-to-advantage-a-look-at-maines-climate-economy-in-2027-opinion/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "ba9f7a51f981",
-      "title": "Bully Trump must be impeached | Letter",
-      "source": "Central Maine",
-      "section": "Maine",
-      "published": "2027-01-01T09:00:00+00:00",
-      "url": "https://www.centralmaine.com/2027/01/01/bully-trump-must-be-impeached-letter/",
+      "dedupe_key": "a87ce915dbe3",
+      "title": "Some South Berwick residents could get property tax assistance — if the town can afford it",
+      "source": "Portland Press Herald",
+      "section": "Budget & Taxes",
+      "published": "2026-12-31T09:00:00+00:00",
+      "url": "https://www.pressherald.com/2026/12/31/some-south-berwick-residents-could-soon-get-property-tax-assistance-if-the-town-can-afford-it/",
       "also_covered_by": []
     },
     {
@@ -209,15 +218,6 @@
       "section": "Towns",
       "published": "2026-12-31T17:14:22+00:00",
       "url": "https://themainemonitor.org/rsu73-modest-progress-several-issues/",
-      "also_covered_by": []
-    },
-    {
-      "dedupe_key": "a87ce915dbe3",
-      "title": "Some South Berwick residents could get property tax assistance — if the town can afford it",
-      "source": "Portland Press Herald",
-      "section": "Budget & Taxes",
-      "published": "2026-12-31T09:00:00+00:00",
-      "url": "https://www.pressherald.com/2026/12/31/some-south-berwick-residents-could-soon-get-property-tax-assistance-if-the-town-can-afford-it/",
       "also_covered_by": []
     },
     {
@@ -239,10 +239,10 @@
       "also_covered_by": []
     },
     {
-      "dedupe_key": "7bfc8ad5248b",
-      "title": "Windham mother calls for stronger anti-bullying polices in school district",
+      "dedupe_key": "abc2a6d53b6d",
+      "title": "Windham mother calls for stronger anti-bullying policies in school district",
       "source": "Portland Press Herald",
-      "section": "Courts & Crime",
+      "section": "Maine",
       "published": "2026-12-31T17:32:46+00:00",
       "url": "https://www.pressherald.com/2026/12/31/windham-mother-calls-for-stronger-anti-bullying-polices-in-school-district/",
       "also_covered_by": []
